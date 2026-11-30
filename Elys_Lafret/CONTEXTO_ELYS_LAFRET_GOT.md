@@ -19,7 +19,7 @@
 
 Bertyn no era solo un artesano. Era un hombre que sabía en qué lado de una guerra pararse antes de que la guerra terminara.
 
-**Aspecto:** un hombre grande y rudo, de hombros anchos y brazos gruesos de toda una vida de martillo. Pelo canoso echado hacia atrás, barba y bigote canosos, un ojo entrecerrado y la cara curtida por la fragua. Delantal de cuero y pipa. (Referencia visual: `bertyn_referencia.jpg`; detalle en canon §10.3.)
+**Aspecto:** un hombre grande y rudo, de hombros anchos y brazos gruesos de toda una vida de martillo. Pelo canoso echado hacia atrás, barba y bigote canosos, un ojo entrecerrado y la cara curtida por la fragua. Delantal de cuero y pipa. (Referencia visual: `referencias/bertyn_referencia.jpg`; detalle en canon §10.3.)
 
 ### La Rebelión de Robert (281–283 DC) — Donde nació el apellido
 
@@ -221,7 +221,7 @@ Veyra entendió que el apellido Lafret vale más que el título. Se arrodilló a
 
 ## IX. SEDE — LA MADRIGUERA DEL CONEJO
 
-La residencia principal está a **6 días a caballo con mucha prisa** de Desembarco del Rey, en el límite del Dominio. Bertyn la compró en 283, cuando Robert le dio el apellido. Es un castillo pequeño de piedra gris sobre un espolón rocoso, en un valle de laderas escarpadas y boscosas. Una torre redonda alta y almenada domina el conjunto; otra torre redonda, más baja, lleva tejado cónico de pizarra. Un puente de piedra de arcos une el castillo con la ladera, y por el otro lado sube un camino de tierra entre rocas y matorral (ver `CANON_ACTUALIZADO.md` §5 y `madriguera_referencia.webp`). Antes eran tierras de la Corona; pasaron al Dominio por las deudas de la Corona y el poder creciente de Altojardín, y los Tyrell tienen jurisdicción. El nombre es deliberadamente poco amenazante. **Mayordomo: Harlan.**
+La residencia principal está a **6 días a caballo con mucha prisa** de Desembarco del Rey, en el límite del Dominio. Bertyn la compró en 283, cuando Robert le dio el apellido. Es un castillo pequeño de piedra gris sobre un espolón rocoso, en un valle de laderas escarpadas y boscosas. Una torre redonda alta y almenada domina el conjunto; otra torre redonda, más baja, lleva tejado cónico de pizarra. Un puente de piedra de arcos une el castillo con la ladera, y por el otro lado sube un camino de tierra entre rocas y matorral (ver `CANON_ACTUALIZADO.md` §5 y `referencias/madriguera_referencia.webp`). Antes eran tierras de la Corona; pasaron al Dominio por las deudas de la Corona y el poder creciente de Altojardín, y los Tyrell tienen jurisdicción. El nombre es deliberadamente poco amenazante. **Mayordomo: Harlan.**
 
 Construida para resistir y aparentar menos de lo que es. Las fraguas de la finca son de verdad, pero casi siempre se encienden solo para botar humo; tienen material para aparentar y para trabajar de verdad si llega visita. La producción real y los almacenes están en ubicaciones que no se anuncian.
 

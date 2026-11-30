@@ -54,7 +54,7 @@ Si Robert se lleva a Bertyn y/o a Elys en la comitiva, viajan con ella y llegan 
 
 ## 4. La Madriguera cuando llega el rey
 
-- **Aspecto:** castillo pequeño de piedra sobre un espolón rocoso, con una torre alta almenada, otra más baja de tejado cónico y un puente de arcos hacia la ladera (canon §5, `madriguera_referencia.webp`). Construida para aparentar menos de lo que es. Las fraguas de la finca son de verdad, pero casi siempre solo echan humo; hay material para aparentar y para trabajar en serio ante la visita. Los almacenes y la producción real están en otra parte.
+- **Aspecto:** castillo pequeño de piedra sobre un espolón rocoso, con una torre alta almenada, otra más baja de tejado cónico y un puente de arcos hacia la ladera (canon §5, `referencias/madriguera_referencia.webp`). Construida para aparentar menos de lo que es. Las fraguas de la finca son de verdad, pero casi siempre solo echan humo; hay material para aparentar y para trabajar en serio ante la visita. Los almacenes y la producción real están en otra parte.
 - **Gente:** Harlan; **24 herreros** (de los 65 de la casa) y **70 huérfanos** (de los 150; el resto está en las fraguas de verdad, canon §5); los **55 guardias comunes**; Tobren (jefe de la escolta), Dav y Wat. Los huérfanos llevan una serpiente de hueso blanco al cuello.
 - **Capacidad:** una corte real entera no cabe. La finca puede alojar a Robert, la reina, los hijos y un puñado de nobles; el resto acampa fuera. Esa logística es parte de la escena.
 - **Tyrell:** la finca está en jurisdicción del Dominio. Ningún Tyrell viene con el rey, pero la visita llegará a Altojardín.

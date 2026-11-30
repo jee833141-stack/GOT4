@@ -274,7 +274,7 @@ La apariencia de Elys genera reacciones visibles en los NPCs. Según su clase, t
 
 Bertyn era un plebeyo sin apellido, pero ya rico antes de conocer a los Stark (nunca lo contó). Herrero de oficio, desarrolló un instinto para el acero que ningún maestro de gremio supo explicar bien. Sus armas no eran acero valyrio — eso era magia muerta — pero eran lo más parecido que cualquier hombre vivo podía forjar: equilibradas, resistentes, con un filo que duraba el doble que el trabajo comparable de cualquier competidor.
 
-**Aspecto:** un hombre grande y rudo, de hombros anchos y brazos gruesos de toda una vida de martillo. Pelo canoso echado hacia atrás, barba y bigote canosos, un ojo entrecerrado y la cara curtida por la fragua. Delantal de cuero y pipa. (Referencia visual: `bertyn_referencia.jpg`; detalle en canon §10.3.)
+**Aspecto:** un hombre grande y rudo, de hombros anchos y brazos gruesos de toda una vida de martillo. Pelo canoso echado hacia atrás, barba y bigote canosos, un ojo entrecerrado y la cara curtida por la fragua. Delantal de cuero y pipa. (Referencia visual: `referencias/bertyn_referencia.jpg`; detalle en canon §10.3.)
 
 Durante la **Rebelión de Robert** (281-283 DC), cuando los ejércitos de los ciervos y los lobos necesitaban acero y no había tiempo para preguntar procedencia, Bertyn proveyó. Sus armas llegaron a manos de hombres de Lord Stark y del propio Robert Baratheon. Ned Stark lo notó. Robert también.
 
