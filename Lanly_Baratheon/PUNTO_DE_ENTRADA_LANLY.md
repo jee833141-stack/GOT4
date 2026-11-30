@@ -1,5 +1,5 @@
 # PUNTOS DE ENTRADA — LANLY BARATHEON
-**Compatible con `CANON_LANLY.md` v1.0 y `PROMPT_MAESTRO_LANLY.md`**
+**Compatible con `CANON_LANLY.md` v1.1 y `PROMPT_MAESTRO_LANLY.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
 

@@ -1,5 +1,5 @@
 # CANON — LANLY BARATHEON
-**Versión 1.0 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.1 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -147,7 +147,7 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 | Que sobrevivió de bebé a una fiebre que casi lo mata | La corte, como historia vieja |
 | Que es el único que frena a Joffrey | La familia y la Fortaleza Roja |
 | Que es torpe con las mujeres | La corte, como chisme |
-| Que le han regalado la armadura del Tridente | Toda la corte desde D−40 (opción A en adelante) |
+| Que le han regalado la armadura del Tridente | Toda la corte desde D−40 (opciones A y C). En la opción B aún no ha ocurrido |
 | **La verdad sobre Joffrey, Myrcella y Tommen** | **Lanly no la sabe ni la sospecha.** Ver §9 |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
@@ -173,9 +173,16 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 
 ### 9.4 La herencia y el peligro
 - **Mientras Lanly viva, Joffrey no hereda.** El trono es para el único hijo verdadero de Robert, y eso Cersei lo acepta: Lanly también es suyo.
+- **La contradicción de Cersei:** Lanly es a la vez el hijo que quiere y **la prueba que la delata**. Cuanto más se parece a Robert, más evidente es que los otros tres no se parecen. Cersei lo protege, pero teme lo que su cara le dice a quien sabe mirar. *(Hasta dónde llega ese miedo y si alguna vez pesa más que el amor: sin fijar; lo decide la partida.)*
 - **Si Lanly muere, el trono pasa a un bastardo de Jaime.** Quien conozca la verdad (Stannis, Ned, Varys…) ve en Lanly **al único heredero legítimo** de Robert, y eso lo convierte en pieza valiosa y en blanco.
 - Si la verdad sale, Lanly sigue siendo heredero; sus hermanos lo pierden todo, y su madre y su tío pueden perder la cabeza.
 - Los sucesos de la serie (la caída de Bran, la muerte de Robert, la investigación de Ned) **ocurren si nada los cambia**. Cualquier cambio ramifica el canon (Regla de Oro 7).
+
+### 9.5 La profecía de Maggy la Rana
+- En la serie (T5E1), la bruja le dice a la joven Cersei: *"El rey tendrá veinte hijos y tú tendrás tres"*. **En esta partida Cersei tiene cuatro hijos**, así que la profecía, tal como se oye en la serie, no encaja.
+- **Lo que se mantiene:** la escena ocurrió y Cersei recuerda la profecía. Es la raíz de su miedo, como en la serie.
+- **Cómo encaja con Lanly:** *(sin fijar)*. Las lecturas posibles son: (a) la profecía cuenta solo a los hijos de Jaime, "los suyos" de verdad; (b) la profecía se cumplirá cuando Lanly muera; (c) Maggy se equivocó, o mintió, y Cersei vive con esa grieta. El simulador **no elige por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
+- Nadie salvo Cersei conoce la profecía al arrancar.
 
 ---
 
