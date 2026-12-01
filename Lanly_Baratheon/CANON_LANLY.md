@@ -27,12 +27,12 @@ En la serie (temporada 1, episodio 2), Cersei le cuenta a Catelyn que su primer 
 
 ## 1. CRONOLOGÍA (encajada en el canon de la serie)
 
-La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí, como en las otras partidas, se usan **edades de la serie**: **Joffrey ~16 y Lanly 18 en 298 DC**. Las fechas son aproximadas; lo que manda es el orden y la diferencia de edad.
+La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí, como en las otras partidas, se usan **edades de la serie**: **Joffrey ~16 y Lanly ~17 en 298 DC**. Las fechas son aproximadas; lo que manda es el orden y la diferencia de edad.
 
 | Momento | Evento |
 |---|---|
 | Fin de la Rebelión | **Boda de Robert y Cersei.** Ella intenta quererlo; él aún llora a Lyanna |
-| ~1 año después (~280) | **Nace Lanly**, primogénito. Moreno como su padre |
+| ~1 año después (~281) | **Nace Lanly**, primogénito. Moreno como su padre. Robb Stark, nacido durante la guerra, es unos meses mayor |
 | Primeros meses | **La fiebre.** El bebé enferma y todos lo dan por muerto. Cersei no se separa de él *(cuánto tiempo y quién lo atendió, sin fijar)*. **Sobrevive.** Robert lo celebra como una victoria |
 | Después | El matrimonio se rompe: Robert llama a Cersei por el nombre de Lyanna; Cersei vuelve a Jaime |
 | ~282 | Nace **Joffrey** (hijo de Jaime; ver §9) |
@@ -42,7 +42,7 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 | D−40 (víspera del viaje al Norte) | **Robert le regala el martillo y la armadura del Tridente** (ver §6.1). En la opción B todavía no ha ocurrido |
 
-**Edades en 298:** **Lanly 18** · Joffrey ~16 · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17 (casi de su edad).
+**Edades en 298:** **Lanly ~17** · Joffrey ~16 · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17-18 (unos meses mayor que Lanly: nació durante la Rebelión; Lanly, después de la boda).
 
 ---
 
@@ -51,7 +51,7 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 - **Nombre:** Lanly Baratheon.
 - **Casa:** Baratheon de Desembarco del Rey (la rama real). Lema: *"Nuestra es la furia"*. Emblema: venado coronado negro sobre oro.
 - **Posición:** **príncipe heredero** del Trono de Hierro, primogénito legítimo de Robert I y la reina Cersei. Primero en la línea de sucesión; Joffrey, el segundo.
-- **Edad:** 18 años en 298 DC.
+- **Edad:** 17 años en 298 DC.
 - **Residencia en 298:** la Fortaleza Roja, Desembarco del Rey.
 
 ## 3. APARIENCIA (según la imagen de referencia `referencia_lanly.webp`)
@@ -101,7 +101,7 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 - **Frío y rígido.** Se ven poco. Stannis lo mira con una atención que Lanly no entiende (ver §9).
 
 ### Los Stark
-- Por edad, **Robb** es casi un igual. Al arrancar, Lanly no conoce personalmente a ningún Stark *(salvo que el jugador fije lo contrario)*; de Ned sabe lo que Robert cuenta: "el mejor hombre que he conocido".
+- Por edad, **Robb** es casi un igual (unos meses mayor). Al arrancar, Lanly no conoce personalmente a ningún Stark *(salvo que el jugador fije lo contrario)*; de Ned sabe lo que Robert cuenta: "el mejor hombre que he conocido".
 
 ## 5. CARÁCTER
 

@@ -2,7 +2,7 @@
 
 Partida propia de **Lanly Baratheon**, único personaje jugador.
 
-**Lanly Baratheon**, 18 años en 298 DC, príncipe heredero, primogénito legítimo de Robert y Cersei: el niño de pelo negro que, en la serie, muere de fiebre de bebé. Aquí sobrevivió. Es el vivo retrato del Robert joven: grande, atlético, guapo, maneja el martillo y caza como su padre. En todo menos en las mujeres, con las que es tímido y torpe porque ha visto el daño que Robert le hace a su madre. Es el único freno de Joffrey y no sospecha nada de sus hermanos.
+**Lanly Baratheon**, 17 años en 298 DC, príncipe heredero, primogénito legítimo de Robert y Cersei: el niño de pelo negro que, en la serie, muere de fiebre de bebé. Aquí sobrevivió. Es el vivo retrato del Robert joven: grande, atlético, guapo, maneja el martillo y caza como su padre. En todo menos en las mujeres, con las que es tímido y torpe porque ha visto el daño que Robert le hace a su madre. Es el único freno de Joffrey y no sospecha nada de sus hermanos.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_LANLY.md`: las reglas del simulador y la Declaración de Control del PJ.
