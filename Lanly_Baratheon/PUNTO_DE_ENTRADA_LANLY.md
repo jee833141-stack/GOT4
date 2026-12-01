@@ -59,6 +59,30 @@
 
 ---
 
+## OPCIÓN D — "EL DÍA DEL NOMBRE DEL PRÍNCIPE" (Desembarco del Rey, ~D−365, Jon Arryn vivo)
+
+**Premisa:** Lanly cumple **diecisiete años**. Su día del nombre cae en la **fiesta de la Doncella**, que los septones celebran cada año con flores y con el "despertar" del año. No es la primavera de verdad: Westeros lleva casi ocho años de verano. Es el día del nombre del príncipe heredero, así que **muchas casas importantes acuden a Desembarco** a presentar regalos, buscar su favor y, más de una, ponerle delante a una hija.
+
+**Programa del día:** por la mañana, bendición en el Gran Septo de Baelor; a mediodía, audiencia de regalos en el salón del trono; por la tarde, torneo, y por la noche, banquete.
+
+| Personaje | Sabe o siente al arrancar |
+|---|---|
+| **Lanly** | Que es su día del nombre y que la ciudad está llena de señores |
+| **Robert** | Que su hijo cumple diecisiete y quiere celebrarlo a lo grande. Bebe desde el desayuno |
+| **Cersei** | Organiza el día. Vigila a quién le acercan al príncipe y con qué hija |
+| **Jon Arryn** | Ya trabaja con el libro de linajes, pero **aún no tiene la verdad**. Mira al príncipe moreno con atención |
+| **Joffrey** | Su día del nombre nunca se celebró así |
+| **Casas presentes** | Tyrell (Mace, Margaery, Loras), Arryn (Lysa y el pequeño Robin), Stannis con Selyse y Shireen, Renly, Ser Kevan Lannister en nombre de Tywin, Frey, Redwyne, Tarly, Florent, Tully (Edmure). **Ausentes:** los Stark (Ned envía un regalo por cuervo) y Dorne (manda un enviado, sin calor) |
+
+**Notas:**
+- **La armadura del Tridente aún no le ha sido regalada.**
+- **Jon Arryn muere dentro de un año si nada lo cambia** (Regla de Oro 7).
+- En el D0 Lanly sigue teniendo 17 años; cumple 18 poco después.
+
+**Escena de apertura sugerida:** las campanas del Gran Septo al amanecer, los estandartes que entran por la Puerta de los Dioses y por la Puerta del Rey, y los hermanos pequeños que llaman a la puerta del príncipe.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Desembarco a Invernalia, un mes largo con la comitiva real.

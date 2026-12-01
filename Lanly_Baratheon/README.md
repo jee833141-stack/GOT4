@@ -7,7 +7,7 @@ Partida propia de **Lanly Baratheon**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_LANLY.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_LANLY.md`: cronología, ficha, relaciones y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_LANLY.md`: elegir la opción A (la armadura del Tridente), la B (la última cacería de Jon Arryn) o la C (el príncipe en Invernalia).
+3. `PUNTO_DE_ENTRADA_LANLY.md`: elegir la opción A (la armadura del Tridente), la B (la última cacería de Jon Arryn), la C (el príncipe en Invernalia) o la D (el día del nombre de sus diecisiete).
 
 ## Material de apoyo
 - `referencia_lanly.webp`: imagen de referencia del aspecto de Lanly.
