@@ -5,20 +5,20 @@
 
 ---
 
-## OPCIÓN A — "EL PRETENDIENTE" (Altojardín, 298)
+## OPCIÓN A — "EL PRETENDIENTE" (Altojardín, 298, ~D−55)
 
-**Premisa:** Jon Arryn ha muerto. Llegan cuervos a Altojardín: el rey va al Norte a buscar una nueva Mano. Mace sueña con cargos; Olenna ya piensa en la corte. Loras está en Desembarco con Renly. Mientras tanto, en Altojardín, un caballero de una casa vasalla *(cuál y quién, sin fijar)* lleva días cortejando a Margaery, que ya le ha dicho que no, y no se da por enterado.
+**Premisa:** Jon Arryn **acaba de morir** en Desembarco (~D−60). El cuervo con la noticia llega a Altojardín unos días después. **Todavía no se sabe a quién elegirá Robert como Mano ni que irá al Norte**: esa noticia llegará más tarde, cuando la corte se ponga en marcha. Mace ya sueña con el cargo; Olenna ya piensa en la corte. Loras está en Desembarco con Renly. Mientras tanto, en Altojardín, un caballero de una casa vasalla *(cuál y quién, sin fijar)* lleva días cortejando a Margaery, que ya le ha dicho que no, y no se da por enterado.
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Que Jon Arryn murió. Que el rey va al Norte. Que el pretendiente sigue rondando a su hermana. |
+| **Dintal** | Que Jon Arryn acaba de morir (de fiebres, según el cuervo). Que el pretendiente sigue rondando a su hermana. **No sabe** a quién elegirá el rey como Mano. |
 | **Margaery** | Lo que sabe en la serie. Que su gemelo está cerca. Si quiere que él intervenga, lo decide la partida. |
 | **Olenna** | Lo que sabe en la serie. Piensa ya en el tablero. No se lo cuenta todo a nadie. |
-| **Mace** | Que una Mano nueva cambia la corte, y quiere estar cerca. El pretendiente es hijo de un vasallo útil. |
+| **Mace** | Que hay que nombrar una Mano nueva, y se imagina en el cargo. El pretendiente es hijo de un vasallo útil. |
 | **Alerie** | Que el pretendiente molesta a su hija y que su hijo lo ha notado. |
 | **Loras** | En Desembarco, con Renly. |
 
-**Escena de apertura sugerida:** un banquete en Altojardín al atardecer, con músicos y fuentes. El pretendiente vuelve a sentarse junto a Margaery. En la otra punta de la mesa, una dama le ofrece pastelillos de limón al gigante.
+**Escena de apertura sugerida:** un banquete en Altojardín al atardecer, el mismo día que llega el cuervo con la muerte de Jon Arryn, con músicos y fuentes. El pretendiente vuelve a sentarse junto a Margaery. En la otra punta de la mesa, una dama le ofrece pastelillos de limón al gigante.
 
 ---
 

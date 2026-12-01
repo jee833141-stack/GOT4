@@ -31,7 +31,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
 | **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
-| 295–298 | Aprende a manejar armas pesadas, porque con las ligeras su lentitud lo deja expuesto. Se gana fama en el Dominio como "el gigante de Altojardín" |
+| 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Se gana fama en el Dominio como "el gigante de Altojardín" |
 | **298** | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
@@ -115,7 +115,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | Área | Nivel | Notas |
 |---|---|---|
 | **Fuerza** | **Excepcional** | Levanta y mueve lo que hacen falta dos hombres para mover. Se le nota en todo |
-| **Armas pesadas** | **Alto** | Maneja armas pesadas porque es algo lento: cada golpe tiene que valer. **Su arma propia, sin fijar** (mandoble a dos manos, maza, martillo, hacha o escudo grande, a elegir) |
+| **Armas enormes** | **Alto** | **Hachas enormes, lanzas enormes o cualquier cosa enorme que se pueda empuñar.** Maneja lo pesado porque es algo lento: cada golpe tiene que valer. Lo que a otro le exige dos manos y un escudero, él lo lleva en una. Las suyas se hacen a medida *(forjador y detalles de cada pieza, sin fijar; se describen la primera vez que importen)* |
 | **Alcance** | Muy alto | Brazos largos y una zancada que acorta cualquier distancia |
 | **Velocidad** | **Baja** | Un rival rápido (Loras, Jaime, Oberyn, Bronn) lo castiga si no lo atrapa. El cansancio también cuenta |
 | **Resistencia** | Alta | Aguanta golpes que tumbarían a otro. No es invulnerable |
