@@ -8,5 +8,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Vidich_Hill/`](Vidich_Hill/) | Vidich Hill (bastardo de Tywin) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Vlimir_Tyrell/`](Vlimir_Tyrell/) | Vlimir Tyrell (gemelo de Margaery) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Lanly_Baratheon/`](Lanly_Baratheon/) | Lanly Baratheon (primogénito de Robert y Cersei) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
+| [`Dintal_Tyrell/`](Dintal_Tyrell/) | Dintal Tyrell (gemelo gigante de Margaery) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.

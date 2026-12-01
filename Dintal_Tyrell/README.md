@@ -1,0 +1,16 @@
+# PARTIDA DINTAL TYRELL
+
+Partida propia de **Dintal Tyrell**, único personaje jugador.
+
+**Dintal Tyrell**, 20 años en 298 DC, gemelo de Margaery e hijo legítimo de Mace y Alerie. Es "el milagro" de Altojardín: a los 17 años alcanzó su altura máxima, **2,10 m (casi siete pies)**, como la Montaña. Es grande pero atlético, algo lento, y maneja armas pesadas. Es un gigante tímido con las damas, respeta a su madre y a su padre, protege a Margaery de los pretendientes insistentes, quiere a Loras, admira a Willas y a Garlan, y le gustan los dulces. Olenna dice que es "el mejor nieto que se puede pedir".
+
+## Orden de carga para la IA
+1. `PROMPT_MAESTRO_DINTAL.md`: las reglas del simulador y la Declaración de Control del PJ.
+2. `CANON_DINTAL.md`: cronología, ficha, relaciones y quién sabe qué. Encaja con el canon de la serie.
+3. `PUNTO_DE_ENTRADA_DINTAL.md`: elegir la opción A (el pretendiente, en Altojardín), la B (el Torneo de la Mano) o la C (el campamento de Renly).
+
+## Material de apoyo
+- `referencia_dintal.webp`: imagen de referencia de la cara de Dintal.
+- `dintal_tyrell_ficha.html`: ficha visual de Dintal (resumen del canon).
+
+Los datos marcados *(sin fijar)* en el canon los decide el jugador. Lo más importante: **su arma propia**.

@@ -1,0 +1,60 @@
+# PUNTOS DE ENTRADA — DINTAL TYRELL
+**Compatible con `CANON_DINTAL.md` v1.0 y `PROMPT_MAESTRO_DINTAL.md`**
+
+> El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
+
+---
+
+## OPCIÓN A — "EL PRETENDIENTE" (Altojardín, 298)
+
+**Premisa:** Jon Arryn ha muerto. Llegan cuervos a Altojardín: el rey va al Norte a buscar una nueva Mano. Mace sueña con cargos; Olenna ya piensa en la corte. Loras está en Desembarco con Renly. Mientras tanto, en Altojardín, un caballero de una casa vasalla *(cuál y quién, sin fijar)* lleva días cortejando a Margaery, que ya le ha dicho que no, y no se da por enterado.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Que Jon Arryn murió. Que el rey va al Norte. Que el pretendiente sigue rondando a su hermana. |
+| **Margaery** | Lo que sabe en la serie. Que su gemelo está cerca. Si quiere que él intervenga, lo decide la partida. |
+| **Olenna** | Lo que sabe en la serie. Piensa ya en el tablero. No se lo cuenta todo a nadie. |
+| **Mace** | Que una Mano nueva cambia la corte, y quiere estar cerca. El pretendiente es hijo de un vasallo útil. |
+| **Alerie** | Que el pretendiente molesta a su hija y que su hijo lo ha notado. |
+| **Loras** | En Desembarco, con Renly. |
+
+**Escena de apertura sugerida:** un banquete en Altojardín al atardecer, con músicos y fuentes. El pretendiente vuelve a sentarse junto a Margaery. En la otra punta de la mesa, una dama le ofrece pastelillos de limón al gigante.
+
+---
+
+## OPCIÓN B — "EL TORNEO DE LA MANO" (Desembarco del Rey)
+
+**Premisa:** Ned Stark es la Mano. Robert celebra un torneo y Loras justa. La familia viaja a la capital *(quién va además de Loras, lo fija el jugador; por defecto, Dintal con algunos hombres de Altojardín)*. **La Montaña también está en el torneo.** Por primera vez, la corte ve a dos hombres del mismo tamaño en el mismo campo. Hay **cuerpo a cuerpo** (la melé): en la serie no se muestra, pero en el mundo existe *(si Dintal se inscribe, lo decide el jugador)*.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Que su hermano justa, que la Montaña compite y que en la capital todos lo miran. |
+| **Loras** | Planea su justa contra la Montaña (como en la serie), con la yegua en celo. Si se lo cuenta a Dintal, lo decide la partida. |
+| **Gregor Clegane** | Que hay otro gigante en el torneo. Cómo se lo toma *(sin fijar; por canon, mal)*. |
+| **Sandor Clegane** | Lo que sabe en la serie. Mira a su hermano y al gigante Tyrell. |
+| **Ned, Robert, Cersei, Meñique, Varys** | Lo que saben en la serie. De Dintal, su apellido y su tamaño. |
+
+**Escena de apertura sugerida:** el campo del torneo, banderas y polvo, Loras saludando a Sansa con una rosa, y la Montaña quitándose el yelmo justo cuando el gigante de Altojardín pasa por delante de su pabellón.
+
+---
+
+## OPCIÓN C — "LA GUERRA DE LOS CINCO REYES" (campamento de Renly, 299)
+
+**Premisa:** Robert ha muerto. Renly se ha coronado con el apoyo de Altojardín y se ha casado con Margaery. Loras es Guardia Arcoíris. Dintal está en el campamento, con un ejército enorme y una familia apostándolo todo. Hay un **torneo en el campamento**, el de la serie, donde Brienne derrota a Loras.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | La boda de Renly y Margaery, la guerra, que Stannis también reclama el trono. |
+| **Margaery** | Lo de Renly y Loras, y que su matrimonio no se ha consumado (como en la serie). Si se lo cuenta a su gemelo, lo decide la partida. |
+| **Renly** | Que su cuñado es el hombre más grande de su ejército. Quiere lucirlo *(cómo, sin fijar)*. |
+| **Brienne** | Lo que sabe en la serie. Es de las pocas personas del campamento con su misma estatura, o casi. |
+| **Olenna** | Viene al campamento cuando la serie lo dice. |
+
+**Escena de apertura sugerida:** el torneo del campamento al mediodía, con tiendas verdes y doradas. Loras cae ante una mujer enorme con armadura azul, y medio campamento se vuelve a mirar al único hombre más alto que ella.
+
+---
+
+## Reglas comunes
+
+- Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más si el caballo carga con un gigante.
+- Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
