@@ -31,7 +31,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes. **Garlan empieza a entrenarlo** en las armas |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
 | **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
-| 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan se marcha de Altojardín *(cuándo y por qué, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
+| 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan **se casa con Leonette Fossoway** y se marcha de Altojardín *(año exacto, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
 | **298** | Muere Jon Arryn. **La simulación empieza aquí o más tarde**, según el Punto de Entrada elegido (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
@@ -86,7 +86,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 ### Willas y Garlan — los hermanos mayores
 - **Dintal los admira.** De niño los seguía a todas partes, y ahora que les saca más de una cabeza los sigue mirando hacia arriba.
 - **Willas:** el heredero. Lo dejó cojo una justa contra Oberyn Martell (como en los libros). Es tranquilo y culto, y cría perros, caballos y halcones. Dintal lo admira por su cabeza.
-- **Garlan, "el Galante":** buen caballero y buen espadachín, casado con Leonette Fossoway. Dintal lo admira por su espada y su sensatez. **Garlan lo entrenó** desde niño, y cuando se marchó de Altojardín el maestro de armas de la casa siguió con el entrenamiento *(ver §1)*. Lo que Dintal sabe de pelear lo aprendió primero de su hermano.
+- **Garlan, "el Galante":** buen caballero y buen espadachín, casado con Leonette Fossoway *(dónde viven, sin fijar)*. Dintal lo admira por su espada y su sensatez. **Garlan lo entrenó** desde niño, y cuando se marchó de Altojardín al casarse con Leonette, el maestro de armas de la casa siguió con el entrenamiento *(ver §1)*. Lo que Dintal sabe de pelear lo aprendió primero de su hermano.
 
 ### Loras — el hermano menor
 - **Lo quiere mucho.** Loras es el Caballero de las Flores, rápido y brillante: justo lo que Dintal no es. No hay envidia entre los dos.
