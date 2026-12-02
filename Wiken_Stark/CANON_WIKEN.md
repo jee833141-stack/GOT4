@@ -96,6 +96,7 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 - **Competitivo hasta los huesos.** De niño intentó ser mejor que Robb en todo, por si había la mínima posibilidad.
 - **Resentimiento y celos hacia Robb**, mezclados con cariño. Robb nunca lo vio como un rival, y eso le dolió más que cualquier derrota.
 - **Quiere a sus hermanos pequeños.**
+- **No es de buen humor.**
 - **Herido con su padre** por un trato igual que él no sintió como justo.
 - Se marchó a los 14 y en tres años ha hecho algo propio: **15 personas lo siguen a él**, no al apellido de su padre *(o eso cree; ver §9)*.
 - (El simulador **no** decide nada de esto en escena: describe cómo lo ve el mundo. Ver Declaración de Control.)
@@ -117,8 +118,8 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 
 ### Sombra, la halcona
 - **Wiken no tiene huargo.** La camada es la de la serie: **cinco cachorros para los cinco hijos que estaban en Invernalia, más Fantasma para Jon**. No hay ninguno para Wiken.
-- Lo que sí tiene es **Sombra**, una **halcón hembra de malas pulgas con todos menos con él**. Con los demás bufa, se eriza, pica y ataca; con Wiken se deja llevar en el puño y en el hombro. Ni los quince se le acercan.
-- *(Especie, de dónde la sacó y desde cuándo la tiene, sin fijar.)*
+- Lo que sí tiene es **Sombra**, una **halcón peregrino hembra de malas pulgas con todos menos con él**. Con los demás bufa, se eriza, pica y ataca; con Wiken se deja llevar en el puño y en el hombro. Ni los quince se le acercan.
+- **La tiene al arrancar en todos los puntos de entrada**, también en la opción D (295). *(De dónde la sacó, sin fijar.)*
 - Le sirve para cazar y como vigía en los caminos *(lo que sabe hacer exactamente, sin fijar; lo que haga, lo hace un halcón, no un animal mágico)*.
 - Es un animal con su propio carácter: el simulador la lleva como a cualquier otro PNJ, y puede no obedecer.
 

@@ -66,7 +66,7 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 
 ## OPCIÓN D — "LOS CATORCE" (Invernalia, 295)
 
-**Premisa:** Wiken tiene **14 años**. Lleva toda la infancia intentando ser mejor que Robb, y Robb sigue sin tomárselo en serio. Ha decidido irse **sin pedir permiso**. La partida empieza **el día que se escapa** (canon §4). Todavía no tiene a nadie que lo siga *(si ya tiene a Sombra, sin fijar)*.
+**Premisa:** Wiken tiene **14 años**. Lleva toda la infancia intentando ser mejor que Robb, y Robb sigue sin tomárselo en serio. Ha decidido irse **sin pedir permiso**. La partida empieza **el día que se escapa** (canon §4). Todavía no tiene a nadie que lo siga, pero **ya tiene a Sombra**, su halcona.
 
 | Personaje | Sabe al arrancar |
 |---|---|

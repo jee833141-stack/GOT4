@@ -2,7 +2,7 @@
 
 Partida propia de **Wiken Stark**, único personaje jugador.
 
-**Wiken Stark**, 17 años en 298 DC, hijo legítimo de Ned y Catelyn y **gemelo menor de Robb**: nació después, el mismo día, y por eso no es el heredero. Se dio cuenta pronto e intentó ser mejor que Robb en todo (caza, caballo, armas, estudio), pero Robb nunca se lo tomó en serio y nunca se midieron de verdad. Quiere a sus hermanos pequeños; con Robb es complicado: hay resentimiento y celos. La herida creció al ver que su padre lo trataba igual que a un bastardo y a un rehén. A los 14 se escapó a cazar forajidos y desertores, y con el tiempo reunió a 15 personas que lo siguen, casi todas segundones jóvenes como él, con Wat de segundo al mando. No tiene huargo: tiene a Sombra, una halcona de malas pulgas con todos menos con él.
+**Wiken Stark**, 17 años en 298 DC, hijo legítimo de Ned y Catelyn y **gemelo menor de Robb**: nació después, el mismo día, y por eso no es el heredero. Se dio cuenta pronto e intentó ser mejor que Robb en todo (caza, caballo, armas, estudio), pero Robb nunca se lo tomó en serio y nunca se midieron de verdad. Quiere a sus hermanos pequeños; con Robb es complicado: hay resentimiento y celos. La herida creció al ver que su padre lo trataba igual que a un bastardo y a un rehén. A los 14 se escapó a cazar forajidos y desertores, y con el tiempo reunió a 15 personas que lo siguen, casi todas segundones jóvenes como él, con Wat de segundo al mando. No tiene huargo: tiene a Sombra, una halcona peregrina de malas pulgas con todos menos con él.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_WIKEN.md`: las reglas del simulador y la Declaración de Control del PJ.
