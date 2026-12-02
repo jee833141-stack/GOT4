@@ -1,5 +1,5 @@
 # CANON — DINTAL TYRELL
-**Versión 1.0 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.1 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -9,7 +9,7 @@
 >
 > Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_DINTAL.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
 >
-> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
+> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fija ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
@@ -25,14 +25,14 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 |---|---|
 | ~272 | Nace **Willas**, el primogénito y heredero de Altojardín |
 | ~274 | Nace **Garlan** |
-| **278** | **Nacen Margaery y Dintal**, gemelos, en Altojardín, hijos de Mace Tyrell y Alerie Hightower. Margaery nace primero *(sin fijar; por defecto, ella)*. Dintal es un bebé normal |
+| **278** | **Nacen Margaery y Dintal**, gemelos, en Altojardín, hijos de Mace Tyrell y Alerie Hightower. **Margaery nace primero**; Dintal, después. Dintal es un bebé normal |
 | ~280 | Nace **Loras**, el menor |
 | 281–283 | Rebelión de Robert. Altojardín lucha por los Targaryen (asedio de Bastión de Tormentas) y luego dobla la rodilla |
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
 | **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
 | 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Se gana fama en el Dominio como "el gigante de Altojardín" |
-| **298** | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
+| **298** | Muere Jon Arryn. **La simulación empieza aquí o más tarde**, según el Punto de Entrada elegido (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
 
@@ -44,7 +44,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 
 - **Nombre:** Dintal Tyrell.
 - **Casa:** Tyrell de Altojardín. Lema: *"Crecer fuertes"* (en su caso, la broma se hace sola). Emblema: rosa dorada sobre campo verde.
-- **Posición:** hijo legítimo de lord Mace Tyrell y lady Alerie Hightower, **hermano gemelo de Margaery** y nieto de Olenna. **No es el heredero:** el heredero es Willas. Dintal es el tercer hijo varón.
+- **Posición:** hijo legítimo de lord Mace Tyrell y lady Alerie Hightower, **hermano gemelo de Margaery** (ella nació primero) y nieto de Olenna. **No es el heredero:** el heredero es Willas. Dintal es el tercer hijo varón.
 - **Edad:** 20 años en 298 DC.
 - **Residencia en 298:** Altojardín.
 
@@ -73,7 +73,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 
 ### Margaery — la gemela
 - **Dintal la protege de cualquiera que se pase de insistente.** Si un pretendiente no acepta un no, se encuentra con el gemelo detrás de ella. Muchas veces no hace falta que diga nada.
-- Margaery es la del canon: lista, ambiciosa, encantadora y calculadora. Quiere a su hermano, y **también sabe usarlo**: un gigante a su espalda es un argumento. Que él se dé cuenta o no, lo decide la partida.
+- Margaery es la del canon: lista, ambiciosa, encantadora y calculadora. Quiere a su hermano, y **también sabe usarlo**: un gigante a su espalda es un argumento. Que él se dé cuenta o no: *(sin fijar; ver §9)*.
 - Que Margaery haya querido o no que espantara a algún pretendiente concreto *(sin fijar)*.
 
 ### Willas y Garlan — los hermanos mayores
@@ -83,7 +83,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 
 ### Loras — el hermano menor
 - **Lo quiere mucho.** Loras es el Caballero de las Flores, rápido y brillante: justo lo que Dintal no es. No hay envidia entre los dos.
-- Si Dintal sabe lo de Loras y Renly *(sin fijar)*.
+- **Dintal no sabe lo de Loras y Renly.** Ve a su hermano como amigo y escudero de Renly, nada más. Si se entera, será en la partida y por un canal creíble (Regla de Oro 9).
 
 ### Mace Tyrell — el padre
 - **Dintal lo respeta mucho.** No lo juzga como lo juzgan Olenna o la corte.
@@ -119,7 +119,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | **Alcance** | Muy alto | Brazos largos y una zancada que acorta cualquier distancia |
 | **Velocidad** | **Baja** | Un rival rápido (Loras, Jaime, Oberyn, Bronn) lo castiga si no lo atrapa. El cansancio también cuenta |
 | **Resistencia** | Alta | Aguanta golpes que tumbarían a otro. No es invulnerable |
-| **Equitación** | Media | Le hace falta un caballo de tiro o de guerra muy grande *(cuál, sin fijar)* |
+| **Equitación** | Media | Monta un **caballo de tiro**: ningún corcel de guerra corriente aguanta su peso mucho rato. Es fuerte y resistente, pero lento; no sirve para justar ni para cargar a galope tendido *(nombre y aspecto del caballo, sin fijar)* |
 | **Letras, cuentas, cortesía** | Sí | Educado en Altojardín |
 | **Con las damas** | Torpe | Ver §5 |
 
@@ -134,11 +134,11 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 
 | Dato | Lo saben |
 |---|---|
-| Que es gemelo de Margaery, hijo de Mace y nieto de Olenna | Público |
+| Que es gemelo de Margaery (ella nació primero), hijo de Mace y nieto de Olenna | Público |
 | Su tamaño | Todo el Dominio. Fuera, de oídas y exagerado |
 | Que espanta a los pretendientes insistentes de Margaery | Altojardín, y los pretendientes espantados |
 | Que es tímido con las damas y le gustan los dulces | Altojardín, como chisme cariñoso |
-| Lo de Loras y Renly | Por canon, Olenna y Margaery lo saben o lo intuyen. Dintal *(sin fijar)* |
+| Lo de Loras y Renly | Por canon, Olenna y Margaery lo saben o lo intuyen. **Dintal no lo sabe** |
 | Los planes de Olenna y Margaery para la corona | **Dintal no los conoce** salvo que la partida lo lleve ahí |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)

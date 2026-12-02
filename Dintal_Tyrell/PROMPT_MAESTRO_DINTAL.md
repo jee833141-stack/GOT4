@@ -226,7 +226,7 @@ Ejemplo de bloque de estado inicial:
 - Acompañantes presentes: ...
 - Heridas / condiciones: ninguna
 - Último evento relevante: ...
-- Hilos abiertos: un pretendiente insistente ronda a Margaery, la abuela tiene un encargo, Loras escribe desde la capital
+- Hilos abiertos: (según el Punto de Entrada; en la opción A, Jon Arryn acaba de morir y un pretendiente insistente ronda a Margaery)
 ```
 
 ---

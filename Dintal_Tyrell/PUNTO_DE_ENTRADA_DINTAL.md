@@ -1,5 +1,5 @@
 # PUNTOS DE ENTRADA — DINTAL TYRELL
-**Compatible con `CANON_DINTAL.md` v1.0 y `PROMPT_MAESTRO_DINTAL.md`**
+**Compatible con `CANON_DINTAL.md` v1.1 y `PROMPT_MAESTRO_DINTAL.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
 
@@ -11,7 +11,7 @@
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Que Jon Arryn acaba de morir (de fiebres, según el cuervo). Que el pretendiente sigue rondando a su hermana. **No sabe** a quién elegirá el rey como Mano. |
+| **Dintal** | Que Jon Arryn acaba de morir (de fiebres, según el cuervo). Que el pretendiente sigue rondando a su hermana. **No sabe** a quién elegirá el rey como Mano. **No sabe** lo de Loras y Renly. |
 | **Margaery** | Lo que sabe en la serie. Que su gemelo está cerca. Si quiere que él intervenga, lo decide la partida. |
 | **Olenna** | Lo que sabe en la serie. Piensa ya en el tablero. No se lo cuenta todo a nadie. |
 | **Mace** | Que hay que nombrar una Mano nueva, y se imagina en el cargo. El pretendiente es hijo de un vasallo útil. |
@@ -28,7 +28,7 @@
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Que su hermano justa, que la Montaña compite y que en la capital todos lo miran. |
+| **Dintal** | Que su hermano justa, que la Montaña compite y que en la capital todos lo miran. **No sabe** lo de Loras y Renly. |
 | **Loras** | Planea su justa contra la Montaña (como en la serie), con la yegua en celo. Si se lo cuenta a Dintal, lo decide la partida. |
 | **Gregor Clegane** | Que hay otro gigante en el torneo. Cómo se lo toma *(sin fijar; por canon, mal)*. |
 | **Sandor Clegane** | Lo que sabe en la serie. Mira a su hermano y al gigante Tyrell. |
@@ -44,7 +44,7 @@
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | La boda de Renly y Margaery, la guerra, que Stannis también reclama el trono. |
+| **Dintal** | La boda de Renly y Margaery, la guerra, que Stannis también reclama el trono. **No sabe** lo de Loras y Renly ni que el matrimonio no se ha consumado. |
 | **Margaery** | Lo de Renly y Loras, y que su matrimonio no se ha consumado (como en la serie). Si se lo cuenta a su gemelo, lo decide la partida. |
 | **Renly** | Que su cuñado es el hombre más grande de su ejército. Quiere lucirlo *(cómo, sin fijar)*. |
 | **Brienne** | Lo que sabe en la serie. Es de las pocas personas del campamento con su misma estatura, o casi. |
@@ -56,5 +56,5 @@
 
 ## Reglas comunes
 
-- Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más si el caballo carga con un gigante.
+- Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
