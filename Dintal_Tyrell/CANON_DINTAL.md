@@ -1,5 +1,5 @@
 # CANON — DINTAL TYRELL
-**Versión 1.1 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.2 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -48,15 +48,22 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 - **Edad:** 20 años en 298 DC.
 - **Residencia en 298:** Altojardín.
 
-## 3. APARIENCIA (según la imagen de referencia `referencia_dintal.webp`, que muestra solo la cara)
+## 3. APARIENCIA (cara: `referencia_dintal.webp`; cuerpo: `referencia_dintal_cuerpo.webp`)
 
 ### La altura, en medidas de Westeros
 - **2,10 m = casi siete pies** (6 pies y 11 pulgadas). En Westeros se mide en pies y pulgadas: así lo dirá cualquier personaje.
-- Como referencia de la serie: **la Montaña (Gregor Clegane) ronda esa altura**. Dintal es de los pocos hombres de los Siete Reinos que pueden mirarlo a los ojos. La gente común le llega al pecho.
+- **La Montaña es más bajo.** En esta partida se usa la estatura de Gregor Clegane en la serie: **unos 2,06 m (6 pies y 9 pulgadas)**. **Dintal le saca unos 4 cm** (pulgada y media): de pie, uno junto al otro, Dintal es el más alto, y es Gregor quien tiene que levantar la vista. La gente común le llega al pecho.
 - Pasa agachándose por muchas puertas. Las sillas, las camas y las armaduras se hacen a su medida, o no le sirven.
 
-### El cuerpo
-- **Grande, pero atlético:** ancho de hombros y largo de brazos, con músculo de trabajo y no grasa. No tiene la tosquedad de la Montaña: a pesar del tamaño, es proporcionado.
+### El peso (dato del simulador)
+- **116 kg** (unas 18 piedras). **Es un dato interno del simulador**, para calcular la física. Nadie en Westeros conoce la cifra: la gente lo calcula a ojo, y casi siempre le pone de más.
+- Para su altura es un peso **magro**: hueso largo y músculo, no masa. **La Montaña, más bajo, pesa muchísimo más** (en la serie, en torno a 180 kg). Gregor gana en masa, en empuje y en lo que cuesta derribarlo; Dintal, en alcance y en altura.
+- **Física de la serie:** el simulador usa estas cifras para lo que aguanta un caballo (con armadura a su medida y sus armas, Dintal pasa de 150 kg, de ahí el caballo de tiro), para el empuje y los agarres, para cómo cae y lo que cuesta levantarlo o moverlo, y para lo que cruje o cede bajo él (sillas, escaleras, tablas, barcas).
+
+### El cuerpo (según el dibujo `referencia_dintal_cuerpo.webp`)
+- **Atlético y muy definido, sin grasa.** Hombros anchos y redondos; pecho ancho y marcado; abdomen con cada músculo dibujado; oblicuos y la línea de la cadera a la vista; cintura estrecha en proporción a los hombros, en forma de V. Brazos largos y fuertes, con el músculo marcado.
+- **No es un bloque como la Montaña:** es largo y proporcionado. Musculoso, pero no ancho de masa.
+- *(El dibujo sirve solo para el cuerpo: el pelo que aparece no cuenta. Vale el de la cara, a media melena.)*
 - **Algo lento.** No es torpe, pero un hombre más pequeño y rápido le gana en reflejos y en cambios de dirección. Lo compensa con alcance y fuerza.
 
 ### La cara (según la imagen)
