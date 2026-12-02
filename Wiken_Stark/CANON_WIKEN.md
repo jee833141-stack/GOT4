@@ -30,8 +30,8 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 | 289 | Rebelión de Greyjoy. **Theon** llega a Invernalia como pupilo y rehén (~10 años) |
 | ~287–291 | **Wiken se da cuenta pronto** de que todos esperan que el heredero sea Robb y no él. Desde entonces intenta **ser mejor que Robb en todo**: cazando, cabalgando, peleando y estudiando, por si había la mínima posibilidad |
 | ~291–295 | **Robb nunca se toma la rivalidad en serio.** Nunca se miden de verdad: Robb no compite. Wiken ve, además, que **Ned no hace diferencia** entre el trato que le da a él, a un bastardo (Jon) y a un rehén (Theon). El resentimiento crece |
-| **295** | **Con 14 años, Wiken se marcha de Invernalia** a cazar forajidos y desertores *(con permiso de Ned o sin él, sin fijar; ver §4)* |
-| 295–298 | Vive en los caminos del Norte. Con el tiempo reúne una partida de **15 personas** que lo siguen (ver §7) |
+| **295** | **Con 14 años, Wiken se marcha de Invernalia** a cazar forajidos y desertores. **Sin permiso: técnicamente, se escapó** (ver §4) |
+| 295–298 | Vive en los caminos del Norte. Con el tiempo reúne una partida de **15 personas** que lo siguen, con **Wat** como segundo al mando (ver §7) |
 | **298** | Muere Jon Arryn. **Las opciones A, B y C empiezan aquí o más tarde** (A: D−30, el desertor; B: D0, la llegada del rey; C: los estandartes, tras la detención de Ned). **La opción D empieza en 295**, el día que se marcha |
 
 **Edades en 298 (serie):** Robb y **Wiken 17** · Jon ~17 · Theon ~19 · Sansa 13 · Arya 11 · Bran 10 · Rickon 6 · Joffrey ~16.
@@ -64,12 +64,12 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 ### Ned Stark — el padre
 - Honrado hasta el defecto, callado y justo. **Quiere a su hijo.**
 - La herida de Wiken es justo esa justicia: **Ned trata igual a su hijo legítimo, a su bastardo y a su rehén**. Para Ned es lo correcto; para Wiken fue la prueba de que no había nada que ganar.
-- Cómo se separaron en 295 *(sin fijar)*. Opciones: (a) Wiken pidió permiso y Ned, a regañadientes, lo dejó ir, quizá con algún hombre de la casa los primeros meses; (b) se fue sin pedirlo y Ned decidió no ir a buscarlo. *(Por defecto, la a.)*
+- **En 295 Wiken se fue sin pedir permiso: técnicamente, se escapó.** Ned no lo ha hecho volver por la fuerza en tres años *(por qué, y si mandó a alguien a buscarlo al principio, sin fijar)*.
 - Ned es el de la serie: **no** explica sus sentimientos. Si alguna vez ha hablado con Wiken de esto: *(sin fijar; por defecto, no)*.
 
 ### Catelyn Stark — la madre
 - Catelyn **sí** distingue entre sus hijos y Jon; fría con el bastardo, como en la serie. Para ella, Wiken es su hijo y punto.
-- Que se marchara a los 14 a dormir al raso entre forajidos **le dolió** *(si lo perdonó, sin fijar)*. Catelyn es la de la serie: protectora y leal a su familia.
+- Que se escapara a los 14 a dormir al raso entre forajidos **le dolió** *(si lo perdonó, sin fijar)*. Catelyn es la de la serie: protectora y leal a su familia.
 
 ### Los hermanos pequeños
 - **Wiken quiere a Sansa, Arya, Bran y Rickon.** Sin reservas.
@@ -113,13 +113,21 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 | **Letras, cuentas, historia** | Sí | Estudió con Luwin, también para superar a Robb |
 | **Cortesía y corte** | Oxidada | Sabe comportarse como hijo de lord, pero lleva tres años sin practicar |
 
-## 7. LA PARTIDA (los quince)
+## 7. SOMBRA Y LOS QUINCE
 
+### Sombra, la halcona
+- **Wiken no tiene huargo.** La camada es la de la serie: **cinco cachorros para los cinco hijos que estaban en Invernalia, más Fantasma para Jon**. No hay ninguno para Wiken.
+- Lo que sí tiene es **Sombra**, una **halcón hembra de malas pulgas con todos menos con él**. Con los demás bufa, se eriza, pica y ataca; con Wiken se deja llevar en el puño y en el hombro. Ni los quince se le acercan.
+- *(Especie, de dónde la sacó y desde cuándo la tiene, sin fijar.)*
+- Le sirve para cazar y como vigía en los caminos *(lo que sabe hacer exactamente, sin fijar; lo que haga, lo hace un halcón, no un animal mágico)*.
+- Es un animal con su propio carácter: el simulador la lleva como a cualquier otro PNJ, y puede no obedecer.
+
+### Los quince
 - **15 personas** siguen a Wiken. No son hombres de la casa Stark ni juramentados de Invernalia: **lo siguen a él**.
-- **Quiénes son:** *(sin fijar; los nombra el jugador o el simulador en escena, y una vez nombrados no cambian)*. Por defecto: norteños sin tierra, segundones de casas menores, antiguos soldados, algún cazador de las colinas o de los clanes de las montañas, y algún forajido que cambió de bando. Si hay mujeres *(sin fijar; las Mormont y las mujeres de las islas y las montañas pelean en el Norte, así que es plausible)*.
-- **Lugarteniente:** *(sin fijar)*.
-- **De qué viven:** recompensas de los señores en cuyas tierras limpian los caminos, lo que llevan encima los forajidos, y la caza *(cifras y pagadores, sin fijar)*.
-- **Los desertores de la Guardia de la Noche:** por ley, la pena es la muerte, y la ejecuta el señor. Si Wiken los entrega al señor más cercano, los lleva a Invernalia o ejecuta él mismo la sentencia, como enseña Ned (*"quien dicta la sentencia debe blandir la espada"*): *(sin fijar)*.
+- **Quiénes son:** **casi todos jóvenes y en su misma situación**: segundones y terceros hijos de casas menores del Norte que tampoco iban a heredar nada. Los nombres de los demás *(sin fijar; los nombra el jugador o el simulador en escena, y una vez nombrados no cambian)*.
+- **Segundo al mando: Wat**, tercer hijo de una casa menor *(cuál, sin fijar)*, que tampoco iba a tener nada. *(Edad, aspecto y carácter, sin fijar.)*
+- **De qué viven:** de las **recompensas por forajidos y desertores** *(cuánto y quién paga, sin fijar)*.
+- **Los desertores de la Guardia de la Noche:** por ley, la pena es la muerte. **Wiken ejecuta él mismo la sentencia**, como enseña Ned (*"quien dicta la sentencia debe blandir la espada"*), **con el señor de la tierra donde lo atrapan presente como testigo**.
 - **Son PNJ con agencia propia.** Tienen sus razones para seguirlo, y no todas son lealtad.
 
 ## 8. QUIÉN SABE QUÉ (al arrancar)
@@ -129,6 +137,9 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 | Que es hijo legítimo de Ned y gemelo menor de Robb | Público en el Norte; en el sur, quien se fije |
 | Que se fue de Invernalia a los 14 y caza forajidos con una partida | Invernalia y el Norte; fuera, nadie se ha molestado en saberlo |
 | Que compitió con Robb toda la infancia | La casa entera |
+| Que se escapó, sin permiso de Ned | Invernalia; en el Norte, de oídas |
+| Que ejecuta él mismo a los desertores, ante el señor de la tierra | Los señores que han sido testigos y sus casas; la Guardia de la Noche, de oídas |
+| Sombra, la halcona | Quien lo haya visto con ella |
 | **Lo hondo que llegan el resentimiento y los celos hacia Robb** | **Wiken.** Los demás lo ven, lo intuyen o no *(cada uno, sin fijar)*. **No es público** |
 | Por qué se fue de verdad | Wiken. Lo que le dijo a Ned al irse *(sin fijar)* |
 | La verdad sobre Jon (ver §9) | Ned (y Howland Reed). **Wiken no** |

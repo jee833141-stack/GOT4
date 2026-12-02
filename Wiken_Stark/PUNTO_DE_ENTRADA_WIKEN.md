@@ -5,19 +5,15 @@
 
 ---
 
-## Antes de empezar: la camada de huargos
+## La camada de huargos (fijado)
 
-En la serie, los Stark encuentran una loba muerta con **cinco cachorros**, uno por cada hijo legítimo, y Jon encuentra después al sexto, el albino (Fantasma). **Aquí hay seis hijos legítimos.** El jugador fija **antes de empezar** cuántos cachorros hay:
-- **(a) Como en la serie:** cinco más Fantasma. **No hay lobo para Wiken.**
-- **(b) Seis más Fantasma:** uno por hijo legítimo, y el albino para Jon. El de Wiken solo existe si Wiken está allí o alguien se lo guarda.
-
-*(Por defecto, la a.)* En las opciones B y C la camada ya se encontró (D−30); en la D aún no ha ocurrido.
+Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.** Él tiene a **Sombra**, su halcona (canon §7). En las opciones B y C la camada ya se encontró (D−30); en la D aún no ha ocurrido.
 
 ---
 
 ## OPCIÓN A — "EL DESERTOR" (cerca de Invernalia, D−30)
 
-**Premisa:** la partida de Wiken ha atrapado a **un desertor de la Guardia de la Noche** (Will, el de la serie), que huyó del Muro gritando de muertos que caminan. **Cambio respecto a la serie:** no lo prenden los hombres de Ned; lo traen Wiken y los suyos. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que Wiken vuelve a casa. Ese mismo día, Ned debe ejecutar al desertor con Hielo, con Robb, Jon, Theon y Bran mirando. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
+**Premisa:** la partida de Wiken ha atrapado a **un desertor de la Guardia de la Noche** (Will, el de la serie), que huyó del Muro gritando de muertos que caminan. **Cambio respecto a la serie:** no lo prenden los hombres de Ned; lo traen Wiken y los suyos. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que Wiken vuelve a casa. **Lo han atrapado en tierras de Invernalia, así que el señor de esa tierra es su padre.** Wiken suele ejecutar él mismo a los desertores, con el señor como testigo (canon §7); aquí el señor es Ned, que es quien dicta la sentencia. Quién blande la espada, Ned con Hielo como en la serie o Wiken, lo decide la escena. Miran Robb, Jon, Theon y Bran. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
 
 | Personaje | Sabe al arrancar |
 |---|---|
@@ -28,7 +24,7 @@ En la serie, los Stark encuentran una loba muerta con **cinco cachorros**, uno p
 | **Jon, Theon, Bran** | Que vuelve Wiken con su partida. Bran va a ver su primera ejecución. |
 | **El desertor** | Lo que vio más allá del Muro. Nadie le cree. |
 
-**Escena de apertura sugerida:** un camino helado al amanecer, el desertor atado a un caballo y temblando, la partida de Wiken en fila, y a lo lejos las torres de Invernalia.
+**Escena de apertura sugerida:** un camino helado al amanecer, el desertor atado a un caballo y temblando, la partida de Wiken en fila con Wat a la cabeza, Sombra en lo alto, y a lo lejos las torres de Invernalia.
 
 ---
 
@@ -70,13 +66,13 @@ En la serie, los Stark encuentran una loba muerta con **cinco cachorros**, uno p
 
 ## OPCIÓN D — "LOS CATORCE" (Invernalia, 295)
 
-**Premisa:** Wiken tiene **14 años**. Lleva toda la infancia intentando ser mejor que Robb, y Robb sigue sin tomárselo en serio. Ha decidido irse. La partida empieza **el día que se marcha** *(si con permiso de Ned o sin él, lo decide el jugador en la partida; ver canon §4)*. Todavía no tiene a nadie que lo siga.
+**Premisa:** Wiken tiene **14 años**. Lleva toda la infancia intentando ser mejor que Robb, y Robb sigue sin tomárselo en serio. Ha decidido irse **sin pedir permiso**. La partida empieza **el día que se escapa** (canon §4). Todavía no tiene a nadie que lo siga *(si ya tiene a Sombra, sin fijar)*.
 
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Wiken** | Que quiere irse. A dónde y con qué *(sin fijar)*. |
-| **Ned** | Lo que Wiken le haya dicho, si le ha dicho algo. |
-| **Catelyn** | Lo mismo. |
+| **Ned** | Nada: Wiken no le ha pedido permiso. |
+| **Catelyn** | Nada. |
 | **Robb** | No se imagina que su gemelo se va *(salvo que el jugador lo fije)*. |
 | **Jon, Theon (~16), Sansa (10), Arya (8), Bran (7), Rickon (3)** | Lo que vean. |
 
