@@ -126,7 +126,7 @@ Como en las otras partidas, se usan **edades de la serie**: **Robb y Wiken tiene
 ### Los quince
 - **15 personas** siguen a Wiken. No son hombres de la casa Stark ni juramentados de Invernalia: **lo siguen a él**.
 - **Quiénes son:** **casi todos jóvenes y en su misma situación**: segundones y terceros hijos de casas menores del Norte que tampoco iban a heredar nada. Los nombres de los demás *(sin fijar; los nombra el jugador o el simulador en escena, y una vez nombrados no cambian)*.
-- **Segundo al mando: Wat**, tercer hijo de una casa menor *(cuál, sin fijar)*, que tampoco iba a tener nada. *(Edad, aspecto y carácter, sin fijar.)*
+- **Segundo al mando: Wat Cerwyn**, **tercer hijo de la Casa Cerwyn** (Castillo Cerwyn, vasallos de los Stark a medio día a caballo de Invernalia), que tampoco iba a tener nada. **Está con Wiken desde el principio:** se escapó con él en 295 y lo acompaña en todos los puntos de entrada. Es uno de los quince. *(Edad, aspecto y carácter, sin fijar. Si su padre, lord Cerwyn, aprueba lo que hace su hijo, sin fijar.)*
 - **De qué viven:** de las **recompensas por forajidos y desertores** *(cuánto y quién paga, sin fijar)*.
 - **Los desertores de la Guardia de la Noche:** por ley, la pena es la muerte. **Wiken ejecuta él mismo la sentencia**, como enseña Ned (*"quien dicta la sentencia debe blandir la espada"*), **con el señor de la tierra donde lo atrapan presente como testigo**.
 - **Son PNJ con agencia propia.** Tienen sus razones para seguirlo, y no todas son lealtad.

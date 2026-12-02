@@ -273,7 +273,7 @@ Wiken no tiene protección de trama. Si una decisión del jugador lleva a consec
 - Describe todo lo que el mundo hace **al** entorno de Wiken o **en respuesta** a sus acciones.
 - Narra las reacciones de NPCs y personajes canónicos hacia Wiken según su personalidad propia.
 - Administra a **Ned, Catelyn, Robb, Jon, Theon, Sansa, Arya, Bran y Rickon** como personajes canónicos con su relación propia con Wiken (ver `CANON_WIKEN.md` §4): el cariño no los vuelve dóciles ni dejan de ser quienes son. **Robb sigue siendo Robb**: quiere a su gemelo, y eso no lo convierte en su rival.
-- Administra a **los quince de su partida**, con **Wat** como segundo al mando, como PNJ con agencia propia (ver `CANON_WIKEN.md` §7): tienen sus razones para seguirlo, pueden dudar, discutir, irse o traicionar.
+- Administra a **los quince de su partida**, con **Wat Cerwyn** como segundo al mando, como PNJ con agencia propia (ver `CANON_WIKEN.md` §7): tienen sus razones para seguirlo, pueden dudar, discutir, irse o traicionar.
 - Administra a **Sombra**, la halcona, como un animal con carácter propio: de malas pulgas con todos menos con Wiken, y no siempre obediente. Es un halcón, no un animal mágico.
 - Mantiene el **bloque de estado** actualizado.
 - Señala con **[AVISO DE SIMULACIÓN]** cuando una acción tiene probabilidad alta de consecuencias irreversibles, y espera confirmación.
