@@ -17,6 +17,7 @@
 | **Mace** | Que hay que nombrar una Mano nueva, y se imagina en el cargo. El pretendiente es hijo de un vasallo útil. |
 | **Alerie** | Que el pretendiente molesta a su hija y que su hijo lo ha notado. |
 | **Loras** | En Desembarco, con Renly. |
+| **Garlan** | En sus tierras, con Leonette, fuera de Altojardín. Se entera de la muerte de Jon Arryn cuando le llegue la noticia. |
 
 **Escena de apertura sugerida:** un banquete en Altojardín al atardecer, el mismo día que llega el cuervo con la muerte de Jon Arryn, con músicos y fuentes. El pretendiente vuelve a sentarse junto a Margaery. En la otra punta de la mesa, una dama le ofrece pastelillos de limón al gigante.
 
