@@ -1,5 +1,5 @@
 # PUNTOS DE ENTRADA — DINTAL TYRELL
-**Compatible con `CANON_DINTAL.md` v1.1 y `PROMPT_MAESTRO_DINTAL.md`**
+**Compatible con `CANON_DINTAL.md` v1.3 y `PROMPT_MAESTRO_DINTAL.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
 
@@ -24,13 +24,13 @@
 
 ## OPCIÓN B — "EL TORNEO DE LA MANO" (Desembarco del Rey)
 
-**Premisa:** Ned Stark es la Mano. Robert celebra un torneo y Loras justa. La familia viaja a la capital *(quién va además de Loras, lo fija el jugador; por defecto, Dintal con algunos hombres de Altojardín)*. **La Montaña también está en el torneo.** Por primera vez, la corte ve a dos hombres del mismo tamaño en el mismo campo. Hay **cuerpo a cuerpo** (la melé): en la serie no se muestra, pero en el mundo existe *(si Dintal se inscribe, lo decide el jugador)*.
+**Premisa:** Ned Stark es la Mano. Robert celebra un torneo y Loras justa. La familia viaja a la capital *(quién va además de Loras, lo fija el jugador; por defecto, Dintal con algunos hombres de Altojardín)*. **La Montaña también está en el torneo.** Por primera vez, la corte ve a dos gigantes en el mismo campo: **el Tyrell es el más alto** (unos 4 cm, pulgada y media), y **el Clegane, mucho más ancho y pesado**. Hay **cuerpo a cuerpo** (la melé): en la serie no se muestra, pero en el mundo existe *(si Dintal se inscribe, lo decide el jugador)*. **No sería su primera melé:** ya ha combatido en unas cuantas en el Dominio (canon §6).
 
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Dintal** | Que su hermano justa, que la Montaña compite y que en la capital todos lo miran. **No sabe** lo de Loras y Renly. |
 | **Loras** | Planea su justa contra la Montaña (como en la serie), con la yegua en celo. Si se lo cuenta a Dintal, lo decide la partida. |
-| **Gregor Clegane** | Que hay otro gigante en el torneo. Cómo se lo toma *(sin fijar; por canon, mal)*. |
+| **Gregor Clegane** | Que hay otro gigante en el torneo, y que es más alto que él. Cómo se lo toma *(sin fijar; por canon, mal)*. |
 | **Sandor Clegane** | Lo que sabe en la serie. Mira a su hermano y al gigante Tyrell. |
 | **Ned, Robert, Cersei, Meñique, Varys** | Lo que saben en la serie. De Dintal, su apellido y su tamaño. |
 
