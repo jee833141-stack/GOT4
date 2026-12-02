@@ -1,5 +1,5 @@
 # CANON — DINTAL TYRELL
-**Versión 1.2 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.3 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -31,7 +31,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
 | **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
-| 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Se gana fama en el Dominio como "el gigante de Altojardín" |
+| 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
 | **298** | Muere Jon Arryn. **La simulación empieza aquí o más tarde**, según el Punto de Entrada elegido (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
@@ -123,6 +123,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 |---|---|---|
 | **Fuerza** | **Excepcional** | Levanta y mueve lo que hacen falta dos hombres para mover. Se le nota en todo |
 | **Armas enormes** | **Alto** | **Hachas enormes, lanzas enormes o cualquier cosa enorme que se pueda empuñar.** Maneja lo pesado porque es algo lento: cada golpe tiene que valer. Lo que a otro le exige dos manos y un escudero, él lo lleva en una. Las suyas se hacen a medida *(forjador y detalles de cada pieza, sin fijar; se describen la primera vez que importen)* |
+| **Melé** | **Con experiencia** | Ha combatido en **unas cuantas melés** de torneo (el cuerpo a cuerpo en grupo, a pie o a caballo) en el Dominio. Conoce el caos de muchos contra muchos, sabe que en la melé todos van primero a por el más grande, y sabe usar el alcance para mantener a varios lejos a la vez. *(Cuántas exactamente, en qué torneos y con qué resultados, sin fijar.)* **No es experiencia de guerra:** nunca ha estado en una batalla de verdad |
 | **Alcance** | Muy alto | Brazos largos y una zancada que acorta cualquier distancia |
 | **Velocidad** | **Baja** | Un rival rápido (Loras, Jaime, Oberyn, Bronn) lo castiga si no lo atrapa. El cansancio también cuenta |
 | **Resistencia** | Alta | Aguanta golpes que tumbarían a otro. No es invulnerable |
@@ -144,6 +145,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | Que es gemelo de Margaery (ella nació primero), hijo de Mace y nieto de Olenna | Público |
 | Su tamaño | Todo el Dominio. Fuera, de oídas y exagerado |
 | Que espanta a los pretendientes insistentes de Margaery | Altojardín, y los pretendientes espantados |
+| Que ha combatido en melés de torneo | El Dominio y quien siga los torneos; fuera, de oídas |
 | Que es tímido con las damas y le gustan los dulces | Altojardín, como chisme cariñoso |
 | Lo de Loras y Renly | Por canon, Olenna y Margaery lo saben o lo intuyen. **Dintal no lo sabe** |
 | Los planes de Olenna y Margaery para la corona | **Dintal no los conoce** salvo que la partida lo lleve ahí |
