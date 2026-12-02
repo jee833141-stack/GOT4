@@ -226,7 +226,7 @@ Ejemplo de bloque de estado inicial:
 - Acompañantes presentes: ...
 - Heridas / condiciones: ninguna
 - Último evento relevante: ...
-- Hilos abiertos: (según el Punto de Entrada; en la opción A, Wiken y su partida traen a Invernalia a un desertor de la Guardia de la Noche)
+- Hilos abiertos: (según el Punto de Entrada; en la opción A, Wiken y su partida tienen a un desertor de la Guardia de la Noche y esperan a lord Stark)
 ```
 
 ---

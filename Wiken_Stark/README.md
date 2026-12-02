@@ -7,7 +7,7 @@ Partida propia de **Wiken Stark**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_WIKEN.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_WIKEN.md`: cronología, ficha, relaciones, la partida de los quince y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_WIKEN.md`: elegir la opción A (el desertor), la B (el rey en Invernalia), la C (los estandartes) o la D (el día que se marcha, en 295).
+3. `PUNTO_DE_ENTRADA_WIKEN.md`: elegir la opción A (el desertor: Wiken espera a lord Stark), la B (el rey en Invernalia), la C (los estandartes) o la D (el día que se marcha, en 295).
 
 ## Material de apoyo
 - `referencia_wiken.webp`: imagen de referencia del aspecto de Wiken.

@@ -13,18 +13,21 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 
 ## OPCIÓN A — "EL DESERTOR" (cerca de Invernalia, D−30)
 
-**Premisa:** la partida de Wiken ha atrapado a **un desertor de la Guardia de la Noche** (Will, el de la serie), que huyó del Muro gritando de muertos que caminan. **Cambio respecto a la serie:** no lo prenden los hombres de Ned; lo traen Wiken y los suyos. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que Wiken vuelve a casa. **Lo han atrapado en tierras de Invernalia, así que el señor de esa tierra es su padre.** Wiken suele ejecutar él mismo a los desertores, con el señor como testigo (canon §7); aquí el señor es Ned, que es quien dicta la sentencia. Quién blande la espada, Ned con Hielo como en la serie o Wiken, lo decide la escena. Miran Robb, Jon, Theon y Bran. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
+**Premisa:** la partida de Wiken ha atrapado a **un desertor de la Guardia de la Noche** (Will, el de la serie), que huyó del Muro gritando de muertos que caminan. **Cambio respecto a la serie:** no lo prenden los hombres de Ned; lo atrapan Wiken y los suyos. **Lo han atrapado en tierras de Invernalia, así que el señor de esa tierra es su padre.** Wiken suele ejecutar él mismo a los desertores, con el señor como testigo (canon §7); aquí el señor es Ned, que es quien dicta la sentencia.
+
+**Al arrancar, Wiken espera a lord Stark.** Tiene al desertor atado en un claro *(o un fortín de piedra; el lugar exacto, sin fijar)*, a pocas horas de Invernalia. Ha mandado aviso al castillo *(con quién, sin fijar; un jinete de la partida)* y espera con Wat, el resto de la partida y Sombra a que su padre venga a dictar sentencia. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que va a ver a su familia. **Ned viene a caballo, como en la serie, con Robb, Jon, Theon, Bran y una escolta de hombres de Invernalia** *(si llega Ser Rodrik, sin fijar)*. Quién blande la espada, Ned con Hielo como en la serie o Wiken, lo decide la escena. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Wiken** | Que trae a un desertor de la Guardia, y lo que el desertor ha dicho *(qué ha oído exactamente, sin fijar; por defecto, que vio a los Caminantes Blancos y que se lo diría a cualquiera)*. **No sabe** que Jon Arryn ha muerto ni que viene el rey. |
-| **Ned** | Que la ley es la ley. Que su hijo vuelve. Aún no ha recibido la carta de Robert. |
-| **Robb** | Que su gemelo ha vuelto. Lo de la ejecución. |
-| **Catelyn** | Que su hijo ha vuelto. |
-| **Jon, Theon, Bran** | Que vuelve Wiken con su partida. Bran va a ver su primera ejecución. |
+| **Wiken** | Que tiene a un desertor de la Guardia y que ha avisado a su padre. Lo que el desertor ha dicho *(qué ha oído exactamente, sin fijar; por defecto, que vio a los Caminantes Blancos y que se lo diría a cualquiera)*. **No sabe** quién viene con su padre. **No sabe** que Jon Arryn ha muerto ni que viene el rey. |
+| **Wat Cerwyn** | Lo mismo que Wiken. Espera a su lado. |
+| **Ned** | El aviso: su hijo tiene a un desertor y lo espera. La ley es la ley. Aún no ha recibido la carta de Robert. |
+| **Robb** | Que van a ver a su gemelo y que hay una ejecución. |
+| **Catelyn** | Que su hijo está cerca. Se queda en Invernalia. |
+| **Jon, Theon, Bran** | Que van a ver a Wiken y su partida. Bran va a ver su primera ejecución. |
 | **El desertor** | Lo que vio más allá del Muro. Nadie le cree. |
 
-**Escena de apertura sugerida:** un camino helado al amanecer, el desertor atado a un caballo y temblando, la partida de Wiken en fila con Wat a la cabeza, Sombra en lo alto, y a lo lejos las torres de Invernalia.
+**Escena de apertura sugerida:** un claro helado al amanecer, el desertor atado y temblando junto a un tocón, la partida de Wiken alrededor de una hoguera que se apaga, Wat vigilando el camino y Sombra en una rama. A lo lejos, entre los árboles, se oyen los cascos de los caballos de Invernalia.
 
 ---
 
