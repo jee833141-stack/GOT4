@@ -55,7 +55,28 @@
 
 ---
 
+## OPCIÓN D — "EL GRANO DEL OESTE" (Altojardín, 297, ~un año antes de la serie)
+
+**Premisa:** un verano de lluvias ha podrido buena parte de la cosecha en **las tierras del Oeste**. Los graneros de los Lannister no llegan al invierno, y el único granero de sobra de los Siete Reinos es **el Dominio**. **Tywin Lannister viaja en persona a Altojardín** para comprar grano. No es idiota: sabe que si manda a un intendente, Mace se ofenderá y **Olenna le venderá el grano más caro**; en persona puede halagar a Mace y negociar cara a cara con la anciana. Viene con una escolta de capas rojas, un maestre y sus contadores; Kevan se queda gobernando Roca Casterly. Mace ha llamado a casa a su familia para recibirlo. **Dintal tiene 19 años** (ya mide sus 2,10 m).
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Que viene lord Tywin, que en el Oeste hubo mala cosecha y que su padre quiere que toda la familia esté presente. **No sabe** qué precio se negocia ni qué piensa la abuela. **No sabe** lo de Loras y Renly. |
+| **Tywin** | Lo que necesita: grano, mucho y pronto. **Oculto:** las minas de oro de los Lannister **empiezan a agotarse** (en la serie, Tywin admite más tarde que llevan años sin dar oro). No puede permitirse pagar de más, y nadie fuera de la Roca debe sospecharlo. De Dintal sabe el nombre y los rumores del gigante de Altojardín. Desprecia a Mace; respeta a Olenna. |
+| **Mace** | Que el señor más poderoso del reino viene a su casa, y eso le encanta. Cree que la visita es un homenaje. No ve la necesidad que hay detrás. |
+| **Olenna** | Que el Oeste tiene hambre y Tywin no viajaría si no la tuviera. Quiere sacarle todo lo posible, en oro o en algo que valga más *(qué, lo decide ella en la partida)*. **No sabe** lo de las minas. |
+| **Margaery** | Lo que sabe Olenna, más o menos. Observa a Tywin y a su séquito. |
+| **Willas** | En Altojardín. Lleva las cuentas de las cosechas del Dominio mejor que su padre. |
+| **Garlan** | Ha venido con Leonette desde sus tierras por la visita. |
+| **Alerie** | Organiza el recibimiento y el banquete. |
+| **Loras** | Con Renly, fuera de Altojardín. No viene. |
+
+**Escena de apertura sugerida:** el patio de Altojardín a media mañana, entre fuentes y rosales. Los Tyrell esperan formados para recibir a lord Tywin, con Mace vestido de más. Por el camino aparece la columna de capas rojas y estandartes del león, y los criados murmuran sobre el gigante de la familia.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
+- En la opción D, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
