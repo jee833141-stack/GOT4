@@ -15,7 +15,7 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 
 **Premisa:** la partida de Wiken ha atrapado a **un desertor de la Guardia de la Noche** (Will, el de la serie), que huyó del Muro gritando de muertos que caminan. **Cambio respecto a la serie:** no lo prenden los hombres de Ned; lo atrapan Wiken y los suyos. **Lo han atrapado en tierras de Invernalia, así que el señor de esa tierra es su padre.** Wiken suele ejecutar él mismo a los desertores, con el señor como testigo (canon §7); aquí el señor es Ned, que es quien dicta la sentencia.
 
-**Al arrancar, Wiken espera a lord Stark.** Tiene al desertor atado en un claro *(o un fortín de piedra; el lugar exacto, sin fijar)*, a pocas horas de Invernalia. Ha mandado aviso al castillo *(con quién, sin fijar; un jinete de la partida)* y espera con Wat, el resto de la partida y Sombra a que su padre venga a dictar sentencia. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que va a ver a su familia. **Ned viene a caballo, como en la serie, con Robb, Jon, Theon, Bran y una escolta de hombres de Invernalia** *(si llega Ser Rodrik, sin fijar)*. Quién blande la espada, Ned con Hielo como en la serie o Wiken, lo decide la escena. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
+**Al arrancar, Wiken espera a lord Stark.** Tiene al desertor atado **en el lugar de la ejecución de la serie**, a campo abierto, a pocas horas de Invernalia. Ha mandado aviso al castillo *(con quién, sin fijar; un jinete de la partida)* y espera con Wat, el resto de la partida y Sombra a que su padre venga a dictar sentencia. Es la primera vez en mucho tiempo *(cuánto, sin fijar)* que va a ver a su familia. **Ned viene a caballo con Robb, Jon, Theon, Bran y la escolta, como en la serie.** **Ned dicta la sentencia y la ejecuta él mismo con Hielo, como en la serie.** Wiken y los suyos lo ven. A la vuelta, en el camino, aparece la loba muerta. Y esa noche llega a Invernalia la carta del rey: Jon Arryn ha muerto y Robert viene al Norte.
 
 | Personaje | Sabe al arrancar |
 |---|---|
@@ -27,7 +27,7 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 | **Jon, Theon, Bran** | Que van a ver a Wiken y su partida. Bran va a ver su primera ejecución. |
 | **El desertor** | Lo que vio más allá del Muro. Nadie le cree. |
 
-**Escena de apertura sugerida:** un claro helado al amanecer, el desertor atado y temblando junto a un tocón, la partida de Wiken alrededor de una hoguera que se apaga, Wat vigilando el camino y Sombra en una rama. A lo lejos, entre los árboles, se oyen los cascos de los caballos de Invernalia.
+**Escena de apertura sugerida:** el lugar de la ejecución de la serie, helado al amanecer, el desertor atado y temblando junto al tajo, la partida de Wiken alrededor de una hoguera que se apaga, Wat vigilando el camino y Sombra en una rama. A lo lejos, entre los árboles, se oyen los cascos de los caballos de Invernalia.
 
 ---
 
