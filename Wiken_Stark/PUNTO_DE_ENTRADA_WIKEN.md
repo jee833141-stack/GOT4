@@ -50,7 +50,7 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 
 ## OPCIÓN C — "LOS ESTANDARTES" (Invernalia, 298, tras la detención de Ned)
 
-**Premisa:** Ned ha sido detenido en Desembarco del Rey. Llega la carta de Sansa (dictada por Cersei) pidiendo que Robb vaya a la capital a jurar lealtad a Joffrey. **Robb, con 17 años, convoca los estandartes del Norte.** Los señores llegan a Invernalia: el Gran Jon Umber, Karstark, Glover, Bolton *(si viene Roose en persona, como en la serie)*, Mormont y otros. Catelyn está fuera (con Tyrion, rumbo al Nido de Águilas). Bran está paralítico. Jon está en el Muro. **Wiken llega con sus quince** *(convocado por Robb o por su cuenta, sin fijar)*.
+**Premisa:** Ned ha sido detenido en Desembarco del Rey. Llega la carta de Sansa (dictada por Cersei) pidiendo que Robb vaya a la capital a jurar lealtad a Joffrey. **Robb, con 17 años, convoca los estandartes del Norte.** Los señores llegan a Invernalia: el Gran Jon Umber, Karstark, Glover, Bolton *(si viene Roose en persona, como en la serie)*, Mormont y otros. Catelyn está fuera (en el Nido de Águilas con Lysa, tras el juicio de Tyrion; se reunirá con Robb en el camino, como en la serie). Bran está paralítico. Jon está en el Muro. **Wiken llega con sus quince** *(convocado por Robb o por su cuenta, sin fijar)*.
 
 **La tensión:** Robb es el heredero y manda en nombre de su padre. Wiken es el único de los dos que **ha matado hombres**. Los señores del Norte miran a los dos gemelos y sacan sus conclusiones.
 
@@ -58,7 +58,7 @@ Como en la serie: **cinco cachorros más Fantasma**. **No hay lobo para Wiken.**
 |---|---|
 | **Wiken** | Que su padre está preso. Que Robb ha llamado a los estandartes. Lo que se cuente en el salón. |
 | **Robb** | Lo que sabe en la serie. Va a marchar al sur. Qué papel le da a Wiken *(sin fijar; lo decide Robb en la partida)*. |
-| **El Gran Jon Umber** | Que el chico Stark tiene que demostrar que puede mandar, como en la serie. Conoce de oídas al gemelo que limpia caminos. |
+| **El Gran Jon Umber** | Que el chico Stark tiene que demostrar que puede mandar, como en la serie. Conoce a Wiken en persona: su partida ha limpiado caminos en tierras de los Umber (por defecto; canon §2) *(si lo ha visto ejecutar a algún desertor, sin fijar)*. |
 | **Roose Bolton** | Lo que sabe en la serie. Observa a los dos gemelos más de la cuenta. |
 | **Theon** | En Invernalia, al lado de Robb, como en la serie. |
 | **Bran, Rickon, Luwin, Ser Rodrik** | En Invernalia. |
