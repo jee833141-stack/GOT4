@@ -1,15 +1,15 @@
 # CANON — DINTAL TYRELL
-**Versión 1.3 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.4 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
-> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C o D): manda **solo sobre el estado inicial del mundo**.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D o E): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§9 (Verdades ocultas) manda sobre §2–8**.
 > 4. **Ficha HTML** (`dintal_tyrell_ficha.html`), que es solo un resumen visual.
 >
 > Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_DINTAL.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
 >
-> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, o 297 en la opción D; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fija ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
+> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, o 297 en las opciones D y E; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fija ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
@@ -30,9 +30,9 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | 281–283 | Rebelión de Robert. Altojardín lucha por los Targaryen (asedio de Bastión de Tormentas) y luego dobla la rodilla |
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes. **Garlan empieza a entrenarlo** en las armas |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
-| **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
+| **295** | **Con 17 años alcanza su altura máxima: 2,15 m** (algo más de siete pies) |
 | 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan **se casa con Leonette Fossoway** y se marcha de Altojardín a las tierras que le llegan por su esposa *(año exacto, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
-| **297** | Mala cosecha en el Oeste. **La opción D empieza aquí**: Tywin viaja a Altojardín a comprar grano |
+| **297** | **Las opciones D y E empiezan aquí** (son excluyentes). D: mala cosecha en el Oeste; Tywin viaja a Altojardín a comprar grano. E: Cersei convoca en Desembarco unos juegos de fuerza |
 | **298** | Muere Jon Arryn. **Las opciones A, B y C empiezan aquí o más tarde** (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
@@ -52,12 +52,12 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 ## 3. APARIENCIA (cara: `referencia_dintal.webp`; cuerpo: `referencia_dintal_cuerpo.webp`)
 
 ### La altura, en medidas de Westeros
-- **2,10 m = casi siete pies** (6 pies y 11 pulgadas). En Westeros se mide en pies y pulgadas: así lo dirá cualquier personaje.
-- **La Montaña es más bajo.** En esta partida se usa la estatura de Gregor Clegane en la serie: **unos 2,06 m (6 pies y 9 pulgadas)**. **Dintal le saca unos 4 cm** (pulgada y media): de pie, uno junto al otro, Dintal es el más alto, y es Gregor quien tiene que levantar la vista. La gente común le llega al pecho.
+- **2,15 m = algo más de siete pies** (7 pies y media pulgada). En Westeros se mide en pies y pulgadas: así lo dirá cualquier personaje.
+- **La Montaña es más bajo.** En esta partida se usa la estatura de Gregor Clegane en la serie: **unos 2,06 m (6 pies y 9 pulgadas)**. **Dintal le saca unos 9 cm** (tres pulgadas y media): de pie, uno junto al otro, Dintal es el más alto, y es Gregor quien tiene que levantar la vista. La gente común le llega al pecho.
 - Pasa agachándose por muchas puertas. Las sillas, las camas y las armaduras se hacen a su medida, o no le sirven.
 
 ### El peso (dato del simulador)
-- **116 kg** (unas 18 piedras). **Es un dato interno del simulador**, para calcular la física. Nadie en Westeros conoce la cifra: la gente lo calcula a ojo, y casi siempre le pone de más.
+- **120 kg** (unas 19 piedras). **Es un dato interno del simulador**, para calcular la física. Nadie en Westeros conoce la cifra: la gente lo calcula a ojo, y casi siempre le pone de más.
 - Para su altura es un peso **magro**: hueso largo y músculo, no masa. **La Montaña, más bajo, pesa muchísimo más** (en la serie, en torno a 180 kg). Gregor gana en masa, en empuje y en lo que cuesta derribarlo; Dintal, en alcance y en altura.
 - **Física de la serie:** el simulador usa estas cifras para lo que aguanta un caballo (con armadura a su medida y sus armas, Dintal pasa de 150 kg, de ahí el caballo de tiro), para el empuje y los agarres, para cómo cae y lo que cuesta levantarlo o moverlo, y para lo que cruje o cede bajo él (sillas, escaleras, tablas, barcas).
 
