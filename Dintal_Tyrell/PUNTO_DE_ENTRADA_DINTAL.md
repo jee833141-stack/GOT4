@@ -107,8 +107,43 @@
 
 ---
 
+## OPCIÓN F — "EL CAMPEÓN DE LA ROSA" (camino de Desembarco del Rey, ~301, temporada 5)
+
+> **Línea temporal propia.** Esta opción no parte de 298: arranca años después y da por ocurridos los sucesos de la serie entre medias, **con Dintal metido en ellos** como se indica abajo. Lo que esta opción fija sobre el pasado de Dintal manda sobre el canon (jerarquía, nivel 2).
+
+**Lo que ya ha pasado (299–301):**
+- **La guerra de Renly.** Dintal marcha con el ejército de Altojardín cuando Renly se corona y se casa con Margaery. Está en el campamento cuando **Renly muere** en su tienda *(dónde estaba Dintal esa noche y qué vio u oyó, sin fijar)*.
+- **El Aguasnegras.** Tras la muerte de Renly, Altojardín se alía con los Lannister. Dintal **cabalga junto a Loras y al ejército de Tywin** y combate contra Stannis en la batalla del Aguasnegras. **Ya no es solo un hombre de melés: ha estado en una batalla de verdad** (esto sustituye a la nota de canon §6 que dice lo contrario). *(Qué hizo en la batalla, a quién mató, qué heridas o cicatrices le dejó, sin fijar.)*
+- **Altojardín y los caminos.** Después de la batalla, mientras Mace, Olenna, Margaery y Loras se quedan en la corte, **Dintal vuelve a Altojardín** y se encarga de **guardar los caminos del Dominio**: desertores de las dos guerras, bandas de forajidos, salteadores de las caravanas de grano que suben a la capital. Lleva una partida de jinetes de la casa *(cuántos, quiénes y cómo lo ven, sin fijar)*. Por eso **no estuvo** en la Boda Púrpura ni en la boda de Margaery con Tommen.
+- **La serie sigue su curso:** Joffrey muere en su boda; Tywin muere; Tommen es rey y Margaery, reina; Cersei arma a la Fe; **Mace ha partido a Braavos** con ser Meryn Trant a tratar con el Banco de Hierro; Olenna volvió a Altojardín tras la Boda Púrpura.
+- **El arresto.** La Fe Militante apresa a **Loras** por sodomía. En la vista ante el Gorrión Supremo, **Margaery** jura que su hermano es inocente; la acusan de perjurio y la apresan también.
+
+**El juicio:** Loras, en su celda, **reclama un juicio por combate**, el derecho de todo caballero ungido, y **nombra campeón a Dintal**: su hermano mayor, el más grande. El Gorrión Supremo **acepta**: si los Siete han de juzgar, que juzguen. *(Por qué acepta, qué condiciones pone y quién combatirá por la Fe, sin fijar. Lo fija la partida o el jugador; por defecto, un hombre de la Fe Militante.)*
+
+**El viaje:** el cuervo de Loras llega a Altojardín. **Olenna parte de inmediato hacia la capital, y Dintal va con ella**, con su caballo de tiro y sus jinetes. Son semanas de camino (Regla de Oro 9). Mientras viajan, la capital no espera.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Que Loras y Margaery están presos, **de qué se les acusa** y que Loras lo ha nombrado su campeón. Lo que vivió en el campamento de Renly y en el Aguasnegras. **Si cree la acusación contra Loras, lo decide el jugador.** No sabe nada de lo que ha pasado en la capital desde que salió el cuervo. |
+| **Olenna** | Lo que sabe en la serie: que detrás del arresto está **Cersei**, aunque no pueda probarlo todavía. Tiene sus propios planes para sacar a sus nietos *(Meñique, en la serie)*. Si se los cuenta a Dintal, lo decide la partida. |
+| **Loras** | Que está preso, que la acusación es verdad y que su única salida limpia es una espada. Confía en su hermano. Si alguna vez le contó a Dintal lo de Renly, sin fijar. |
+| **Margaery** | Presa en el Septo. Lo que sabe en la serie. Que su gemelo viene. |
+| **Cersei** | Que su jugada contra los Tyrell funciona. Que el campeón de Loras es **el gigante de Altojardín**, y eso puede estropearle el juicio. **No sabe** que la Fe se volverá contra ella (en la serie, la apresan poco después, salvo que la partida lo cambie). *(Si intenta influir en quién combate por la Fe, sin fijar.)* |
+| **El Gorrión Supremo** | Que los Siete juzgarán. No le impresiona el tamaño de nadie. |
+| **Tommen** | Que su esposa está presa y que no se atreve a enfrentarse a la Fe. Del gigante sabe que es hermano de Margaery. |
+| **Kevan Lannister** | En la serie aún no ha vuelto a ser Mano; está en Roca Casterly *(cuándo regresa, según la serie o la partida)*. |
+| **Mace** | En Braavos, o camino de allí. Se entera cuando le llegue la noticia. |
+| **Willas** | Se queda gobernando Altojardín. |
+| **Garlan** | En sus tierras, con Leonette. |
+| **Alerie** | En Altojardín. Despide a su hijo. |
+
+**Escena de apertura sugerida:** el Camino de las Rosas, a pocos días de Desembarco, al caer la tarde. La litera de Olenna, el polvo de los jinetes verdes y el caballo de tiro del gigante. Un jinete de la capital se cruza con la columna con noticias frescas, y no todas son las que la abuela espera oír.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
+- En la opción F, los sucesos de la serie hasta el arresto de Loras y Margaery ya han ocurrido, con Dintal en la guerra de Renly y en el Aguasnegras. Lo que pase desde la apertura lo decide la partida.
 - En las opciones D y E, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

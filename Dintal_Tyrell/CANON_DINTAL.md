@@ -3,7 +3,7 @@
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
-> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D o E): manda **solo sobre el estado inicial del mundo**.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E o F): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§9 (Verdades ocultas) manda sobre §2–8**.
 > 4. **Ficha HTML** (`dintal_tyrell_ficha.html`), que es solo un resumen visual.
 >
@@ -33,7 +33,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | **295** | **Con 17 años alcanza su altura máxima: 2,15 m** (algo más de siete pies) |
 | 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan **se casa con Leonette Fossoway** y se marcha de Altojardín a las tierras que le llegan por su esposa *(año exacto, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
 | **297** | **Las opciones D y E empiezan aquí** (son excluyentes). D: mala cosecha en el Oeste; Tywin viaja a Altojardín a comprar grano. E: Cersei convoca en Desembarco unos juegos de fuerza |
-| **298** | Muere Jon Arryn. **Las opciones A, B y C empiezan aquí o más tarde** (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
+| **298** | Muere Jon Arryn. **Las opciones A, B, C y F empiezan aquí o más tarde** (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299; F: el juicio por combate de Loras, hacia 301) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
 
