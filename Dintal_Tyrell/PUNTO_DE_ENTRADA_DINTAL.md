@@ -1,5 +1,5 @@
 # PUNTOS DE ENTRADA — DINTAL TYRELL
-**Compatible con `CANON_DINTAL.md` v1.3 y `PROMPT_MAESTRO_DINTAL.md`**
+**Compatible con `CANON_DINTAL.md` v1.4 y `PROMPT_MAESTRO_DINTAL.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
 
@@ -16,6 +16,7 @@
 | **Olenna** | Lo que sabe en la serie. Piensa ya en el tablero. No se lo cuenta todo a nadie. |
 | **Mace** | Que hay que nombrar una Mano nueva, y se imagina en el cargo. El pretendiente es hijo de un vasallo útil. |
 | **Alerie** | Que el pretendiente molesta a su hija y que su hijo lo ha notado. |
+| **Willas** | En Altojardín. Se entera de la muerte de Jon Arryn con el resto de la familia. Si ha notado al pretendiente y qué piensa de él *(sin fijar)*. |
 | **Loras** | En Desembarco, con Renly. |
 | **Garlan** | En sus tierras, con Leonette, fuera de Altojardín. Se entera de la muerte de Jon Arryn cuando le llegue la noticia. |
 
@@ -25,7 +26,7 @@
 
 ## OPCIÓN B — "EL TORNEO DE LA MANO" (Desembarco del Rey)
 
-**Premisa:** Ned Stark es la Mano. Robert celebra un torneo y Loras justa. La familia viaja a la capital *(quién va además de Loras, lo fija el jugador; por defecto, Dintal con algunos hombres de Altojardín)*. **La Montaña también está en el torneo.** Por primera vez, la corte ve a dos gigantes en el mismo campo: **el Tyrell es el más alto** (unos 4 cm, pulgada y media), y **el Clegane, mucho más ancho y pesado**. Hay **cuerpo a cuerpo** (la melé): en la serie no se muestra, pero en el mundo existe *(si Dintal se inscribe, lo decide el jugador)*. **No sería su primera melé:** ya ha combatido en unas cuantas en el Dominio (canon §6).
+**Premisa:** Ned Stark es la Mano. Robert celebra un torneo y Loras justa. La familia viaja a la capital *(quién va además de Loras, lo fija el jugador; por defecto, Dintal con algunos hombres de Altojardín)*. **La Montaña también está en el torneo.** Por primera vez, la corte ve a dos gigantes en el mismo campo: **el Tyrell es el más alto** (unos 9 cm, tres pulgadas y media), y **el Clegane, mucho más ancho y pesado**. Hay **cuerpo a cuerpo** (la melé): en la serie no se muestra, pero en el mundo existe *(si Dintal se inscribe, lo decide el jugador)*. **No sería su primera melé:** ya ha combatido en unas cuantas en el Dominio (canon §6).
 
 | Personaje | Sabe al arrancar |
 |---|---|
@@ -48,16 +49,16 @@
 | **Dintal** | La boda de Renly y Margaery, la guerra, que Stannis también reclama el trono. **No sabe** lo de Loras y Renly ni que el matrimonio no se ha consumado. |
 | **Margaery** | Lo de Renly y Loras, y que su matrimonio no se ha consumado (como en la serie). Si se lo cuenta a su gemelo, lo decide la partida. |
 | **Renly** | Que su cuñado es el hombre más grande de su ejército. Quiere lucirlo *(cómo, sin fijar)*. |
-| **Brienne** | Lo que sabe en la serie. Es de las pocas personas del campamento con su misma estatura, o casi. |
+| **Brienne** | Lo que sabe en la serie. Es lo más parecido a su estatura que hay en el campamento, aunque Dintal le saca un palmo (unos 24 cm). |
 | **Olenna** | Viene al campamento cuando la serie lo dice. |
 
-**Escena de apertura sugerida:** el torneo del campamento al mediodía, con tiendas verdes y doradas. Loras cae ante una mujer enorme con armadura azul, y medio campamento se vuelve a mirar al único hombre más alto que ella.
+**Escena de apertura sugerida:** el torneo del campamento al mediodía, con tiendas verdes y doradas. Loras cae ante una mujer enorme con armadura azul, y medio campamento se vuelve a mirar al único hombre que le saca un palmo.
 
 ---
 
 ## OPCIÓN D — "EL GRANO DEL OESTE" (Altojardín, 297, ~un año antes de la serie)
 
-**Premisa:** un verano de lluvias ha podrido buena parte de la cosecha en **las tierras del Oeste**. Los graneros de los Lannister no llegan al invierno, y el único granero de sobra de los Siete Reinos es **el Dominio**. **Tywin Lannister viaja en persona a Altojardín** para comprar grano. No es idiota: sabe que si manda a un intendente, Mace se ofenderá y **Olenna le venderá el grano más caro**; en persona puede halagar a Mace y negociar cara a cara con la anciana. Viene con una escolta de capas rojas, un maestre y sus contadores; Kevan se queda gobernando Roca Casterly. Mace ha llamado a casa a su familia para recibirlo. **Dintal tiene 19 años** (ya mide sus 2,10 m).
+**Premisa:** un verano de lluvias ha podrido buena parte de la cosecha en **las tierras del Oeste**. Los graneros de los Lannister no llegan al invierno, y el único granero de sobra de los Siete Reinos es **el Dominio**. **Tywin Lannister viaja en persona a Altojardín** para comprar grano. No es idiota: sabe que si manda a un intendente, Mace se ofenderá y **Olenna le venderá el grano más caro**; en persona puede halagar a Mace y negociar cara a cara con la anciana. Viene con una escolta de capas rojas, un maestre y sus contadores; Kevan se queda gobernando Roca Casterly. Mace ha llamado a casa a su familia para recibirlo. **Dintal tiene 19 años** (ya mide sus 2,15 m).
 
 | Personaje | Sabe al arrancar |
 |---|---|

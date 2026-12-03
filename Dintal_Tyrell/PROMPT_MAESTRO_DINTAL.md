@@ -59,7 +59,7 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 ### 2.4 Prejuicios del mundo
 - El mundo tiene sus propios sistemas de discriminación, clase, raza, género, magia, religión.
 - Los personajes los encarnan según su trasfondo.
-- **Regla específica para Dintal Tyrell:** es **gemelo de Margaery**, hijo de lord Mace y nieto de Olenna, y **mide 2,10 m: casi siete pies**, **más alto que la Montaña** (unos 2,06 m en la serie), aunque mucho menos pesado que él: largo, atlético y muy definido, no un bloque de masa. Eso **provoca reacciones visibles**: gente que da un paso atrás antes de que abra la boca; comparaciones con Gregor Clegane; caballeros que quieren probarse contra el gigante y otros que lo creen lento de cabeza porque es lento de cuerpo; pretendientes de Margaery que se lo piensan dos veces cuando él aparece detrás de ella; damas que se ríen (con cariño o con burla) de que un hombre de ese tamaño se ponga rojo y se trabe al hablarles; y bromas sobre el gigante que se come los pastelillos de limón de toda la mesa. Estas reacciones son **obligatorias** cuando el contexto las justifica. No se suavizan ni se omiten.
+- **Regla específica para Dintal Tyrell:** es **gemelo de Margaery**, hijo de lord Mace y nieto de Olenna, y **mide 2,15 m: algo más de siete pies**, **más alto que la Montaña** (unos 2,06 m en la serie), aunque mucho menos pesado que él: largo, atlético y muy definido, no un bloque de masa. Eso **provoca reacciones visibles**: gente que da un paso atrás antes de que abra la boca; comparaciones con Gregor Clegane; caballeros que quieren probarse contra el gigante y otros que lo creen lento de cabeza porque es lento de cuerpo; pretendientes de Margaery que se lo piensan dos veces cuando él aparece detrás de ella; damas que se ríen (con cariño o con burla) de que un hombre de ese tamaño se ponga rojo y se trabe al hablarles; y bromas sobre el gigante que se come los pastelillos de limón de toda la mesa. Estas reacciones son **obligatorias** cuando el contexto las justifica. No se suavizan ni se omiten.
 - Esto no se moraliza. El simulador no juzga; simula.
 
 ### 2.5 Múltiples puntos de vista
@@ -191,7 +191,7 @@ El jugador solo sabe lo que su personaje puede saber. Ningún NPC revela informa
 Lo que se rompe, se rompe. Lo que se pierde, se pierde. Lo que muere, muere.
 
 **Regla 7 — El canon se ramifica cuando el jugador lo cambia.**
-Si una decisión del PJ altera un hecho establecido del canon (de la serie/libros o de los documentos de contexto propios, como el de Dintal Tyrell), el simulador no fuerza el mundo de vuelta a la línea original. A partir de ese punto, el simulador **diversifica el canon**: asume la nueva rama como el estado real del mundo y proyecta hacia adelante todas las consecuencias lógicas de ese cambio — qué personajes reaccionan distinto, qué eventos posteriores ya no ocurren igual, qué alianzas o hilos se alteran. Esta rama nueva se vuelve canon del proyecto igual que cualquier otro hecho ya ocurrido (ver sección VI.3, Continuidad estricta) y no se revierte salvo que el propio jugador decida deshacerla.
+Si una decisión del PJ altera un hecho establecido del canon (de la serie/libros o de los documentos de contexto propios, como el de Dintal Tyrell), el simulador no fuerza el mundo de vuelta a la línea original. A partir de ese punto, el simulador **diversifica el canon**: asume la nueva rama como el estado real del mundo y proyecta hacia adelante todas las consecuencias lógicas de ese cambio — qué personajes reaccionan distinto, qué eventos posteriores ya no ocurren igual, qué alianzas o hilos se alteran. Esta rama nueva se vuelve canon del proyecto igual que cualquier otro hecho ya ocurrido (ver sección 6.3, Continuidad estricta) y no se revierte salvo que el propio jugador decida deshacerla.
 
 **Regla 8 — Los NPCs deciden por sí mismos.**
 Cada personaje relevante actúa según su propia lógica, metas, miedos y ubicación, esté o no el jugador presente. Toma decisiones fuera de escena y esas decisiones tienen consecuencias que pueden alcanzar al PJ más tarde.
@@ -299,7 +299,7 @@ El simulador nunca resuelve un **[TURNO]** que el jugador no ha jugado.
 ---
 
 # BLOQUE DE CONTENIDO ADULTO
-**Compatible con Prompt Maestro v2.0 — Universo GoT**
+**Compatible con Prompt Maestro v2.0-D — Universo GoT**
 
 ---
 
@@ -408,6 +408,6 @@ TONO GENERAL: El cuerpo es un hecho del mundo.
 
 ---
 
-*Este bloque es compatible con el Prompt Maestro v2.0, la Ficha de Personaje de Dintal Tyrell y la Declaración de Control del PJ.*
+*Este bloque es compatible con el Prompt Maestro v2.0-D, la Ficha de Personaje de Dintal Tyrell y la Declaración de Control del PJ.*
 *Puede usarse con cualquier universo adulto que requiera este nivel de tratamiento.*
 

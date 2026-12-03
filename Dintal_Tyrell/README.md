@@ -2,7 +2,7 @@
 
 Partida propia de **Dintal Tyrell**, único personaje jugador.
 
-**Dintal Tyrell**, 20 años en 298 DC, gemelo de Margaery e hijo legítimo de Mace y Alerie. Es "el milagro" de Altojardín: a los 17 años alcanzó su altura máxima, **2,10 m (casi siete pies)**, más alto que la Montaña de la serie (unos 2,06 m), aunque mucho menos pesado que él. Es atlético y muy definido, algo lento, y maneja armas enormes: hachas, lanzas o cualquier cosa enorme. Es un gigante tímido con las damas, respeta a su madre y a su padre, protege a Margaery de los pretendientes insistentes, quiere a Loras, admira a Willas y a Garlan, y le gustan los dulces. Olenna dice que es "el mejor nieto que se puede pedir".
+**Dintal Tyrell**, 20 años en 298 DC, gemelo de Margaery e hijo legítimo de Mace y Alerie. Es "el milagro" de Altojardín: a los 17 años alcanzó su altura máxima, **2,15 m (algo más de siete pies)**, más alto que la Montaña de la serie (unos 2,06 m), aunque mucho menos pesado que él. Es atlético y muy definido, algo lento, y maneja armas enormes: hachas, lanzas o cualquier cosa enorme. Es un gigante tímido con las damas, respeta a su madre y a su padre, protege a Margaery de los pretendientes insistentes, quiere a Loras, admira a Willas y a Garlan, y le gustan los dulces. Olenna dice que es "el mejor nieto que se puede pedir".
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_DINTAL.md`: las reglas del simulador y la Declaración de Control del PJ.

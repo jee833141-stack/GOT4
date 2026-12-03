@@ -1,5 +1,5 @@
 # CANON — DINTAL TYRELL
-**Versión 1.3 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.4 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -30,7 +30,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | 281–283 | Rebelión de Robert. Altojardín lucha por los Targaryen (asedio de Bastión de Tormentas) y luego dobla la rodilla |
 | ~284–292 | Infancia en Altojardín. Dintal es un niño grande pero no anormal. Sigue a Garlan y a Willas a todas partes. **Garlan empieza a entrenarlo** en las armas |
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
-| **295** | **Con 17 años alcanza su altura máxima: 2,10 m** (casi siete pies) |
+| **295** | **Con 17 años alcanza su altura máxima: 2,15 m** (algo más de siete pies) |
 | 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan **se casa con Leonette Fossoway** y se marcha de Altojardín a las tierras que le llegan por su esposa *(año exacto, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
 | **297** | Mala cosecha en el Oeste. **La opción D empieza aquí**: Tywin viaja a Altojardín a comprar grano |
 | **298** | Muere Jon Arryn. **Las opciones A, B y C empiezan aquí o más tarde** (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299) |
@@ -52,8 +52,8 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 ## 3. APARIENCIA (cara: `referencia_dintal.webp`; cuerpo: `referencia_dintal_cuerpo.webp`)
 
 ### La altura, en medidas de Westeros
-- **2,10 m = casi siete pies** (6 pies y 11 pulgadas). En Westeros se mide en pies y pulgadas: así lo dirá cualquier personaje.
-- **La Montaña es más bajo.** En esta partida se usa la estatura de Gregor Clegane en la serie: **unos 2,06 m (6 pies y 9 pulgadas)**. **Dintal le saca unos 4 cm** (pulgada y media): de pie, uno junto al otro, Dintal es el más alto, y es Gregor quien tiene que levantar la vista. La gente común le llega al pecho.
+- **2,15 m = algo más de siete pies** (7 pies y media pulgada). En Westeros se mide en pies y pulgadas: así lo dirá cualquier personaje.
+- **La Montaña es más bajo.** En esta partida se usa la estatura de Gregor Clegane en la serie: **unos 2,06 m (6 pies y 9 pulgadas)**. **Dintal le saca unos 9 cm** (tres pulgadas y media): de pie, uno junto al otro, Dintal es el más alto, y es Gregor quien tiene que levantar la vista. La gente común le llega al pecho.
 - Pasa agachándose por muchas puertas. Las sillas, las camas y las armaduras se hacen a su medida, o no le sirven.
 
 ### El peso (dato del simulador)
