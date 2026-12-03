@@ -76,8 +76,39 @@
 
 ---
 
+## OPCIÓN E — "LOS JUEGOS DE LA REINA" (Desembarco del Rey, 297, ~un año antes de la serie)
+
+**Premisa:** la reina **Cersei** convoca en Desembarco unos **juegos de fuerza**: nada de justas ni caballos, solo hombres y peso. **En público**, son un homenaje a Robert, "el guerrero del Tridente", y una vuelta a los viejos juegos de los Primeros Hombres. **En privado**, Cersei quiere **humillar a su marido**: que la corte entera compare al rey gordo y borracho con hombres jóvenes y en forma, se apunte él o no. Por eso puso una regla: **se compite sin armadura y descubierto de cintura para arriba**, "como en los tiempos antiguos". Y por eso hizo levantar una **galería para las damas de la corte**: "que las damas vean por fin hombres de verdad", dijo, delante de Robert. Jon Arryn, la Mano, protestó por el gasto; Meñique encontró el dinero. Los Tyrell están invitados, como todas las grandes casas, y Mace no se lo pierde por nada: lleva a su gigante a lucirlo ante el rey. **Dintal tiene 19 años** (ya mide sus 2,15 m).
+
+**Las pruebas** *(el orden y los detalles se fijan la primera vez que importen)*:
+- **Las piedras:** levantar piedras redondas cada vez más pesadas y subirlas a un poyo.
+- **El tronco:** lanzar un tronco de pino que hay que voltear en el aire.
+- **El acarreo:** cargar sacos de grano (o un yunque) a lo largo del patio, a quien más lejos llegue.
+- **La cuerda:** tira y afloja, por equipos de casas.
+- **La lucha:** lucha a mano limpia, sin golpes, hasta derribar al otro de espaldas. La prueba final.
+
+**Premio:** una bolsa de dragones de oro *(cantidad sin fijar)* y la corona de laurel, que **entrega la reina en persona**.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Que hay juegos de fuerza en honor al rey, las pruebas, la regla de competir descubierto y que habrá una galería de damas mirando. Que su padre quiere que se inscriba *(si lo hace, lo decide el jugador)*. **No sabe** qué busca de verdad la reina. **No sabe** lo de Loras y Renly. |
+| **Cersei** | Para qué ha montado los juegos. No se lo ha dicho a nadie, aunque Jaime lo intuye. Le divierte la idea del gigante Tyrell: cuanto más grande sea el que gane, más pequeño parecerá Robert. Que lo use para algo más *(sin fijar; lo decide ella en la partida)*. |
+| **Robert** | Le han dicho que los juegos son en su honor, y se lo cree a medias. Ha jurado, con vino, que aún puede levantar cualquier piedra del reino. Si se inscribe y en qué, lo decide él en la partida (Regla 8). |
+| **Jaime** | Lo que sabe en la serie. Intuye la jugada de su hermana y le hace gracia. Desprecia los juegos de fuerza: un músculo no es una espada. |
+| **Gregor Clegane** | Viene a competir: Cersei lo ha invitado, y a los Lannister les conviene que gane uno de los suyos. Ha oído hablar del gigante de Altojardín. Es más bajo, pero mucho más pesado (canon §3). |
+| **Sandor Clegane** | Escolta a Joffrey. No compite. Mira a su hermano. |
+| **Mace** | Que el rey estará mirando y que su hijo es el hombre más grande del reino. No sospecha nada de la reina. |
+| **Loras** | En Desembarco, con Renly. Se ríe de los juegos: no hay caballos. Si compite *(sin fijar)*. |
+| **Renly** | Encantado con el espectáculo y con la galería de damas, por motivos que no son los de las damas. Quiere ver al gigante. |
+| **Jon Arryn, Meñique, Varys, Joffrey** | Lo que saben en la serie. De Dintal, el apellido, el tamaño y los rumores. |
+| **Margaery, Olenna, Alerie, Willas, Garlan** | En Altojardín *(si alguno viaja con Mace, lo fija el jugador; por defecto, no)*. |
+
+**Escena de apertura sugerida:** el patio de armas de la Fortaleza Roja a media mañana, con un sol que ya aprieta. La galería de las damas está llena de sedas y abanicos, la reina sentada en el centro. Los competidores se quitan el jubón entre risas y silbidos. Robert, con la copa en la mano, ríe más fuerte que nadie. Y cuando el gigante de Altojardín se quita la camisa, la galería entera se queda callada un momento, y Cersei sonríe mirando a su marido.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
-- En la opción D, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
+- En las opciones D y E, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
