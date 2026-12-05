@@ -141,33 +141,43 @@
 
 ---
 
-## OPCIÓN G — "EL JUGUETE DEL PRÍNCIPE" (Desembarco del Rey, 297, ~un año antes de la serie)
+## OPCIÓN G — "LA ROSA QUEMADA" (Desembarco del Rey, 297, ~un año antes de la serie)
 
-> **Arranca después de los hechos.** Lo que sigue ya ha ocurrido cuando empieza la partida, y manda sobre el canon (jerarquía, nivel 2). Excluyente con D y E. **Dintal tiene 19 años** y ya mide sus 2,15 m. Jon Arryn sigue vivo y es la Mano.
+> **Esta opción fija hechos anteriores a la apertura, con Dintal metido en ellos**, como hace la opción F. Lo que aquí se da por ocurrido manda sobre el canon (jerarquía, nivel 2). **Desde la apertura, lo que haga Dintal lo decide el jugador.**
 
-**Lo que ya ha pasado:**
-- **La visita.** Dintal viaja a Desembarco a ver a **Loras**, que vive en la corte como escudero y amigo de Renly. Viene con unos pocos hombres de la casa *(cuántos y quiénes, sin fijar)*. Mace, Olenna y Margaery se quedan en Altojardín.
-- **El banquete.** En un banquete en la Fortaleza Roja, **Joffrey** (unos 15 años) ve al gigante y decide que se ha encontrado **un juguete nuevo**. Lo mira toda la noche; Dintal no le da importancia *(si hubo palabras entre los dos, sin fijar)*.
-- **La tarde del vino.** Días después, **alguien le da vino a Joffrey** y **Meñique le deja caer una idea** que el príncipe ejecuta fatal *(qué buscaba de verdad Meñique, y si el vino fue cosa suya, sin fijar: Regla 1.3, nadie lo sabe al arrancar)*. Joffrey manda a **doce guardias Lannister**, jóvenes y recién llegados del Oeste, a la calle, con orden de **hacer arrodillarse al gigante Tyrell** ante el príncipe. No conocen ni a Cersei ni a Tywin en persona: a quien temen es a Joffrey, que está delante.
-- **La calle.** Dintal no se arrodilla. Uno de los guardias le **estrella una lámpara de aceite en la espalda** y le prende fuego. Ardiendo y desarmado o casi *(con qué peleó, sin fijar)*, **Dintal mata a ocho de los doce** antes de caer. Los cuatro restantes huyen o se quedan sin saber qué hacer *(sin fijar)*. Mucha gente lo ve.
-- **La mañana siguiente.** Joffrey, convencido de que a un príncipe no le pasa nada, va a **burlarse de su tío Renly y de Loras, delante de testigos**.
-- **La puerta.** Loras sale corriendo con sus hombres hacia su hermano, ignorando al príncipe. Joffrey monta una pataleta y **ordena a los guardias que no lo dejen salir**, también delante de testigos. Los guardias, sin saber qué hacer, obedecen. **Jaime** se entera, llega y hace lo que puede: abre el paso, porque sabe que su sobrino la ha liado.
-- **Ahora.** Dintal está **vivo pero grave**: quemaduras en la espalda y heridas de la pelea *(gravedad exacta y secuelas, sin fijar; Regla 4.2)*. Lo atiende **el maestre de Renly** *(no el Gran Maestre Pycelle)*. **Robert está de caza** y no ha vuelto. **Toda la ciudad sabe ya quién mandó a los guardias.** Un cuervo a Altojardín ha salido o está a punto de salir *(sin fijar)*.
+**Premisa:** Jon Arryn sigue vivo y es la Mano. **Dintal tiene 19 años** (ya mide sus 2,15 m) y ha viajado a Desembarco **a visitar a Loras**, que vive en la corte junto a Renly. Viene con unos pocos hombres de Altojardín *(cuántos y quiénes, sin fijar)*. El resto de la familia está en Altojardín.
+
+**Lo que ya ha pasado (los días antes de la apertura):**
+- **El banquete.** En un banquete de la corte, **Joffrey ve al gigante de Altojardín** por primera vez. Le fascina. Lo mira como mira a los perros de Sandor: algo grande que debería obedecerle. Piensa que ha encontrado **un juguete nuevo**.
+- **El vino y la idea.** Una tarde, alguien le da vino a Joffrey *(quién, sin fijar)*. Durante esa tarde le llega una idea: ver al gigante **de rodillas**, en público, delante de todos. **Oculto:** la idea salió de **Meñique**, que la dejó caer como quien no quiere la cosa. Lo que Meñique buscaba de verdad *(una humillación pequeña, un roce entre Lannister y Tyrell, otra cosa)* está **sin fijar**; lo seguro es que **no buscaba lo que pasó**: Joffrey lo ejecutó fatal. Nadie sabe que vino de Meñique, salvo el propio Meñique.
+- **La calle.** Joffrey manda a **doce guardias Lannister** a por Dintal, **en plena calle** *(cuál, sin fijar)*. Son **jóvenes y nuevos**: no conocen a Cersei ni a Tywin más que de nombre, pero al príncipe lo tienen delante, así que le temen más a él. Las órdenes son **hacerlo arrodillarse**. Empiezan **lanzándole una lámpara de aceite encendida a la espalda**. Dintal pelea. **Mata a ocho antes de caer.** Los cuatro que quedan **no consiguen arrodillarlo** *(cómo acabó exactamente la pelea, quién apareció y adónde fueron los cuatro supervivientes, sin fijar)*.
+- **Las heridas de Dintal.** **Quemaduras en la espalda** por el aceite y las heridas de la pelea *(gravedad exacta, cicatrices y secuelas, sin fijar; se fijan la primera vez que importen y no cambian)*. Lo atiende **el maestre de Renly**, en los aposentos de Renly en la Fortaleza Roja.
+- **La burla.** Al día siguiente, **Joffrey va a burlarse** de su tío Renly y de Loras, **delante de testigos**. Cree que, por ser el príncipe, no le va a pasar nada.
+- **La pataleta.** Loras sale corriendo con sus hombres hacia su hermano **e ignora a Joffrey**. Joffrey monta una pataleta y **ordena a los guardias que no le dejen salir**, delante de testigos. Los guardias no saben qué hacer y obedecen: le cierran el paso y lo desvían. Joffrey **quiere a Loras de rodillas también** y empieza a **insultar a los Tyrell abiertamente**. **Jaime** se entera, llega y hace lo que puede: abre paso a Loras y se lleva al príncipe *(qué dijo exactamente y a quién, sin fijar)*. Jaime sabe que su sobrino **la ha liado**.
+- **La ciudad lo sabe.** A la mañana de la apertura, **todo Desembarco sabe quién fue**: lo cuentan los testigos de la calle, los de la burla y los de la pataleta. Los guardias muertos tenían familia; los supervivientes, lengua.
+- **Robert está de caza** en el Bosque Real *(a cuántos días, y cuándo le llega la noticia, sin fijar)*.
+- **Jon Arryn** sabe que **esto ya no se arregla con una disculpa**. Los Tyrell son el granero del reino y el segundo ejército de los Siete Reinos, y la Corona no puede ser juez de su propio príncipe. Necesita **un mediador al que respete la mayoría, y no la Corona**: **Ned Stark**. Le escribe a Invernalia *(si Ned acepta, cómo y cuándo llega, lo decide la partida; Invernalia está a más de un mes, Regla de Oro 9)*.
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Lo que vivió hasta caer. Después, a ratos, por la fiebre. **No sabe** lo de Meñique ni lo de la puerta. **No sabe** lo de Loras y Renly. |
-| **Cersei** | Que su hijo mandó a los guardias, que ocho Lannister han muerto, que lo de la burla y la puerta tuvo testigos y que la ciudad entera lo comenta. Que Robert vuelve pronto. **No sabe** lo de Meñique *(salvo que la partida se lo dé)*. Su prioridad: proteger a Joffrey. |
-| **Jaime** | Lo de la puerta, porque estuvo. Que su sobrino la ha regado y que no hay forma limpia de taparlo. Lo que piensa de ocho guardias muertos contra un solo hombre ardiendo. |
-| **Joffrey** | Que nadie le ha castigado todavía. Que su madre está furiosa. Sigue creyendo que no le pasará nada. |
-| **Loras** | Que su hermano casi muere por un capricho del príncipe y que le cerraron la puerta. Furioso. |
-| **Renly** | Que Joffrey se burló de él en su cara y que el gigante está en manos de su maestre. Tiene la historia y testigos; cómo la usa, lo decide él. |
-| **Meñique** | Lo que hizo. Que nadie lo ha nombrado todavía. |
-| **Jon Arryn, Varys** | Lo que pasó en la calle y en la puerta. Varys, quizá algo más *(sin fijar)*. |
-| **Robert** | De caza. Se enterará al volver, o antes si alguien le manda jinete. |
-| **Mace, Olenna, Margaery** | En Altojardín. Lo sabrán cuando llegue el cuervo. |
+| **Dintal** | Lo que vivió: el banquete, la calle, la lámpara, la pelea, los ocho muertos. Que está herido y en los aposentos de Renly. **Si sabe que lo mandó Joffrey** lo fija la partida *(por defecto, los supervivientes lo gritaron: "¡orden del príncipe!")*. **No sabe** lo de Meñique, ni lo de la burla y la pataleta del día siguiente salvo que alguien se lo cuente. **No sabe** lo de Loras y Renly. |
+| **Loras** | Todo lo de su hermano y lo de la pataleta, en primera persona. Furioso. Lo que quiera hacer *(venganza, carta a Altojardín, otra cosa)* lo decide él en la partida. |
+| **Renly** | Que el gigante está en su cama, con su maestre, y que el príncipe se ha burlado de él delante de la corte. Le preocupa Loras más que nada. Le divierte poco. |
+| **Joffrey** | Que el gigante no se arrodilló. Que ocho guardias han muerto. Sigue creyendo que no le va a pasar nada. Que lo ha regañado Jaime, y eso no le gusta. |
+| **Cersei** | Todo lo que sabe la ciudad, y además que **Joffrey dio la orden** sin consultarla. **Preocupada**: por lo que hará Robert cuando vuelva (a Joffrey, y a ella), por lo que dirá su padre, por lo que harán Olenna y Mace, por el grano y las espadas del Dominio, y por lo que esto le hace a la imagen de su hijo como heredero. **No sabe** lo de Meñique. Que Jon Arryn ha escrito a Ned *(si lo sabe al arrancar, sin fijar; por defecto, se entera en la escena de apertura)*. |
+| **Jaime** | Lo que vio en el patio y lo que le ha contado la ciudad. Que su sobrino la ha liado y que él solo ha tapado lo que se podía tapar. Que la Guardia Real protege al príncipe, no lo que hace el príncipe. Si se lo dice así a Cersei, lo decide la partida. |
+| **Jon Arryn** | Todo, menos lo de Meñique. Que necesita a Ned. No se lo ha dicho a Cersei antes de mandar el cuervo *(sin fijar)*. |
+| **Meñique** | Todo, y lo suyo. Mira cómo crece lo que sembró. |
+| **Varys** | Casi todo. Si sabe o sospecha lo de Meñique, sin fijar. |
+| **Sandor Clegane** | Lo que se cuenta en la guardia. Le interesa el gigante que mató a ocho con la espalda ardiendo. |
+| **Robert** | Nada todavía. De caza. |
+| **Tywin** | En Roca Casterly. Nada todavía; se enterará por cuervo *(cuándo, sin fijar)*. |
+| **Olenna, Mace, Alerie, Margaery, Willas, Garlan** | En Altojardín. Nada todavía. **El cuervo de Loras o de Renly va de camino** *(si ya salió, sin fijar)*. Cuando llegue, lo que hagan lo decide cada uno en la partida. |
+| **Ned Stark** | En Invernalia. Nada todavía; le llega el cuervo de Jon cuando le llegue. |
 
-**Escena de apertura sugerida:** POV de **Cersei** y de **Jaime**, la noche después de la puerta. Las habitaciones de la reina, Joffrey castigado o no, y la ciudad hablando bajo las ventanas. El gigante, mientras, respira con dificultad en las estancias de Renly.
+**Escena de apertura sugerida (POV de Cersei y de Jaime; Dintal no está en escena):** los aposentos de la reina en el Torreón de Maegor, a primera hora, con las campanas de la ciudad sonando y el rumor de la calle colándose por las ventanas. Cersei no ha dormido. Jaime entra todavía con la capa blanca del día anterior. Ella quiere saber cuánto sabe la ciudad; él le dice que todo. Hablan de Joffrey, de Robert, de su padre, de los Tyrell y de los ocho muertos, y Cersei, que no lo dice, tiene miedo de lo que viene. A mitad de la conversación llega la noticia de que **Jon Arryn ha mandado un cuervo a Invernalia**. La escena termina con Cersei entendiendo que el asunto ya no está en manos de su familia.
+
+> En la apertura **no se narra nada de Dintal**: está herido, en otra parte del castillo. Lo que él haga, diga o sienta al despertar lo decide el jugador (Declaración de Control). El primer **[TURNO]** llega cuando la escena pase a él.
 
 ---
 
@@ -175,6 +185,6 @@
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
 - En la opción F, los sucesos de la serie hasta el arresto de Loras y Margaery ya han ocurrido, con Dintal en la guerra de Renly y en el Aguasnegras. Lo que pase desde la apertura lo decide la partida.
-- En la opción G, los hechos de la calle y de la puerta ya han ocurrido. Lo que pase desde la apertura lo decide la partida.
+- En la opción G, los hechos del banquete, la calle, la burla y la pataleta ya han ocurrido. Lo que pase desde la apertura lo decide la partida. Ned viene a Desembarco (si viene) como **mediador**, no como Mano, y Jon Arryn sigue vivo: si eso cambia lo que pasa en 298, el canon se ramifica (Regla de Oro 7).
 - En las opciones D, E y G, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

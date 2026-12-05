@@ -7,7 +7,7 @@ Partida propia de **Dintal Tyrell**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_DINTAL.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_DINTAL.md`: cronología, ficha, relaciones y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_DINTAL.md`: elegir la opción A (el pretendiente, en Altojardín), la B (el Torneo de la Mano), la C (el campamento de Renly), la D (Tywin viene a Altojardín a comprar grano, en 297), la E (los juegos de fuerza de Cersei en Desembarco, en 297) la F (Loras, preso por la Fe, nombra a Dintal campeón en su juicio por combate, hacia 301) o la G (Joffrey manda a doce guardias contra Dintal en Desembarco, en 297).
+3. `PUNTO_DE_ENTRADA_DINTAL.md`: elegir la opción A (el pretendiente, en Altojardín), la B (el Torneo de la Mano), la C (el campamento de Renly), la D (Tywin viene a Altojardín a comprar grano, en 297), la E (los juegos de fuerza de Cersei en Desembarco, en 297), la F (Loras, preso por la Fe, nombra a Dintal campeón en su juicio por combate, hacia 301) o la G (Joffrey manda a doce guardias contra Dintal en Desembarco y Jon Arryn llama a Ned como mediador, en 297).
 
 ## Material de apoyo
 - `referencia_dintal.webp`: imagen de referencia de la cara de Dintal.
