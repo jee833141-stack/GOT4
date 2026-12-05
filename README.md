@@ -11,5 +11,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Dintal_Tyrell/`](Dintal_Tyrell/) | Dintal Tyrell (gemelo gigante de Margaery) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencia |
 | [`Wiken_Stark/`](Wiken_Stark/) | Wiken Stark (gemelo menor de Robb) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Aliandra_Martell/`](Aliandra_Martell/) | Aliandra Martell (hermana pequeña de Doran, Elia y Oberyn) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
+| [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
