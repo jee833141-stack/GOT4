@@ -181,10 +181,35 @@
 
 ---
 
+## OPCIÓN H — "EL GIGANTE A SOLAS" (Desembarco del Rey, 297, variante de E)
+
+> **Variante de la opción E.** Vale todo lo de E (premisa de Cersei, pruebas, premio, regla de competir descubierto, galería de damas) **salvo lo que se cambia aquí**. Si se elige H, E no existe.
+
+**Premisa:** a Desembarco viajan **solo Mace y Dintal**. Mace, siendo Mace, **se vuelve a Altojardín por una tontería** *(cuál, sin fijar)* y deja a Dintal solo en la ciudad. Los juegos empiezan **un mes y medio después**. En ese tiempo, a Dintal le hacen pasar las **revisiones "estándar"** que la reina ha impuesto a los competidores, a la vista de las damas de la corte y de la propia reina. Ya ha pasado dos. Vive con **Loras y Renly**, y Loras solo tiene cabeza para Renly.
+
+**El trato secreto entre Olenna y Dintal:** cuando hay un jabalí demasiado grande, un pretendiente que espantar, una melé que ganar por la casa, un duelo, bandidos en los bosques o un problema que ella no resuelve con una carta, **Olenna llama a Dintal**. Es algo entre los dos: **nadie más sabe** que el tercer hijo de los Tyrell trabaja así para la familia. Fuera de eso, Dintal no sabe tratar con mujeres, y para eso está Margaery, de la que nunca se separa. Ahora está solo en una ciudad como esta.
+
+**La reina:** Cersei **se ha encaprichado del gigante**. Dintal la ve como la mujer más bella y más fría que ha conocido. Lo piensa, pero no lo dice. Aun así, se le nota: Olenna lo lee al instante, y si Olenna lo lee, Cersei también. Dintal se pone nervioso y en alerta, porque esa mujer lo mira **como a una presa**.
+
+**La llegada de Olenna:** Olenna llega **unos días antes de las pruebas**, justo a tiempo para enterarse de que **van a llamar a su nieto a la tercera revisión**. Lo que ve no le gusta: un tercer hijo así, solo en Desembarco, es un juguete para las damas de la corte. Va a cobrarle a Mace haberlo dejado solo, y se enfada más todavía al saber que lo dejó al cuidado de Loras y Renly.
+
+| Personaje | Cambia respecto a E |
+|---|---|
+| **Dintal** | Lleva mes y medio solo en Desembarco y ha pasado dos revisiones. Nota cómo lo mira la reina y se pone nervioso. Sigue sin saber lo de Loras y Renly. |
+| **Mace** | En Altojardín. No sabe en qué lío ha dejado a su hijo. Olenna se lo cobrará. |
+| **Olenna** | Acaba de llegar a Desembarco. Sabe lo que es Cersei y lo que es Desembarco, y ve cómo está su nieto. |
+| **Loras, Renly** | Viven con Dintal, pero están a lo suyo. |
+| **Cersei** | Se ha encaprichado de Dintal. Ha convocado la tercera revisión. Lo que pretende, lo decide ella en la partida. |
+| **Margaery** | En Altojardín. No está con su gemelo. |
+
+**Escena de apertura sugerida:** las habitaciones de Renly en la Fortaleza Roja, unos días antes de las pruebas. Olenna acaba de llegar y aún tiene el polvo del camino encima. Mientras mira a su nieto, que no sabe dónde meter las manos, llega un paje con el mensaje: la reina convoca a ser Dintal *(o "al señor Dintal", si no es caballero; sin fijar)* a su **tercera revisión**.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
 - En la opción F, los sucesos de la serie hasta el arresto de Loras y Margaery ya han ocurrido, con Dintal en la guerra de Renly y en el Aguasnegras. Lo que pase desde la apertura lo decide la partida.
 - En la opción G, los hechos del banquete, la calle, la burla y la pataleta ya han ocurrido. Lo que pase desde la apertura lo decide la partida. Ned viene a Desembarco (si viene) como **mediador**, no como Mano, y Jon Arryn sigue vivo: si eso cambia lo que pasa en 298, el canon se ramifica (Regla de Oro 7).
-- En las opciones D, E y G, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
+- En las opciones D, E, G y H, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

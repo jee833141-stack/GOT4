@@ -3,13 +3,13 @@
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
-> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E, F o G): manda **solo sobre el estado inicial del mundo**.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E, F, G o H): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§9 (Verdades ocultas) manda sobre §2–8**.
 > 4. **Ficha HTML** (`dintal_tyrell_ficha.html`), que es solo un resumen visual.
 >
 > Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_DINTAL.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
 >
-> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, o 297 en las opciones D, E y G; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fija ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
+> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, o 297 en las opciones D, E, G y H; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fija ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
@@ -32,7 +32,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | ~292–295 | **El estirón.** Entre los 14 y los 17 años no deja de crecer. Los sastres de la casa rehacen su ropa cada pocos meses y los maestres no saben explicarlo: ni Mace ni Alerie son gigantes. En Altojardín lo llaman **"el milagro"** |
 | **295** | **Con 17 años alcanza su altura máxima: 2,15 m** (algo más de siete pies) |
 | 295–298 | Aprende a manejar armas enormes (hachas, lanzas y lo que haga falta), porque con las ligeras su lentitud lo deja expuesto. Cuando Garlan **se casa con Leonette Fossoway** y se marcha de Altojardín a las tierras que le llegan por su esposa *(año exacto, sin fijar)*, sigue el entrenamiento con **el maestro de armas de la casa** *(nombre y carácter, sin fijar)*. Combate en **unas cuantas melés** de torneos del Dominio (ver §6). Se gana fama en el Dominio como "el gigante de Altojardín" |
-| **297** | **Las opciones D, E y G empiezan aquí** (son excluyentes). G: Joffrey manda a doce guardias contra Dintal en Desembarco. D: mala cosecha en el Oeste; Tywin viaja a Altojardín a comprar grano. E: Cersei convoca en Desembarco unos juegos de fuerza |
+| **297** | **Las opciones D, E, G y H empiezan aquí** (son excluyentes). H: variante de E; Mace deja solo a Dintal en Desembarco antes de los juegos. G: Joffrey manda a doce guardias contra Dintal en Desembarco. D: mala cosecha en el Oeste; Tywin viaja a Altojardín a comprar grano. E: Cersei convoca en Desembarco unos juegos de fuerza |
 | **298** | Muere Jon Arryn. **Las opciones A, B, C y F empiezan aquí o más tarde** (A: justo tras la muerte; B: el Torneo de la Mano; C: el campamento de Renly, en 299; F: el juicio por combate de Loras, hacia 301) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery y **Dintal 20** · Loras ~18 · Olenna ~70 · Joffrey ~16. Mace y Renly, las de la serie.
