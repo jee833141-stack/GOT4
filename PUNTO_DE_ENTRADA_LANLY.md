@@ -1,0 +1,89 @@
+# PUNTOS DE ENTRADA — LANLY BARATHEON
+**Compatible con `CANON_LANLY.md` v1.1 y `PROMPT_MAESTRO_LANLY.md`**
+
+> El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
+
+---
+
+## OPCIÓN A — "LA ARMADURA DEL TRIDENTE" (Desembarco del Rey, D−40)
+
+**Premisa:** Jon Arryn acaba de morir. Robert decide ir al Norte a pedirle a Ned que sea la Mano, y la familia real viaja con él. En el banquete de la víspera, borracho y nostálgico, **Robert le regala a Lanly el martillo y la armadura del Tridente** delante de toda la corte. Joffrey lo ve. Cersei también.
+
+| Personaje | Sabe o siente al arrancar |
+|---|---|
+| **Lanly** | Que Jon Arryn ha muerto, que su padre va a buscar a Ned Stark y que la familia viaja al Norte. Acaba de recibir la armadura |
+| **Robert** | Que quiere a Ned de Mano y a su hijo a su lado en el camino. Está borracho |
+| **Joffrey** | Su padre nunca le ha regalado nada. Resentido |
+| **Cersei** | Sonríe en la cena y está tensa en privado. Sabe que Jon Arryn investigaba |
+| **Jaime** | De guardia. Mira a Lanly más de la cuenta |
+| **Tyrion** | En la corte; viajará con la comitiva y seguirá luego hacia el Muro (como en la serie) |
+
+**Escena de apertura sugerida:** el salón del trono en el banquete, Robert en pie con la copa en alto, dos criados que entran cargando la armadura.
+
+---
+
+## OPCIÓN B — "LA ÚLTIMA CACERÍA DE JON ARRYN" (Bosque Real, D−90, Jon Arryn vivo)
+
+**Premisa:** Robert sale de caza con Lanly y una pequeña comitiva. Jon Arryn los acompaña, aunque ya no está para cazar, porque quiere hablar con el príncipe. Lleva semanas leyendo el libro de linajes, y Lanly es la única pieza que no le cuadra: el único hijo de pelo negro.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Lanly** | Que es una cacería más con su padre. Que lord Arryn está raro y viejo |
+| **Jon Arryn** | Casi toda la verdad. **No se la ha contado aún a nadie** salvo lo que en la serie compartió con Stannis. Le hace a Lanly preguntas que a él le parecen raras |
+| **Robert** | Nada. Quiere un jabalí |
+| **Cersei** | Que Arryn investiga. No está en la cacería |
+| **Stannis** | Lo que sabe en la serie |
+
+**Notas:**
+- **La armadura del Tridente aún no le ha sido regalada.**
+- **La muerte de Jon Arryn aún no ha ocurrido.** Lo que haga Lanly puede cambiarla o no (Regla de Oro 7).
+
+**Escena de apertura sugerida:** el Bosque Real al amanecer, perros, ojeadores, Robert ya bebiendo, y Jon Arryn que se acerca a caballo despacio, buscando al príncipe.
+
+---
+
+## OPCIÓN C — "EL PRÍNCIPE EN INVERNALIA" (Invernalia, D0)
+
+**Premisa:** la comitiva real entra en Invernalia, como en la serie. **Lanly llega a caballo con la armadura del Tridente**, que lleva desde que su padre se la regaló en Desembarco.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Lanly** | Que su padre viene a pedirle a Ned que sea la Mano. De los Stark, lo que cuenta Robert |
+| **Ned** | Aún no ha aceptado ser la Mano. Ve a Lanly por primera vez |
+| **Catelyn, Robb, Sansa, Arya, Bran, Rickon, Jon Nieve** | Lo que saben en la serie. Del príncipe, solo que existe |
+| **Joffrey** | Ya desprecia a los Stark. Lleva todo el viaje resentido por la armadura |
+| **Cersei y Jaime** | Lo que saben en la serie. **Bran aún no ha subido a la torre** |
+| **Tyrion** | Llega con la comitiva, como en la serie |
+
+**Escena de apertura sugerida:** el patio de Invernalia, los Stark en fila, el estandarte del venado que cruza la puerta, y los viejos norteños que estuvieron en el Tridente al reconocer la armadura.
+
+---
+
+## OPCIÓN D — "EL DÍA DEL NOMBRE DEL PRÍNCIPE" (Desembarco del Rey, ~D−365, Jon Arryn vivo)
+
+**Premisa:** Lanly cumple **diecisiete años**. Su día del nombre cae en la **fiesta de la Doncella**, que los septones celebran cada año con flores y con el "despertar" del año. No es la primavera de verdad: Westeros lleva casi ocho años de verano. Es el día del nombre del príncipe heredero, así que **muchas casas importantes acuden a Desembarco** a presentar regalos, buscar su favor y, más de una, ponerle delante a una hija.
+
+**Programa del día:** por la mañana, bendición en el Gran Septo de Baelor; a mediodía, audiencia de regalos en el salón del trono; por la tarde, torneo, y por la noche, banquete.
+
+| Personaje | Sabe o siente al arrancar |
+|---|---|
+| **Lanly** | Que es su día del nombre y que la ciudad está llena de señores |
+| **Robert** | Que su hijo cumple diecisiete y quiere celebrarlo a lo grande. Bebe desde el desayuno |
+| **Cersei** | Organiza el día. Vigila a quién le acercan al príncipe y con qué hija |
+| **Jon Arryn** | Ya trabaja con el libro de linajes, pero **aún no tiene la verdad**. Mira al príncipe moreno con atención |
+| **Joffrey** | Su día del nombre nunca se celebró así |
+| **Casas presentes** | Tyrell (Mace, Margaery, Loras), Arryn (Lysa y el pequeño Robin), Stannis con Selyse y Shireen, Renly, Ser Kevan Lannister en nombre de Tywin, Frey, Redwyne, Tarly, Florent, Tully (Edmure). **Ausentes:** los Stark (Ned envía un regalo por cuervo) y Dorne (manda un enviado, sin calor) |
+
+**Notas:**
+- **La armadura del Tridente aún no le ha sido regalada.**
+- **Jon Arryn muere dentro de un año si nada lo cambia** (Regla de Oro 7).
+- En el D0 Lanly sigue teniendo 17 años; cumple 18 poco después.
+
+**Escena de apertura sugerida:** las campanas del Gran Septo al amanecer, los estandartes que entran por la Puerta de los Dioses y por la Puerta del Rey, y los hermanos pequeños que llaman a la puerta del príncipe.
+
+---
+
+## Reglas comunes
+
+- Los viajes duran lo que duran (Regla de Oro 9): de Desembarco a Invernalia, un mes largo con la comitiva real.
+- Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
