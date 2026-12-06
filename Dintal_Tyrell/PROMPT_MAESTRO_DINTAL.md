@@ -3,7 +3,7 @@
 
 > **PRIORIDAD:** sigue la **jerarquía de documentos** del principio de `CANON_DINTAL.md`. Las reglas de comportamiento del simulador (Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) no forman parte de esa escala y no se modifican.
 >
-> **Orden de carga:** 1) este Prompt Maestro → 2) `CANON_DINTAL.md` → 3) el Punto de Entrada elegido (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E o F).
+> **Orden de carga:** 1) este Prompt Maestro → 2) `CANON_DINTAL.md` → 3) el Punto de Entrada elegido (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E, F, G o H).
 
 ---
 

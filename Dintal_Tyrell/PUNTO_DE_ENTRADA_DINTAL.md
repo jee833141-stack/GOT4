@@ -141,9 +141,75 @@
 
 ---
 
+## OPCIÓN G — "LA ROSA QUEMADA" (Desembarco del Rey, 297, ~un año antes de la serie)
+
+> **Esta opción fija hechos anteriores a la apertura, con Dintal metido en ellos**, como hace la opción F. Lo que aquí se da por ocurrido manda sobre el canon (jerarquía, nivel 2). **Desde la apertura, lo que haga Dintal lo decide el jugador.**
+
+**Premisa:** Jon Arryn sigue vivo y es la Mano. **Dintal tiene 19 años** (ya mide sus 2,15 m) y ha viajado a Desembarco **a visitar a Loras**, que vive en la corte junto a Renly. Viene con unos pocos hombres de Altojardín *(cuántos y quiénes, sin fijar)*. El resto de la familia está en Altojardín.
+
+**Lo que ya ha pasado (los días antes de la apertura):**
+- **El banquete.** En un banquete de la corte, **Joffrey ve al gigante de Altojardín** por primera vez. Le fascina. Lo mira como mira a los perros de Sandor: algo grande que debería obedecerle. Piensa que ha encontrado **un juguete nuevo**.
+- **El vino y la idea.** Una tarde, alguien le da vino a Joffrey *(quién, sin fijar)*. Durante esa tarde le llega una idea: ver al gigante **de rodillas**, en público, delante de todos. **Oculto:** la idea salió de **Meñique**, que la dejó caer como quien no quiere la cosa. Lo que Meñique buscaba de verdad *(una humillación pequeña, un roce entre Lannister y Tyrell, otra cosa)* está **sin fijar**; lo seguro es que **no buscaba lo que pasó**: Joffrey lo ejecutó fatal. Nadie sabe que vino de Meñique, salvo el propio Meñique.
+- **La calle.** Joffrey manda a **doce guardias Lannister** a por Dintal, **en plena calle** *(cuál, sin fijar)*. Son **jóvenes y nuevos**: no conocen a Cersei ni a Tywin más que de nombre, pero al príncipe lo tienen delante, así que le temen más a él. Las órdenes son **hacerlo arrodillarse**. Empiezan **lanzándole una lámpara de aceite encendida a la espalda**. Dintal pelea. **Mata a ocho antes de caer.** Los cuatro que quedan **no consiguen arrodillarlo** *(cómo acabó exactamente la pelea, quién apareció y adónde fueron los cuatro supervivientes, sin fijar)*.
+- **Las heridas de Dintal.** **Quemaduras en la espalda** por el aceite y las heridas de la pelea *(gravedad exacta, cicatrices y secuelas, sin fijar; se fijan la primera vez que importen y no cambian)*. Lo atiende **el maestre de Renly**, en los aposentos de Renly en la Fortaleza Roja.
+- **La burla.** Al día siguiente, **Joffrey va a burlarse** de su tío Renly y de Loras, **delante de testigos**. Cree que, por ser el príncipe, no le va a pasar nada.
+- **La pataleta.** Loras sale corriendo con sus hombres hacia su hermano **e ignora a Joffrey**. Joffrey monta una pataleta y **ordena a los guardias que no le dejen salir**, delante de testigos. Los guardias no saben qué hacer y obedecen: le cierran el paso y lo desvían. Joffrey **quiere a Loras de rodillas también** y empieza a **insultar a los Tyrell abiertamente**. **Jaime** se entera, llega y hace lo que puede: abre paso a Loras y se lleva al príncipe *(qué dijo exactamente y a quién, sin fijar)*. Jaime sabe que su sobrino **la ha liado**.
+- **La ciudad lo sabe.** A la mañana de la apertura, **todo Desembarco sabe quién fue**: lo cuentan los testigos de la calle, los de la burla y los de la pataleta. Los guardias muertos tenían familia; los supervivientes, lengua.
+- **Robert está de caza** en el Bosque Real *(a cuántos días, y cuándo le llega la noticia, sin fijar)*.
+- **Jon Arryn** sabe que **esto ya no se arregla con una disculpa**. Los Tyrell son el granero del reino y el segundo ejército de los Siete Reinos, y la Corona no puede ser juez de su propio príncipe. Necesita **un mediador al que respete la mayoría, y no la Corona**: **Ned Stark**. Le escribe a Invernalia *(si Ned acepta, cómo y cuándo llega, lo decide la partida; Invernalia está a más de un mes, Regla de Oro 9)*.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Lo que vivió: el banquete, la calle, la lámpara, la pelea, los ocho muertos. Que está herido y en los aposentos de Renly. **Si sabe que lo mandó Joffrey** lo fija la partida *(por defecto, los supervivientes lo gritaron: "¡orden del príncipe!")*. **No sabe** lo de Meñique, ni lo de la burla y la pataleta del día siguiente salvo que alguien se lo cuente. **No sabe** lo de Loras y Renly. |
+| **Loras** | Todo lo de su hermano y lo de la pataleta, en primera persona. Furioso. Lo que quiera hacer *(venganza, carta a Altojardín, otra cosa)* lo decide él en la partida. |
+| **Renly** | Que el gigante está en su cama, con su maestre, y que el príncipe se ha burlado de él delante de la corte. Le preocupa Loras más que nada. Le divierte poco. |
+| **Joffrey** | Que el gigante no se arrodilló. Que ocho guardias han muerto. Sigue creyendo que no le va a pasar nada. Que lo ha regañado Jaime, y eso no le gusta. |
+| **Cersei** | Todo lo que sabe la ciudad, y además que **Joffrey dio la orden** sin consultarla. **Preocupada**: por lo que hará Robert cuando vuelva (a Joffrey, y a ella), por lo que dirá su padre, por lo que harán Olenna y Mace, por el grano y las espadas del Dominio, y por lo que esto le hace a la imagen de su hijo como heredero. **No sabe** lo de Meñique. Que Jon Arryn ha escrito a Ned *(si lo sabe al arrancar, sin fijar; por defecto, se entera en la escena de apertura)*. |
+| **Jaime** | Lo que vio en el patio y lo que le ha contado la ciudad. Que su sobrino la ha liado y que él solo ha tapado lo que se podía tapar. Que la Guardia Real protege al príncipe, no lo que hace el príncipe. Si se lo dice así a Cersei, lo decide la partida. |
+| **Jon Arryn** | Todo, menos lo de Meñique. Que necesita a Ned. No se lo ha dicho a Cersei antes de mandar el cuervo *(sin fijar)*. |
+| **Meñique** | Todo, y lo suyo. Mira cómo crece lo que sembró. |
+| **Varys** | Casi todo. Si sabe o sospecha lo de Meñique, sin fijar. |
+| **Sandor Clegane** | Lo que se cuenta en la guardia. Le interesa el gigante que mató a ocho con la espalda ardiendo. |
+| **Robert** | Nada todavía. De caza. |
+| **Tywin** | En Roca Casterly. Nada todavía; se enterará por cuervo *(cuándo, sin fijar)*. |
+| **Olenna, Mace, Alerie, Margaery, Willas, Garlan** | En Altojardín. Nada todavía. **El cuervo de Loras o de Renly va de camino** *(si ya salió, sin fijar)*. Cuando llegue, lo que hagan lo decide cada uno en la partida. |
+| **Ned Stark** | En Invernalia. Nada todavía; le llega el cuervo de Jon cuando le llegue. |
+
+**Escena de apertura sugerida (POV de Cersei y de Jaime; Dintal no está en escena):** los aposentos de la reina en el Torreón de Maegor, a primera hora, con las campanas de la ciudad sonando y el rumor de la calle colándose por las ventanas. Cersei no ha dormido. Jaime entra todavía con la capa blanca del día anterior. Ella quiere saber cuánto sabe la ciudad; él le dice que todo. Hablan de Joffrey, de Robert, de su padre, de los Tyrell y de los ocho muertos, y Cersei, que no lo dice, tiene miedo de lo que viene. A mitad de la conversación llega la noticia de que **Jon Arryn ha mandado un cuervo a Invernalia**. La escena termina con Cersei entendiendo que el asunto ya no está en manos de su familia.
+
+> En la apertura **no se narra nada de Dintal**: está herido, en otra parte del castillo. Lo que él haga, diga o sienta al despertar lo decide el jugador (Declaración de Control). El primer **[TURNO]** llega cuando la escena pase a él.
+
+---
+
+## OPCIÓN H — "EL GIGANTE A SOLAS" (Desembarco del Rey, 297, variante de E)
+
+> **Variante de la opción E.** Vale todo lo de E (premisa de Cersei, pruebas, premio, regla de competir descubierto, galería de damas) **salvo lo que se cambia aquí**. Si se elige H, E no existe.
+
+**Premisa:** a Desembarco viajan **solo Mace y Dintal**. Mace, siendo Mace, **se vuelve a Altojardín por una tontería** *(cuál, sin fijar)* y deja a Dintal solo en la ciudad. Los juegos empiezan **un mes y medio después**. En ese tiempo, a Dintal le hacen pasar las **revisiones "estándar"** que la reina ha impuesto a los competidores, a la vista de las damas de la corte y de la propia reina. Ya ha pasado dos. Vive con **Loras y Renly**, y Loras solo tiene cabeza para Renly.
+
+**El trato secreto entre Olenna y Dintal:** cuando hay un jabalí demasiado grande, un pretendiente que espantar, una melé que ganar por la casa, un duelo, bandidos en los bosques o un problema que ella no resuelve con una carta, **Olenna llama a Dintal**. Es algo entre los dos: **nadie más sabe** que el tercer hijo de los Tyrell trabaja así para la familia. Fuera de eso, Dintal no sabe tratar con mujeres, y para eso está Margaery, de la que nunca se separa. Ahora está solo en una ciudad como esta.
+
+**La reina:** Cersei **se ha encaprichado del gigante**. Dintal la ve como la mujer más bella y más fría que ha conocido. Lo piensa, pero no lo dice. Aun así, se le nota: Olenna lo lee al instante, y si Olenna lo lee, Cersei también. Dintal se pone nervioso y en alerta, porque esa mujer lo mira **como a una presa**.
+
+**La llegada de Olenna:** Olenna llega **unos días antes de las pruebas**, justo a tiempo para enterarse de que **van a llamar a su nieto a la tercera revisión**. Lo que ve no le gusta: un tercer hijo así, solo en Desembarco, es un juguete para las damas de la corte. Va a cobrarle a Mace haberlo dejado solo, y se enfada más todavía al saber que lo dejó al cuidado de Loras y Renly.
+
+| Personaje | Cambia respecto a E |
+|---|---|
+| **Dintal** | Lleva mes y medio solo en Desembarco y ha pasado dos revisiones. Nota cómo lo mira la reina y se pone nervioso. Sigue sin saber lo de Loras y Renly. |
+| **Mace** | En Altojardín. No sabe en qué lío ha dejado a su hijo. Olenna se lo cobrará. |
+| **Olenna** | Acaba de llegar a Desembarco. Sabe lo que es Cersei y lo que es Desembarco, y ve cómo está su nieto. |
+| **Loras, Renly** | Viven con Dintal, pero están a lo suyo. |
+| **Cersei** | Se ha encaprichado de Dintal. Ha convocado la tercera revisión. Lo que pretende, lo decide ella en la partida. |
+| **Margaery** | En Altojardín. No está con su gemelo. |
+
+**Escena de apertura sugerida:** las habitaciones de Renly en la Fortaleza Roja, unos días antes de las pruebas. Olenna acaba de llegar y aún tiene el polvo del camino encima. Mientras mira a su nieto, que no sabe dónde meter las manos, llega un paje con el mensaje: la reina convoca a ser Dintal *(o "al señor Dintal", si no es caballero; sin fijar)* a su **tercera revisión**.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
 - En la opción F, los sucesos de la serie hasta el arresto de Loras y Margaery ya han ocurrido, con Dintal en la guerra de Renly y en el Aguasnegras. Lo que pase desde la apertura lo decide la partida.
-- En las opciones D y E, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
+- En la opción G, los hechos del banquete, la calle, la burla y la pataleta ya han ocurrido. Lo que pase desde la apertura lo decide la partida. Ned viene a Desembarco (si viene) como **mediador**, no como Mano, y Jon Arryn sigue vivo: si eso cambia lo que pasa en 298, el canon se ramifica (Regla de Oro 7).
+- En las opciones D, E, G y H, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
