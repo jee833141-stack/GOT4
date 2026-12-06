@@ -170,8 +170,8 @@ Se usan **edades de la serie**: **Joffrey y Steffon ~16 en 298 DC**. Las fechas 
 - Los sucesos de la serie **ocurren si nada los cambia**. Cualquier cambio ramifica el canon (Regla de Oro 7).
 
 ### 9.5 La profecía de Maggy la Rana
-- En la serie: *"El rey tendrá veinte hijos y tú tendrás tres"*. **Aquí Cersei tiene cuatro.**
-- **Cómo encaja:** *(sin fijar)*. Lecturas posibles: (a) los gemelos cuentan como un solo parto; (b) uno de los gemelos nunca debió nacer, y Cersei lo ha pensado; (c) Maggy se equivocó. El simulador **no elige por su cuenta**.
+- **En esta partida, Maggy dice cuatro:** *"El rey tendrá veinte hijos y tú tendrás cuatro. Oro serán sus coronas y oro sus mortajas."* La profecía encaja con los cuatro hijos de Cersei.
+- La escena ocurrió y Cersei la recuerda. Es la raíz de su miedo, como en la serie: teme por los **cuatro**, también por Steffon.
 - Nadie salvo Cersei conoce la profecía al arrancar.
 
 ---
