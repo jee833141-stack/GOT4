@@ -32,7 +32,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 | Momento | Evento |
 |---|---|
 | ~266 | Nace Cersei Lannister |
-| ~275 | **Nace Lancelot** en las Tierras del Oeste *(nombre real y familia: sin fijar; por defecto, segundo hijo de un caballero vasallo menor de los Lannister)* |
+| ~275 | **Nace Lancelot** en Valdecuerno, en las Tierras del Oeste, como **Hyildes Brax**, de la Casa Brax, vasallos de los Lannister *(lugar en la familia: sin fijar)* |
 | 283 | Fin de la Rebelión de Robert. Cersei se casa con Robert Baratheon |
 | ~287 | Lancelot llega a la Fortaleza Roja como paje del séquito Lannister |
 | **289** | **Rebelión de Greyjoy.** Su padre muere en el asalto a Pyke *(por defecto)*. En el banquete de la victoria, Robert humilla a Cersei delante de la corte. **El chico de 14 años es el único que no se ríe.** Esa noche ella lo manda llamar |
@@ -105,7 +105,7 @@ Desde 289 Lancelot no ha roto ninguna de las dos. **Ni siquiera Cersei ha vuelto
 - **Torreón de Maegor:** los aposentos de la reina y la celda de Lancelot, junto a la puerta de ella.
 - **Patio de armas de la Fortaleza Roja:** entrena al alba, cuando aún no hay nadie.
 - **El septo de la Fortaleza:** donde lo armaron caballero.
-- **Roca Casterly:** su tierra; no ha vuelto desde los 12 años.
+- **Valdecuerno:** su tierra, sede de la Casa Brax, en las Tierras del Oeste; no ha vuelto desde los 12 años.
 
 ---
 
@@ -145,7 +145,7 @@ Guarda su puerta. Lo ha oído y visto todo. Por la cara de Joffrey y de los otro
 **Quién lo sabe:** Lancelot, Cersei y Jaime saben que él lo sabe. Nadie más.
 
 ### 9.5 Su nombre real
-Bajo el yelmo está el hijo de una casa menor del Oeste, dado por muerto o desaparecido desde 289 *(casa y nombre: sin fijar)*. Alguien en la corte podría reconocerlo si le viera la cara *(quién: sin fijar)*.
+Bajo el yelmo está **Hyildes Brax**, de la Casa Brax de Valdecuerno, dado por muerto o desaparecido desde 289. Alguien en la corte podría reconocerlo si le viera la cara *(quién: sin fijar)*.
 **Quién lo sabe:** nadie más que él. Cersei lo sabía y prefirió olvidarlo.
 
 ---
@@ -156,7 +156,7 @@ Bajo el yelmo está el hijo de una casa menor del Oeste, dado por muerto o desap
 |---|---|
 | Su cara | Nadie desde 289 |
 | Su voz | Nadie desde 289 |
-| Su nombre real | Él |
+| Su nombre real (Hyildes Brax) | Él |
 | Que ama a Cersei | Cersei; lo sospechan Jaime y medio servicio |
 | El incesto | Lancelot, Cersei, Jaime (y en canon, Jon Arryn y Stannis, que lo investigaron) |
 | La doncella muerta | Cersei y Lancelot |
