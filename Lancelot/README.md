@@ -12,6 +12,7 @@ Partida propia de **ser Lancelot**, único personaje jugador.
 ## Material de apoyo
 - `referencia_lancelot.webp`: su armadura negra y su yelmo.
 - `referencia_lancelot_armadura_plata.webp`: armadura de plata con capa roja, para cuando no quiere ser reconocido.
+- `referencia_lancelot_rostro.webp`: su cara, bajo el yelmo.
 - `lancelot_ficha.html`: ficha visual (resumen del canon).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.

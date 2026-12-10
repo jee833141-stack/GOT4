@@ -51,7 +51,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 | Nombre | **Lancelot** (dado por Cersei). Nombre real *(sin fijar)* |
 | Título | Ser. Escudo juramentado de la reina |
 | Edad | ~23 años en 298 DC |
-| Aspecto | Armadura negra con grabados de plata y vetas rojas, yelmo cerrado con visor de rejilla, capa negra raída, faja roja. Pelo negro largo que asoma bajo el yelmo. **Cara: sin fijar** (nadie la ha visto; el jugador decide cómo es) |
+| Aspecto | Armadura negra con grabados de plata y vetas rojas, yelmo cerrado con visor de rejilla, capa negra raída, faja roja. **Rostro (fijado por el jugador, ver `referencia_lancelot_rostro.webp`):** pelo negro revuelto con mechones rojos, piel muy pálida, rasgos finos y atractivos, ojo izquierdo gris y **ojo derecho rojo**, cruzado por una cicatriz vertical |
 | Complexión | Alto y fibroso, hecho para la lanza *(altura exacta: sin fijar)* |
 | Armas | **Lanza** de guerra (siempre) y **espada corta** al costado. Lanza de justa en los torneos |
 | Voz | Nadie la ha oído desde 289. Puede hablar: no lo hace |
