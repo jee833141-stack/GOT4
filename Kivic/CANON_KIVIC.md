@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Elys Lafret, Vidich Hill, Vlimir y Dintal Tyrell, Lanly, Argella y Steffon Baratheon, Wiken Stark y Aliandra Martell **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Elys Lafret, Vidich Hill, Vlimir y Dintal Tyrell, Lanly, Argella y Steffon Baratheon, Wiken Stark, Aliandra Martell y Lancelot **no existen** en esta partida.
 
 ---
 

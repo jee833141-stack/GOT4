@@ -14,5 +14,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo menor de Joffrey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Kivic/`](Kivic/) | Kivic, el Caballero de las Putas (plebeyo, guardián de un burdel) | Prompt maestro, canon, puntos de entrada A–D, fichas de Kivic y Mirelle y referencias |
+| [`Lancelot/`](Lancelot/) | Ser Lancelot, el Caballero Mudo (escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
