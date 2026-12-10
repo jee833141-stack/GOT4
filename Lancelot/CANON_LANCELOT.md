@@ -48,7 +48,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 | Campo | Valor |
 |---|---|
-| Nombre | **Lancelot** (dado por Cersei). Nombre real *(sin fijar)* |
+| Nombre | **Lancelot** (dado por Cersei). Nombre real **Hyildes Brax**, de la **Casa Brax de Valdecuerno**, vasallos de los Lannister (fijado por el jugador en partida) |
 | Título | Ser. Escudo juramentado de la reina |
 | Edad | ~23 años en 298 DC |
 | Aspecto | Armadura negra con grabados de plata y vetas rojas, yelmo cerrado con visor de rejilla, capa negra raída, faja roja. **Rostro (fijado por el jugador, ver `referencia_lancelot_rostro.webp`):** pelo negro revuelto con mechones rojos, piel muy pálida, rasgos finos y atractivos, ojo izquierdo gris y **ojo derecho rojo**, cruzado por una cicatriz vertical |
