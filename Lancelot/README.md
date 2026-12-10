@@ -10,7 +10,8 @@ Partida propia de **ser Lancelot**, único personaje jugador.
 3. `PUNTO_DE_ENTRADA_LANCELOT.md`: elegir la opción A (la puerta de la torre), la B (el torneo de la Mano), la C (la Sala del Trono) o la D (el Torreón de Maegor).
 
 ## Material de apoyo
-- `referencia_lancelot.webp`: su armadura y su yelmo.
+- `referencia_lancelot.webp`: su armadura negra y su yelmo.
+- `referencia_lancelot_armadura_plata.webp`: armadura de plata con capa roja, para cuando no quiere ser reconocido.
 - `lancelot_ficha.html`: ficha visual (resumen del canon).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.
