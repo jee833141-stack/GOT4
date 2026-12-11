@@ -12,6 +12,7 @@ Partida propia de **Ren**, único personaje jugador.
 ## Material de apoyo
 - `referencia_ren.webp`: rostro de Ren.
 - `referencia_ren_armadura.webp`: su ropa y su armadura de un solo brazo.
+- `arma_katanas.webp`, `arma_wakizashi.webp`: sus armas (dos katanas y una wakizashi).
 - `ren_ficha.html`: ficha visual de Ren (resumen del canon).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.

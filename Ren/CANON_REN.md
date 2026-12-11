@@ -66,7 +66,15 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ## 4. ARMAS
 
-*(sin fijar: el jugador decide sus armas; por defecto, una espada larga curva de su tierra y una corta. Si aporta imágenes, se añaden aquí y en la ficha.)*
+Lleva **dos katanas y una wakizashi**, siempre encima.
+
+| Arma | Referencia | Notas |
+|---|---|---|
+| **Katana de empuñadura morada** | `arma_katanas.webp` (izquierda) | Hoja curva y limpia, guarda negra calada, collar dorado, vaina negra lacada atada con cordón morado *(nombre: sin fijar)* |
+| **Katana de empuñadura negra** | `arma_katanas.webp` (derecha) | Hoja curva con línea de temple ondulada, guarda negra, collar dorado, vaina negra lacada con cordón rojo y blanco *(nombre: sin fijar)* |
+| **Wakizashi** | `arma_wakizashi.webp` | Hoja corta de acero damasquinado, mango negro liso con remaches de bronce, collar dorado, vaina negra con un **demonio con cuernos y anilla** de bronce *(nombre: sin fijar)* |
+
+*(Si las katanas son de su tierra, regalo de su antiguo señor o ganadas en el camino: sin fijar.)*
 
 ## 5. RELACIONES (estado al arrancar)
 
@@ -93,7 +101,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 | Área | Nivel | Notas |
 |---|---|---|
 | **Matar** | **Perfecto** | Lo entrenaron para eso y para nada más |
-| **Esgrima** | **Maestra** | Técnicamente, una de las mejores espadas del mundo conocido |
+| **Katana y wakizashi** | **Maestra** | Pelea con una o con dos hojas. Técnicamente, una de las mejores espadas del mundo conocido |
 | **Velocidad, agilidad y acrobacia** | **Excepcional** | Atlético; salta, rueda, trepa. Sin armadura pesada nadie le sigue el ritmo |
 | **Resistencia a golpes** | **Baja** | Solo un brazo protegido: un golpe de espada larga o de maza bien dado puede matarlo o lisiarlo |
 | **Leer y escribir** | Su lengua: **sí**. Lengua común: **no** *(o casi)* | |

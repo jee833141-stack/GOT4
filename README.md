@@ -17,6 +17,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Lancelot/`](Lancelot/) | Lancelot, el Caballero Mudo (escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito de Jon Arryn y Lysa, hermano mayor de Robin) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Jian/`](Jian/) | Jian, el Príncipe de Seda (príncipe exiliado de Yi Ti, duelista invicto) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencia y sus armas |
-| [`Ren/`](Ren/) | Ren, la Espada sin Dueño (espada de alquiler de unas islas sin nombre del lejano este) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Ren/`](Ren/) | Ren, la Espada sin Dueño (espada de alquiler de unas islas sin nombre del lejano este) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencias y sus armas |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
