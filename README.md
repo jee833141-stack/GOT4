@@ -13,6 +13,7 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Aliandra_Martell/`](Aliandra_Martell/) | Aliandra Martell (hermana pequeña de Doran, Elia y Oberyn) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo menor de Joffrey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito de Jon Arryn y Lysa, hermano mayor de Robin) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Kivic/`](Kivic/) | Kivic, el Caballero de las Putas (plebeyo, guardián de un burdel) | Prompt maestro, canon, puntos de entrada A–D, fichas de Kivic y Mirelle y referencias |
 | [`Lancelot/`](Lancelot/) | Lancelot, el Caballero Mudo (escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Lancelot/`](Lancelot/) | Ser Lancelot, el Caballero Mudo (escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
