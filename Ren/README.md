@@ -2,7 +2,7 @@
 
 Partida propia de **Ren**, único personaje jugador.
 
-**Ren**, 27 años en 298 DC, **espada de alquiler** venida de unas **islas del lejano este a las que en Poniente nadie ha puesto nombre**. Sin señor fijo, vaga buscando **una causa que lo devuelva a su senda**. Es torpe en casi todo; lee y escribe su idioma, y de la lengua común solo sabe lo básico y lo habla con acento. Lo que mejor se le da es **matar**: lo entrenaron para eso. Atlético, rápido, ágil y acrobático, lleva la **armadura más ligera posible, con un solo brazo protegido**. Técnicamente, una de las espadas más grandes del mundo.
+**Ren**, 27 años en 298 DC, **espada de alquiler** venida de unas **islas del lejano este a las que en Poniente nadie ha puesto nombre**. Sin señor fijo, vaga buscando **una causa justa**: esa es su senda. Su señor hizo el harakiri; sus katanas y su wakizashi, de su tierra, fueron regalo suyo. Es torpe en casi todo; lee y escribe su idioma, y de la lengua común solo sabe lo básico y lo habla con acento. Lo que mejor se le da es **matar**: lo entrenaron para eso. Atlético, rápido, ágil y acrobático, lleva la **armadura más ligera posible, con un solo brazo protegido**. Técnicamente, una de las espadas más grandes del mundo.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_REN.md`: las reglas del simulador y la Declaración de Control del PJ.

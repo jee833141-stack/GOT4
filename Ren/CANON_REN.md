@@ -21,7 +21,7 @@
 
 Por los caminos de Poniente anda un extranjero de pelo negro y largo, vestido de blanco, con un solo brazo cubierto de láminas de acero. Habla poco y con acento. Tropieza con las costumbres, con las monedas y con las palabras. Viene de unas islas del lejano este a las que en Poniente nadie ha puesto nombre.
 
-Se llama **Ren**. Es **espada de alquiler**: no tiene señor fijo. Es torpe en casi todo, salvo en una cosa, para la que lo entrenaron desde niño: **matar**. Y en eso es, técnicamente, **una de las espadas más grandes que han pisado Poniente**. Vaga buscando **una causa que lo devuelva a su senda**.
+Se llama **Ren**. Es **espada de alquiler**: no tiene señor fijo. Es torpe en casi todo, salvo en una cosa, para la que lo entrenaron desde niño: **matar**. Y en eso es, técnicamente, **una de las espadas más grandes que han pisado Poniente**. Vaga buscando **una causa justa que lo devuelva a su senda**.
 
 ---
 
@@ -33,8 +33,8 @@ Las fechas son aproximadas; lo que manda es el orden.
 |---|---|
 | ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre *(nombre de las islas en su lengua, de su clan y de su familia: sin fijar)* |
 | Infancia | Lo entregan de niño a una escuela de guerreros *(cuál y por qué: sin fijar)*. Lo entrenan para una sola cosa: **matar**. Aprende a leer y escribir su lengua; nada más fuera de la espada |
-| Juventud | Sirve a un señor *(quién: sin fijar)* como espada juramentada |
-| ~290–293 | **Pierde su senda**: su señor muere, lo deshonra o lo expulsa *(qué pasó exactamente: sin fijar; ver §10.1)*. Se queda sin amo |
+| Juventud | Sirve a un señor *(nombre: sin fijar)* como espada juramentada. El señor le regala las dos katanas y la wakizashi |
+| ~290–293 | **Pierde su senda**: **su señor se quita la vida por harakiri** *(por qué: sin fijar)*. Ren se queda sin amo |
 | ~293–296 | Cruza el mar hacia el oeste. Pasa por Yi Ti, Qarth y las ciudades libres *(por dónde: sin fijar)*, alquilando la espada |
 | ~296 | Llega a Poniente *(por dónde: sin fijar; por defecto, Desembarco del Rey)* |
 | ~296–298 | **Vaga como espada de alquiler**: escolta, guardia, verdugo a sueldo. Nunca se queda con el mismo amo mucho tiempo. Su nombre empieza a correr por las posadas |
@@ -74,7 +74,7 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 | **Katana de empuñadura negra** | `arma_katanas.webp` (derecha) | Hoja curva con línea de temple ondulada, guarda negra, collar dorado, vaina negra lacada con cordón rojo y blanco *(nombre: sin fijar)* |
 | **Wakizashi** | `arma_wakizashi.webp` | Hoja corta de acero damasquinado, mango negro liso con remaches de bronce, collar dorado, vaina negra con un **demonio con cuernos y anilla** de bronce *(nombre: sin fijar)* |
 
-*(Si las katanas son de su tierra, regalo de su antiguo señor o ganadas en el camino: sin fijar.)*
+**Las tres hojas son de su tierra: regalo de su señor.** Son lo único que le queda de él (§10.1).
 
 ## 5. RELACIONES (estado al arrancar)
 
@@ -93,7 +93,7 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 ## 6. CARÁCTER DE REN
 
 - **Torpe en casi todo** lo que no es combatir: costumbres, dinero, cortesía, regateo, idioma.
-- **Vaga buscando una causa** que lo devuelva a su senda. *(Qué senda, y qué causa aceptaría: sin fijar; lo decide el jugador.)*
+- **Vaga buscando una causa justa** a la que servir: esa es su senda. *(Qué considera justo: lo decide el jugador.)*
 - (El simulador **no** decide nada de esto en escena: describe cómo lo ve el mundo. Ver Declaración de Control.)
 
 ## 7. HABILIDADES
@@ -128,7 +128,8 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
 ### 10.1 La senda perdida
-- Ren dejó de servir a su señor *(cómo: sin fijar; lo decide el jugador o se fija en silencio la primera vez que importe)*. En su tierra, un guerrero sin señor **no tiene lugar**. Por eso vaga.
+- **Su señor hizo el harakiri** *(por qué: sin fijar)*. Antes le había regalado sus tres hojas. En su tierra, un guerrero sin señor **no tiene lugar**.
+- **Su senda es servir a una causa justa.** Por eso vaga: busca una que merezca su espada.
 
 ### 10.2 Alguien lo quiere
 - Su fama ha llegado a **alguien con poder** *(quién: sin fijar; por defecto, Varys)*, que lo ve como **una herramienta**: matar a alguien importante sin que el golpe se atribuya a una casa de Poniente.
