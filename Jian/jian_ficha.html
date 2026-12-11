@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jian — El Príncipe de Seda</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#0a0908; --carbon:#141210; --plomo:#26211a; --oro:#b8bcc4; --oro2:#6e7380; --crema:#efe8d6; --gris:#a09684; --negro:#000; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--crema); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.75; }
+  header { background:var(--carbon); border-bottom:1px solid var(--plomo); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.32em; color:var(--oro2); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.4rem,7vw,4.5rem); font-weight:900; color:var(--oro); letter-spacing:.06em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .banda { background:var(--plomo); border-block:1px solid var(--oro2); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.22em; color:var(--gris); font-style:italic; }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--carbon); border:1px solid var(--plomo); border-left:3px solid var(--oro); padding:1.8rem 1.4rem; }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.28em; text-transform:uppercase; color:var(--oro2); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--plomo); }
+  .arma { display:block; max-width:100%; max-height:260px; margin:0 auto .4rem; border:1px solid var(--plomo); }
+  .armas { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.2rem; text-align:center; font-size:.9rem; }
+  .retrato { display:block; width:100%; max-width:360px; margin:0 auto; border:1px solid var(--oro2); }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--plomo); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.15em; color:var(--oro2); }
+  td:first-child { color:var(--oro); white-space:nowrap; }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  footer { text-align:center; color:var(--gris); font-size:.85rem; padding:0 1rem 3rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Yi Ti · Exiliado · Desembarco del Rey</div>
+  <h1>Jian</h1>
+  <p class="subtitulo">El Príncipe de Seda</p>
+</header>
+<div class="banda">Príncipe exiliado y duelista invicto · 21 años en 298 DC</div>
+<main>
+  <section class="bloque">
+    <div class="bloque-titulo">Identidad &amp; Apariencia</div>
+    <img class="retrato" src="referencia_jian.png" alt="Jian: pelo negro en coleta alta, chaqueta de seda azul, katana a la espalda, sentado en la nieve">
+    <table style="margin-top:1.4rem">
+      <tr><td>Nombre</td><td>Jian, de la sangre imperial de Yi Ti</td></tr>
+      <tr><td>Origen</td><td>Yi Ti, el Imperio Dorado</td></tr>
+      <tr><td>Edad</td><td>21 años</td></tr>
+      <tr><td>Cabello</td><td>Negro, largo, en coleta alta</td></tr>
+      <tr><td>Ojos</td><td>Gris azulados</td></tr>
+      <tr><td>Ropa</td><td>Seda azul pálido, pantalones negros, mitones negros. Nunca armadura</td></tr>
+      <tr><td>Oficio</td><td>Duelista</td></tr>
+      <tr><td>Letras</td><td>No sabe leer ni escribir</td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Armas</div>
+    <p style="margin-bottom:1.2rem">A diario, la katana y las kunais. En un duelo, todas.</p>
+    <div class="armas">
+      <div><img class="arma" src="arma_katana_blanca.webp" alt="Katana blanca"><b>Katana blanca</b><br><em>siempre · herencia de su casa</em></div>
+      <div><img class="arma" src="arma_kunais.webp" alt="Kunais"><b>Kunais</b><br><em>siempre</em></div>
+      <div><img class="arma" src="arma_bandolera_cuchillos.webp" alt="Bandolera de cuchillos"><b>Bandolera de cuchillos</b><br><em>duelos · ocho cuchillos</em></div>
+      <div><img class="arma" src="arma_dardo_de_cuerda.png" alt="Dardo de cuerda"><b>Dardo de cuerda</b><br><em>duelos</em></div>
+      <div><img class="arma" src="arma_arco.png" alt="Arco"><b>Arco</b><br><em>duelos y caza</em></div>
+    </div>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Habilidades</div>
+    <table>
+      <tr><th>Área</th><th>Nivel</th></tr>
+      <tr><td>Matar</td><td><b>Perfecto</b></td></tr>
+      <tr><td>Katana, kunais, cuchillos</td><td><b>Maestra</b></td></tr>
+      <tr><td>Dardo de cuerda, arco</td><td>Muy alta</td></tr>
+      <tr><td>Velocidad</td><td>Muy alta</td></tr>
+      <tr><td>Duelos</td><td>Invicto en Poniente</td></tr>
+      <tr><td>Aguantar golpes</td><td>Baja: no lleva armadura</td></tr>
+      <tr><td>Justa, guerra en formación</td><td>Nula o baja</td></tr>
+      <tr><td>Leer y escribir</td><td>Nada</td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Relaciones</div>
+    <ul>
+      <li><b>Robert:</b> lo llama "mi príncipe de seda". Lo protege mientras lo divierte.</li>
+      <li><b>Los caballeros:</b> lo retan por orgullo, dinero o venganza.</li>
+      <li><b>Meñique:</b> lleva las apuestas de sus duelos.</li>
+      <li><b>Varys:</b> sabe más de él de lo que dice.</li>
+      <li><b>Joffrey:</b> quiere verlo matar.</li>
+      <li><em>El simulador no decide lo que siente Jian: lo decide el jugador.</em></li>
+    </ul>
+  </section>
+</main>
+<footer>Resumen visual de CANON_JIAN.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
