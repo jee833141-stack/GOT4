@@ -31,7 +31,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 | Momento | Evento |
 |---|---|
-| ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre *(nombre de las islas en su lengua, de su clan y de su familia: sin fijar)* |
+| ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre. **Él las llama Japón** *(nombre de su familia: Sakata)* |
 | Infancia | Lo entregan de niño a una escuela de guerreros *(cuál y por qué: sin fijar)*. Lo entrenan para una sola cosa: **matar**. Aprende a leer y escribir su lengua; nada más fuera de la espada |
 | Juventud | Sirve a **su señor, Hanzo**, como espada juramentada. Hanzo le regala las dos katanas y la wakizashi |
 | ~290–293 | **Pierde su senda**: **su señor, Hanzo, se quita la vida por harakiri** **por deshonra** *(qué deshonra: sin fijar)*. Ren se queda sin amo |
@@ -46,7 +46,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ## 2. IDENTIDAD
 
-- **Nombre:** Ren *(el jugador puede cambiarlo antes de empezar)*. Su nombre completo y el de su clan *(sin fijar)*.
+- **Nombre:** **Ren Sakata**.
 - **Origen:** unas **islas del lejano este** sin nombre en Poniente (lo más parecido al Japón de nuestro mundo). En Poniente lo llaman **"el isleño"**, **"el extranjero de blanco"** o **"la espada de alquiler"**.
 - **Edad:** 27 años en 298 DC.
 - **Lengua:** su lengua natal. **Lee y escribe su idioma.** De la lengua común sabe **lo básico** y la habla **con acento**. No lee la lengua común *(o apenas: sin fijar)*.
