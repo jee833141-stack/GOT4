@@ -8,7 +8,7 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Vidich_Hill/`](Vidich_Hill/) | Vidich Hill (bastardo de Tywin) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Vlimir_Tyrell/`](Vlimir_Tyrell/) | Vlimir Tyrell (gemelo de Margaery) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Lanly_Baratheon/`](Lanly_Baratheon/) | Lanly Baratheon (primogénito de Robert y Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
-| [`Dintal_Tyrell/`](Dintal_Tyrell/) | Dintal Tyrell (gemelo gigante de Margaery) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencia |
+| [`Dintal_Tyrell/`](Dintal_Tyrell/) | Dintal Tyrell (gemelo gigante de Margaery) | Prompt maestro, canon, puntos de entrada A–G, ficha y referencia |
 | [`Wiken_Stark/`](Wiken_Stark/) | Wiken Stark (gemelo menor de Robb) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Aliandra_Martell/`](Aliandra_Martell/) | Aliandra Martell (hermana pequeña de Doran, Elia y Oberyn) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
