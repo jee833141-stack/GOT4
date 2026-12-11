@@ -1,0 +1,133 @@
+# CANON — REN
+**Versión 1.0 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+
+> **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
+> 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_REN.md`, opción A, B, C o D): manda **solo sobre el estado inicial del mundo**.
+> 3. **Este canon.** Dentro de él, **§10 (Verdades ocultas) manda sobre §2–9**.
+> 4. **Ficha HTML** (`ren_ficha.html`), que es solo un resumen visual.
+>
+> Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_REN.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
+>
+> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC). Lo que no aparece aquí no ha pasado todavía. En "Quién sabe qué" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
+>
+> **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
+>
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Elys Lafret, Vidich Hill, Vlimir y Dintal Tyrell, Lanly, Argella y Steffon Baratheon, Wiken Stark, Aliandra Martell, Kivic, Lancelot, Eddard Arryn y Jian **no existen** en esta partida.
+
+---
+
+## 0. EL PUNTO DE PARTIDA: UNA ESPADA SIN DUEÑO
+
+Por los caminos de Poniente anda un extranjero de pelo negro y largo, vestido de blanco, con un solo brazo cubierto de láminas de acero. Habla poco y con acento. Tropieza con las costumbres, con las monedas y con las palabras. Viene de unas islas del lejano este a las que en Poniente nadie ha puesto nombre.
+
+Se llama **Ren**. Es **espada de alquiler**: no tiene señor fijo. Es torpe en casi todo, salvo en una cosa, para la que lo entrenaron desde niño: **matar**. Y en eso es, técnicamente, **una de las espadas más grandes que han pisado Poniente**. Vaga buscando **una causa que lo devuelva a su senda**.
+
+---
+
+## 1. CRONOLOGÍA (encajada en el canon de la serie)
+
+Las fechas son aproximadas; lo que manda es el orden.
+
+| Momento | Evento |
+|---|---|
+| ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre *(nombre de las islas en su lengua, de su clan y de su familia: sin fijar)* |
+| Infancia | Lo entregan de niño a una escuela de guerreros *(cuál y por qué: sin fijar)*. Lo entrenan para una sola cosa: **matar**. Aprende a leer y escribir su lengua; nada más fuera de la espada |
+| Juventud | Sirve a un señor *(quién: sin fijar)* como espada juramentada |
+| ~290–293 | **Pierde su senda**: su señor muere, lo deshonra o lo expulsa *(qué pasó exactamente: sin fijar; ver §10.1)*. Se queda sin amo |
+| ~293–296 | Cruza el mar hacia el oeste. Pasa por Yi Ti, Qarth y las ciudades libres *(por dónde: sin fijar)*, alquilando la espada |
+| ~296 | Llega a Poniente *(por dónde: sin fijar; por defecto, Desembarco del Rey)* |
+| ~296–298 | **Vaga como espada de alquiler**: escolta, guardia, verdugo a sueldo. Nunca se queda con el mismo amo mucho tiempo. Su nombre empieza a correr por las posadas |
+| 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
+
+**Edades en 298:** **Ren 27** · los personajes de la serie: los suyos.
+
+---
+
+## 2. IDENTIDAD
+
+- **Nombre:** Ren *(el jugador puede cambiarlo antes de empezar)*. Su nombre completo y el de su clan *(sin fijar)*.
+- **Origen:** unas **islas del lejano este** sin nombre en Poniente (lo más parecido al Japón de nuestro mundo). En Poniente lo llaman **"el isleño"**, **"el extranjero de blanco"** o **"la espada de alquiler"**.
+- **Edad:** 27 años en 298 DC.
+- **Lengua:** su lengua natal. **Lee y escribe su idioma.** De la lengua común sabe **lo básico** y la habla **con acento**. No lee la lengua común *(o apenas: sin fijar)*.
+- **Fe:** la de sus islas *(cuál: sin fijar)*.
+- **Residencia en 298:** ninguna. **Vaga.** Duerme donde le pagan o donde cae.
+- **Oficio:** **espada de alquiler**. Sin señor fijo.
+
+## 3. APARIENCIA (según `referencia_ren.webp` y `referencia_ren_armadura.webp`)
+
+- **Complexión:** atlética, ágil y fibrosa *(altura: sin fijar; por defecto, 1,80 m)*.
+- Pelo **negro, muy largo y suelto**, con mechones sobre la cara.
+- Ojos **oscuros**, entrecerrados, con un tono rojizo en los párpados. Expresión tranquila, casi indolente.
+- Piel clara, rostro fino.
+- **Ropa:** **túnica blanca larga** de tela labrada, cuello alto cerrado con un broche de nudo; faja oscura con **cordones trenzados rojos y anaranjados** y una **sarta de cuentas rojas** a la cintura; **cordón rojo** atado al hombro; ropa interior oscura.
+- **Armadura mínima:** **un solo brazo protegido**: hombrera de láminas negras y doradas, manga de escamas de acero y brazal con cadena. Peto de láminas oscuro bajo la túnica, guantes de metal. En combate, a veces, **máscara de metal** sobre boca y nariz *(cuándo la lleva: sin fijar)*.
+- Cicatrices: *(sin fijar)*.
+
+## 4. ARMAS
+
+*(sin fijar: el jugador decide sus armas; por defecto, una espada larga curva de su tierra y una corta. Si aporta imágenes, se añaden aquí y en la ficha.)*
+
+## 5. RELACIONES (estado al arrancar)
+
+### Los que lo contratan
+- Señores menores, mercaderes y algún noble lo han contratado. **Lo usan y lo despiden.** Ninguno lo ha retenido *(quiénes: sin fijar; el simulador los fija la primera vez que importen)*.
+
+### Los caballeros
+- Para muchos es **un mercenario sin honor y sin casa**. Los que lo han visto pelear lo miran de otra forma.
+
+### Los que lo buscan
+- Su fama empieza a llegar a oídos de gente con poder: **quien necesite matar a alguien sin que su nombre aparezca** (Meñique, Varys, los Lannister, cualquier señor en guerra) puede buscarlo.
+
+### Nadie
+- **Ren no tiene a nadie** en Poniente. *(Amigos, amantes o conocidos fieles: sin fijar; lo decide el jugador.)*
+
+## 6. CARÁCTER DE REN
+
+- **Torpe en casi todo** lo que no es combatir: costumbres, dinero, cortesía, regateo, idioma.
+- **Vaga buscando una causa** que lo devuelva a su senda. *(Qué senda, y qué causa aceptaría: sin fijar; lo decide el jugador.)*
+- (El simulador **no** decide nada de esto en escena: describe cómo lo ve el mundo. Ver Declaración de Control.)
+
+## 7. HABILIDADES
+
+| Área | Nivel | Notas |
+|---|---|---|
+| **Matar** | **Perfecto** | Lo entrenaron para eso y para nada más |
+| **Esgrima** | **Maestra** | Técnicamente, una de las mejores espadas del mundo conocido |
+| **Velocidad, agilidad y acrobacia** | **Excepcional** | Atlético; salta, rueda, trepa. Sin armadura pesada nadie le sigue el ritmo |
+| **Resistencia a golpes** | **Baja** | Solo un brazo protegido: un golpe de espada larga o de maza bien dado puede matarlo o lisiarlo |
+| **Leer y escribir** | Su lengua: **sí**. Lengua común: **no** *(o casi)* | |
+| **Lengua común hablada** | **Básica**, con acento | Entiende más de lo que dice |
+| **Vida cotidiana, corte, política** | **Torpe** | No entiende las casas, el dinero de Poniente ni las cortesías |
+| **Guerra en formación, justa a caballo** | **Baja** | No es caballero |
+| **Puntos flojos** | Torpeza social, idioma, sin señor, extranjero, poca armadura | |
+
+## 8. POSICIÓN EN EL MUNDO (298)
+
+- **Bienes:** sus armas, su armadura, su ropa y algo de plata *(cuánta: sin fijar; por defecto, para unas semanas)*. **Caballo:** *(sin fijar; por defecto, ninguno)*.
+- **Fama:** en las posadas y entre mercenarios se habla del **extranjero de blanco**. En la corte, casi nadie ha oído hablar de él *(salvo Varys)*.
+- **Posición legal:** ninguna. Extranjero sin señor: si mata a quien no debe, nadie lo protege.
+
+## 9. QUIÉN SABE QUÉ (al arrancar)
+
+| Dato | Lo saben |
+|---|---|
+| Que es una espada de alquiler extranjera y temible | Mercenarios, posaderos y antiguos patrones |
+| De dónde viene exactamente | Nadie en Poniente |
+| Por qué perdió su senda (§10.1) | Solo Ren |
+| Que alguien quiere contratarlo para algo grande (§10.2) | Ese alguien |
+
+## 10. VERDADES OCULTAS (manda sobre §2–9)
+
+### 10.1 La senda perdida
+- Ren dejó de servir a su señor *(cómo: sin fijar; lo decide el jugador o se fija en silencio la primera vez que importe)*. En su tierra, un guerrero sin señor **no tiene lugar**. Por eso vaga.
+
+### 10.2 Alguien lo quiere
+- Su fama ha llegado a **alguien con poder** *(quién: sin fijar; por defecto, Varys)*, que lo ve como **una herramienta**: matar a alguien importante sin que el golpe se atribuya a una casa de Poniente.
+
+### 10.3 El mundo sigue su curso
+- Los sucesos de la serie **ocurren si nada los cambia**: Ned llega como Mano, el torneo de la Mano, la muerte de Robert, la caída de Ned, la guerra de los Cinco Reyes. **En una guerra, una espada como la suya vale mucho**, y todos los bandos querrán comprarla. Cualquier cambio ramifica el canon (Regla de Oro 7).
+
+---
+
+*Fin del canon. Continúa con: `PUNTO_DE_ENTRADA_REN.md`.*

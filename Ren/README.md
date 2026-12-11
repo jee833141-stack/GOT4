@@ -1,0 +1,17 @@
+# PARTIDA REN
+
+Partida propia de **Ren**, único personaje jugador.
+
+**Ren**, 27 años en 298 DC, **espada de alquiler** venida de unas **islas del lejano este a las que en Poniente nadie ha puesto nombre**. Sin señor fijo, vaga buscando **una causa que lo devuelva a su senda**. Es torpe en casi todo; lee y escribe su idioma, y de la lengua común solo sabe lo básico y lo habla con acento. Lo que mejor se le da es **matar**: lo entrenaron para eso. Atlético, rápido, ágil y acrobático, lleva la **armadura más ligera posible, con un solo brazo protegido**. Técnicamente, una de las espadas más grandes del mundo.
+
+## Orden de carga para la IA
+1. `PROMPT_MAESTRO_REN.md`: las reglas del simulador y la Declaración de Control del PJ.
+2. `CANON_REN.md`: cronología, ficha, relaciones, verdades ocultas y quién sabe qué. Encaja con el canon de la serie.
+3. `PUNTO_DE_ENTRADA_REN.md`: elegir la opción A (el contrato), la B (el Camino Real), la C (el torneo de la Mano) o la D (la guerra).
+
+## Material de apoyo
+- `referencia_ren.webp`: rostro de Ren.
+- `referencia_ren_armadura.webp`: su ropa y su armadura de un solo brazo.
+- `ren_ficha.html`: ficha visual de Ren (resumen del canon).
+
+Los datos marcados *(sin fijar)* en el canon los decide el jugador.
