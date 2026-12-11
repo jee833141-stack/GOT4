@@ -37,8 +37,9 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 | **~290 (8 años)** | **Eddard se da cuenta de que su madre no está bien de la cabeza** *(qué vio exactamente: sin fijar)*. Desde entonces lo sabe y lo calla |
 | ~290 | **Nace Robin.** Lysa vuelca en él toda su obsesión. Eddard pasa a segundo plano para ella, y casi lo agradece |
 | Infancia | Se cría entre el Nido de Águilas y Desembarco del Rey, donde Jon es Mano del Rey. **Va varias veces a la capital y le parece un asco**: la peste, la corte, las mentiras *(cuántas veces y cuánto tiempo, sin fijar)* |
-| ~292 en adelante | **Yohn Royce "Bronce"**, señor de Piedra de las Runas, se encarga de su formación: **entrena y estudia con él** *(si vive en Piedra de las Runas como pupilo o Royce va y viene al Nido: sin fijar)*. **No le gusta la espada**: con Royce se queda con **la lanza y el escudo**, a pie y a caballo |
+| ~292 en adelante | **Yohn Royce "Bronce"**, señor de Piedra de las Runas, se encarga de su formación: **entrena y estudia con él** en **Piedra de las Runas**, donde vive como pupilo. **No le gusta la espada**: con Royce se queda con **la lanza y el escudo**, a pie y a caballo |
 | ~294 en adelante | **Petyr Baelish** visita a Lysa y la corte. **A Eddard no le gusta nada** *(por qué empezó: sin fijar)*. Por eso **se rodea de los señores del Valle**: es con ellos con quien trata, no con la gente de su madre ni de la corte |
+| **~297 (15 años)** | **Vuelve al Nido de Águilas** tras sus años en Piedra de las Runas. Sigue viendo a Royce a menudo |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada; en la opción A, Jon sigue vivo) |
 
 **Edades en 298 (serie, aproximadas):** **Eddard 16** · Robin ~8 · Lysa ~mediados de los 30 · Jon ~ (serie, anciano) · Meñique ~ (serie) · Robb y Jon Nieve ~17 · Joffrey ~16.
@@ -51,7 +52,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 - **Casa:** Arryn del Nido de Águilas. Lema: *"Tan alto como el honor"*. Emblema: halcón y luna blancos sobre campo azul cielo.
 - **Posición:** **primogénito legítimo** de lord Jon Arryn, Mano del Rey, señor del Nido de Águilas y Defensor del Valle, y de lady Lysa Tully. **Heredero del Valle.** Hermano mayor de Robin.
 - **Edad:** 16 años en 298 DC. En Poniente, a los 16 un heredero ya es hombre: **no necesita regente**.
-- **Residencia en 298:** según el Punto de Entrada: con su padre en Desembarco o en el Nido de Águilas.
+- **Residencia en 298:** el **Nido de Águilas**, desde los 15. Antes, pupilo de Yohn Royce en Piedra de las Runas. En la opción A está de visita en Desembarco.
 - **Caballero:** todavía no *(cuándo y quién lo arma: sin fijar)*.
 
 ## 3. APARIENCIA (cara: `referencia_eddard.webp`; cuerpo: `referencia_eddard_cuerpo.webp`)
@@ -75,7 +76,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 
 ### Robin — el hermano pequeño
 - ~8 años. Enfermizo, mimado, con ataques de temblores, todavía mamando *(como en la serie)*. **Su madre no deja que nadie se le acerque.**
-- Lo que siente Eddard por él *(lo decide el jugador)*. Para el mundo, Robin es el hermano que no hereda.
+- **Eddard lo quiere.** Pero **no se mete mucho con su madre ni con su hermano**, para evitar problemas: con Lysa, acercarse a Robin es buscarse una escena. Para el mundo, Robin es el hermano que no hereda.
 
 ### Petyr Baelish, Meñique
 - **No le gusta nada.** Lo ve rondar a su madre y no se fía de su sonrisa.

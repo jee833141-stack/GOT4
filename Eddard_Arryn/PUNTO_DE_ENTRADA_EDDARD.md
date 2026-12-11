@@ -20,18 +20,20 @@
 
 ---
 
-## OPCIÓN B — "EL HALCÓN SIN PADRE" (camino del Valle, ~D−20)
+## OPCIÓN B — "EL HALCÓN SIN PADRE" (Nido de Águilas, ~D−20)
 
-**Premisa:** Jon ha muerto. Lysa ha huido de Desembarco con sus dos hijos sin despedirse del rey. Van por el Camino Alto hacia el Nido de Águilas. **Eddard es, desde hace días, el señor del Nido de Águilas.** Su madre aún no lo ha dicho en voz alta.
+**Premisa:** Jon Arryn ha muerto en Desembarco. Lysa ha huido de la capital con Robin sin despedirse del rey y sube por el Camino Alto hacia el Nido de Águilas. **Eddard está en el Nido**, donde vive desde los 15. La noticia le llega antes que su madre *(por cuervo o por un jinete adelantado: el simulador lo fija al empezar)*. **Desde ese momento, Eddard es el señor del Nido de Águilas.** Nadie lo ha dicho aún en voz alta.
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Eddard** | Que su padre murió de una fiebre, según el maestre Pycelle |
+| **Eddard** | Que su padre ha muerto. Lo que diga el mensaje (por defecto, "unas fiebres", según el maestre Pycelle) |
 | **Lysa** | La verdad. Ha escrito a Catelyn culpando a los Lannister |
+| **Robin** | Que su padre ha muerto y que su madre llora |
 | **Meñique** | Todo. Se ha quedado en Desembarco |
+| **Yohn Royce** | La noticia le llega a Piedra de las Runas casi a la vez *(sin fijar)* |
 | **Robert** | Que la viuda de su Mano se ha ido sin permiso. Busca nueva Mano |
 
-**Escena de apertura sugerida:** viento en el paso de montaña, la litera de Lysa cerrada, los caballeros del Valle mirando al nuevo señor y un jinete adelantándose para avisar a Yohn Royce.
+**Escena de apertura sugerida:** viento en las almenas blancas, el maestre del Nido con el papel en la mano, ser Vardis Egen esperando una orden que nadie le ha dado aún y, abajo en la montaña, la litera de Lysa subiendo.
 
 ---
 
