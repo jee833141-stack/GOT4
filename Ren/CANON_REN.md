@@ -33,8 +33,8 @@ Las fechas son aproximadas; lo que manda es el orden.
 |---|---|
 | ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre *(nombre de las islas en su lengua, de su clan y de su familia: sin fijar)* |
 | Infancia | Lo entregan de niño a una escuela de guerreros *(cuál y por qué: sin fijar)*. Lo entrenan para una sola cosa: **matar**. Aprende a leer y escribir su lengua; nada más fuera de la espada |
-| Juventud | Sirve a un señor *(nombre: sin fijar)* como espada juramentada. El señor le regala las dos katanas y la wakizashi |
-| ~290–293 | **Pierde su senda**: **su señor se quita la vida por harakiri** *(por qué: sin fijar)*. Ren se queda sin amo |
+| Juventud | Sirve a **su señor, Hanzo**, como espada juramentada. Hanzo le regala las dos katanas y la wakizashi |
+| ~290–293 | **Pierde su senda**: **su señor, Hanzo, se quita la vida por harakiri** *(por qué: sin fijar)*. Ren se queda sin amo |
 | ~293–296 | Cruza el mar hacia el oeste. Pasa por Yi Ti, Qarth y las ciudades libres *(por dónde: sin fijar)*, alquilando la espada |
 | ~296 | Llega a Poniente *(por dónde: sin fijar; por defecto, Desembarco del Rey)* |
 | ~296–298 | **Vaga como espada de alquiler**: escolta, guardia, verdugo a sueldo. Nunca se queda con el mismo amo mucho tiempo. Su nombre empieza a correr por las posadas |
@@ -74,7 +74,7 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 | **Katana de empuñadura negra** | `arma_katanas.webp` (derecha) | Hoja curva con línea de temple ondulada, guarda negra, collar dorado, vaina negra lacada con cordón rojo y blanco *(nombre: sin fijar)* |
 | **Wakizashi** | `arma_wakizashi.webp` | Hoja corta de acero damasquinado, mango negro liso con remaches de bronce, collar dorado, vaina negra con un **demonio con cuernos y anilla** de bronce *(nombre: sin fijar)* |
 
-**Las tres hojas son de su tierra: regalo de su señor.** Son lo único que le queda de él (§10.1).
+**Las tres hojas son de su tierra: regalo de su señor, Hanzo.** Son lo único que le queda de él (§10.1).
 
 ## 5. RELACIONES (estado al arrancar)
 
@@ -128,7 +128,7 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
 ### 10.1 La senda perdida
-- **Su señor hizo el harakiri** *(por qué: sin fijar)*. Antes le había regalado sus tres hojas. En su tierra, un guerrero sin señor **no tiene lugar**.
+- **Su señor, Hanzo, hizo el harakiri** *(por qué: sin fijar)*. Antes le había regalado sus tres hojas. En su tierra, un guerrero sin señor **no tiene lugar**.
 - **Su senda es servir a una causa justa.** Por eso vaga: busca una que merezca su espada.
 
 ### 10.2 Alguien lo quiere
