@@ -31,7 +31,7 @@
 | **Meñique** | Todo. Se ha quedado en Desembarco |
 | **Robert** | Que la viuda de su Mano se ha ido sin permiso. Busca nueva Mano |
 
-**Escena de apertura sugerida:** viento en el paso de montaña, la litera de Lysa cerrada, los caballeros del Valle mirando al nuevo señor sin saber aún cómo tratarlo.
+**Escena de apertura sugerida:** viento en el paso de montaña, la litera de Lysa cerrada, los caballeros del Valle mirando al nuevo señor y un jinete adelantándose para avisar a Yohn Royce.
 
 ---
 

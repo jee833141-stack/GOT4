@@ -37,8 +37,8 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 | **~290 (8 años)** | **Eddard se da cuenta de que su madre no está bien de la cabeza** *(qué vio exactamente: sin fijar)*. Desde entonces lo sabe y lo calla |
 | ~290 | **Nace Robin.** Lysa vuelca en él toda su obsesión. Eddard pasa a segundo plano para ella, y casi lo agradece |
 | Infancia | Se cría entre el Nido de Águilas y Desembarco del Rey, donde Jon es Mano del Rey. **Va varias veces a la capital y le parece un asco**: la peste, la corte, las mentiras *(cuántas veces y cuánto tiempo, sin fijar)* |
-| ~292 en adelante | Entrena armas. **No le gusta la espada**: se queda con **la lanza y el escudo**, a pie y a caballo *(con quién entrenó: sin fijar; por defecto, los maestros de armas del Nido y los caballeros de su padre)* |
-| ~294 en adelante | **Petyr Baelish** visita a Lysa y la corte. **A Eddard no le gusta nada** *(por qué empezó: sin fijar)* |
+| ~292 en adelante | **Yohn Royce "Bronce"**, señor de Piedra de las Runas, se encarga de su formación: **entrena y estudia con él** *(si vive en Piedra de las Runas como pupilo o Royce va y viene al Nido: sin fijar)*. **No le gusta la espada**: con Royce se queda con **la lanza y el escudo**, a pie y a caballo |
+| ~294 en adelante | **Petyr Baelish** visita a Lysa y la corte. **A Eddard no le gusta nada** *(por qué empezó: sin fijar)*. Por eso **se rodea de los señores del Valle**: es con ellos con quien trata, no con la gente de su madre ni de la corte |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada; en la opción A, Jon sigue vivo) |
 
 **Edades en 298 (serie, aproximadas):** **Eddard 16** · Robin ~8 · Lysa ~mediados de los 30 · Jon ~ (serie, anciano) · Meñique ~ (serie) · Robb y Jon Nieve ~17 · Joffrey ~16.
@@ -80,6 +80,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 ### Petyr Baelish, Meñique
 - **No le gusta nada.** Lo ve rondar a su madre y no se fía de su sonrisa.
 - Meñique es el de la serie. Para él, **Eddard es un problema** que no estaba en sus planes (§9.3). Lo trata con cortesía impecable.
+- El rechazo de Eddard es la razón de que **se apoye en los señores del Valle** y no en el círculo de su madre.
 
 ### Los Stark
 - **Ned Stark** es el hombre por el que le pusieron el nombre *(si lo ha conocido en persona: sin fijar; por defecto, una o dos veces, de niño)*.
@@ -91,8 +92,14 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 ### El rey y la corte
 - **Robert** es el amigo de su padre y su "tío" de crianza. **Desembarco le parece un asco.** De Cersei, Joffrey y los demás *(sin fijar; de oídas y de sus visitas)*.
 
+### Yohn Royce "Bronce" — el maestro
+- Señor de Piedra de las Runas, el más poderoso y respetado de los vasallos del Valle. El de la serie: severo, honorable, desconfiado de Meñique.
+- **Entrena y estudia con Eddard** desde niño: armas (lanza y escudo), pero también historia, leyes del Valle y cómo se manda. **Es lo más parecido a un segundo padre** que tiene Eddard *(cuánto lo quiere cada uno: sin fijar)*.
+- Royce tampoco soporta a Meñique. En eso se entienden sin hablarlo.
+
 ### Los señores del Valle
-- **Yohn Royce "Bronce"**, de Piedra de las Runas, y los demás (Redfort, Corbray, Waynwood, Hunter, Belmore…) conocen al heredero. Qué opina cada uno *(sin fijar)*.
+- **Eddard se relaciona sobre todo con ellos**, en buena parte por su disgusto con Meñique: prefiere la mesa de los señores del Valle a la de su madre y a la corte de Desembarco.
+- Los conoce en persona: Redfort, Corbray, Waynwood (lady Anya), Hunter, Belmore, Templeton… y a sus hijos *(con cuáles tiene más trato o amistad: sin fijar)*. **Lo ven como su heredero**, uno de los suyos. Qué opina de él cada uno en concreto *(sin fijar)*.
 - **Ser Vardis Egen**, capitán de la guardia del Nido *(como en la serie)*.
 - **Mord**, el carcelero de las celdas del cielo.
 
@@ -113,7 +120,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 | **Espada** | **Media-baja** | La aprendió porque tocaba. **No le gusta** |
 | **Equitación** | Buena | Montañas del Valle: mulas en los caminos del Nido, caballos abajo |
 | **Letras, historia, cortesía** | Sí | Hijo de la Mano del Rey, educado por maestres |
-| **Corte y política** | Vista de cerca | Ha visto Desembarco y no le gustó. Sabe lo que es |
+| **Corte y política** | Vista de cerca | Ha visto Desembarco y no le gustó. Conoce bien la política del Valle y a sus señores, de la mano de Royce |
 | **Combate real** | **Ninguno** | Nunca ha luchado a muerte |
 | **Puntos flojos** | *(sin fijar)* | Lo decide el jugador |
 
@@ -131,7 +138,8 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 | Que es el primogénito y heredero de Jon Arryn | Público |
 | Que Lysa no está bien | Eddard, Jon, el servicio del Nido y quien la trate de cerca. En la corte, rumor |
 | Que a Eddard no le gusta Meñique | Eddard. Meñique lo nota *(sin fijar desde cuándo)* |
-| Que prefiere la lanza a la espada | Su casa y sus maestros de armas |
+| Que prefiere la lanza a la espada | Su casa, Yohn Royce y los señores del Valle |
+| Que lo forma Yohn Royce y que trata sobre todo con los señores del Valle | El Valle entero; Lysa y Meñique |
 | Lo que Jon investiga (§9.1) | Jon y Stannis. **Eddard no** |
 | Quién mató a Jon (§9.2) | Lysa y Meñique. **Eddard no** |
 
@@ -146,7 +154,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 
 ### 9.3 El problema de Meñique
 - En la serie, el plan de Meñique pasa por casarse con Lysa y gobernar el Valle a través de un señor niño, Robin.
-- **Con Eddard vivo, ese plan no funciona**: el señor del Valle es un hombre de 16 años que no lo quiere cerca. Meñique **lo sabe** y busca otro camino: ganárselo, desacreditarlo, ponerlo contra su madre, **o quitarlo de en medio** *(cómo y cuándo: lo decide la partida, según la lógica de Meñique)*.
+- **Con Eddard vivo, ese plan no funciona**: el señor del Valle es un hombre de 16 años que no lo quiere cerca. Además, Eddard **tiene detrás a Yohn Royce y a los señores del Valle**, que lo ven como uno de los suyos y desconfían de Meñique. Meñique **lo sabe** y busca otro camino: ganárselo, desacreditarlo, ponerlo contra su madre, **o quitarlo de en medio** *(cómo y cuándo: lo decide la partida, según la lógica de Meñique)*.
 - **Lysa** puede ser su herramienta: si Meñique le hace creer que Eddard es un peligro para Robin, Lysa es capaz de cualquier cosa.
 
 ### 9.4 Lysa y Meñique
