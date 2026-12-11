@@ -149,6 +149,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ### 10.1 Es príncipe de verdad
 - Jian es **hijo de un emperador de Yi Ti**: el decimotercero de sus veintiséis hijos, nacido de una concubina. En su tierra, **tiene derecho al trono** si los herederos que lo preceden mueren. Por eso lo quieren muerto.
+- **Su familia:** su clan reinó varios años antes del golpe. Su abuela, concubina, mató a 46 mujeres para llegar a emperatriz. Su padre, de joven, ahorcó a 7 clanes (unas 560 personas). En el golpe, su tío tomó el poder. **De los 26 hijos del emperador solo queda Jian.**
 - **Las concubinas en Yi Ti:** allí no existe la idea ponienti de "bastardo". Los hijos de las concubinas son hijos legítimos del emperador. Entregar a un concubino o una concubina al emperador o a la emperatriz es la forma que tiene un clan de entrar en la élite.
 - **Varys** lo sabe por sus pajaritos de Qarth y lo ha anotado como **una pieza útil algún día**.
 
