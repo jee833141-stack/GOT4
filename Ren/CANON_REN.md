@@ -34,7 +34,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 | ~271 | **Nace Ren** en unas **islas del lejano este**, más allá de Yi Ti y del mar de Jade, que en Poniente no tienen nombre. **Él las llama Japón** *(nombre de su familia: Sakata)* |
 | Infancia | Lo entregan de niño a una escuela de guerreros *(cuál y por qué: sin fijar)*. Lo entrenan para una sola cosa: **matar**. Aprende a leer y escribir su lengua; nada más fuera de la espada |
 | Juventud | Sirve a **su señor, Hanzo**, como espada juramentada. Hanzo le regala las dos katanas y la wakizashi |
-| ~290–293 | **Pierde su senda**: **su señor, Hanzo, se quita la vida por harakiri** **por deshonra** *(qué deshonra: sin fijar)*. Ren se queda sin amo |
+| ~290–293 | **Pierde su senda**: **su señor, Hanzo, se quita la vida por harakiri**: había matado al hombre que abusó de su hija. Ren le corta la cabeza para acabar con su sufrimiento (§10.1). Ren se queda sin amo |
 | ~293–296 | Cruza el mar hacia el oeste. Pasa por Yi Ti, Qarth y las ciudades libres *(por dónde: sin fijar)*, alquilando la espada |
 | ~296 | Llega a Poniente *(por dónde: sin fijar; por defecto, Desembarco del Rey)* |
 | ~296–298 | **Vaga como espada de alquiler**: escolta, guardia, verdugo a sueldo. Nunca se queda con el mismo amo mucho tiempo. Su nombre empieza a correr por las posadas |
@@ -128,7 +128,7 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
 ### 10.1 La senda perdida
-- **Su señor, Hanzo, hizo el harakiri** **por deshonra** *(qué deshonra: sin fijar)*. Antes le había regalado sus tres hojas. En su tierra, un guerrero sin señor **no tiene lugar**.
+- **Su señor, Hanzo, hizo el harakiri**: había matado a un hombre que abusó de su hija, y **no dejó que Ren lo hiciera por él**. Murió con honor, con un corte en el abdomen. **Ren fue quien le cortó la cabeza** para acabar con su sufrimiento, como dicta la costumbre, y Hanzo agradeció que fuera él. Después, Ren se marchó. Antes le había regalado sus tres hojas. En su tierra, un guerrero sin señor **no tiene lugar**.
 - **Su senda es servir a una causa justa.** Por eso vaga: busca una que merezca su espada.
 
 ### 10.2 Alguien lo quiere
