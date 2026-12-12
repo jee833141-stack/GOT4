@@ -46,11 +46,11 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ## 2. IDENTIDAD
 
-- **Nombre:** **Ren Sakata**, del **dojo Shimizu**, donde lo formaron.
+- **Nombre:** **Ren Sakata**, del **clan Víbora Blanca**, formado en el **dojo Shimizu**.
 - **Origen:** unas **islas del lejano este** sin nombre en Poniente (lo más parecido al Japón de nuestro mundo). En Poniente lo llaman **"el isleño"**, **"el extranjero de blanco"** o **"la espada de alquiler"**.
 - **Edad:** 27 años en 298 DC.
 - **Lengua:** su lengua natal. **Lee y escribe su idioma.** De la lengua común sabe **lo básico** y la habla **con acento**. No lee la lengua común *(o apenas: sin fijar)*.
-- **Fe:** la de sus islas *(cuál: sin fijar)*.
+- **Fe:** los dioses de sus islas: **Susano**, dios de la tormenta, y el **shinigami**, que recoge a los muertos.
 - **Residencia en 298:** ninguna. **Vaga.** Duerme donde le pagan o donde cae.
 - **Oficio:** **espada de alquiler**. Sin señor fijo.
 
