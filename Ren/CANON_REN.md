@@ -46,7 +46,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ## 2. IDENTIDAD
 
-- **Nombre:** **Ren Sakata**.
+- **Nombre:** **Ren Sakata**, del **dojo Shimizu**, donde lo formaron.
 - **Origen:** unas **islas del lejano este** sin nombre en Poniente (lo más parecido al Japón de nuestro mundo). En Poniente lo llaman **"el isleño"**, **"el extranjero de blanco"** o **"la espada de alquiler"**.
 - **Edad:** 27 años en 298 DC.
 - **Lengua:** su lengua natal. **Lee y escribe su idioma.** De la lengua común sabe **lo básico** y la habla **con acento**. No lee la lengua común *(o apenas: sin fijar)*.
