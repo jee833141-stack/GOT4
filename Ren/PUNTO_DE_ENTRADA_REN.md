@@ -61,6 +61,32 @@
 
 ---
 
+## OPCIÓN E — "LA ESPADA DEL NORTE" (Invernalia, ~D−7)
+
+> **Esta opción cambia el pasado reciente de Ren.** Sustituye en el canon todo lo que dice que Ren está **sin señor** (§0, §1 desde ~295, §2 Residencia y Oficio, §5, §8, §9 y §10.2–10.3). El resto del canon sigue valiendo.
+
+**Trasfondo (fijado):**
+- **~295:** Ren escolta una carga hacia el norte *(qué carga y para quién: sin fijar)*. En el camino los asaltan **doce bandidos**. **Ren mata a diez.** Dos quedan vivos.
+- **Eddard Stark**, señor de Invernalia, se entera y sale a juzgarlos. Ren ve cómo **Lord Stark ejecuta él mismo a los dos bandidos con su espada**: "el hombre que dicta la sentencia debe blandir la espada".
+- En eso Ren ve **la causa justa** que buscaba. **Le jura servicio a Eddard Stark.**
+- **~295–298:** desde hace **tres años**, Ren sirve a Lord Stark en Invernalia *(en qué puesto: sin fijar; por defecto, espada al servicio de la casa, fuera de la guardia formal, porque no es caballero ni norteño)*. Sus dos katanas y su wakizashi siguen siendo las de Hanzo.
+
+**Premisa:** llega un cuervo: **el rey Robert viene a Invernalia**. Jon Arryn ha muerto. La casa entera se prepara.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Ren** | Que el rey viene. Que sirve a Lord Stark desde hace tres años |
+| **Eddard Stark** | Que Ren le juró servicio y lo ha cumplido. Lo que Ren le haya contado de su pasado *(cuánto: sin fijar)* |
+| **Catelyn Stark** | Desconfía de un extranjero armado bajo su techo *(cuánto: sin fijar)* |
+| **Robb, Jon, Arya, Bran, Sansa** | Conocen al extranjero de blanco desde hace tres años *(qué relación tiene con cada uno: sin fijar)* |
+| **Rodrik Cassel** | Lo respeta como espada; no entiende cómo pelea |
+| **Theon Greyjoy** | Lo mira con envidia y sorna |
+| **Los Lannister y Robert** | No saben nada de él |
+
+**Escena de apertura sugerida:** el patio de Invernalia, frío de mañana, Ser Rodrik gritando a los muchachos que entrenan, criados corriendo con las noticias del cuervo, y Lord Stark que manda llamar al isleño.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9).

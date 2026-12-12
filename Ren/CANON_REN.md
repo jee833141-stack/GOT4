@@ -3,7 +3,7 @@
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
-> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_REN.md`, opción A, B, C o D): manda **solo sobre el estado inicial del mundo**.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_REN.md`, opción A, B, C, D o E): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§10 (Verdades ocultas) manda sobre §2–9**.
 > 4. **Ficha HTML** (`ren_ficha.html`), que es solo un resumen visual.
 >
