@@ -31,7 +31,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 | Momento | Evento |
 |---|---|
-| ~277 | **Nace Jian** en **Yi Ti**, el Imperio Dorado del lejano este, hijo menor de un príncipe de la sangre imperial *(nombre del padre, de la dinastía y de la ciudad: sin fijar)* |
+| ~277 | **Nace Jian** en **Yi Ti**, el Imperio Dorado del lejano este, **hijo n.º 13 de los 26 del emperador**, que tenía una emperatriz y 34 concubinas (y era de los que menos tenían). La madre de Jian es una concubina *(nombre y clan: sin fijar)* *(nombre del padre, de la dinastía y de la ciudad: sin fijar)* |
 | Infancia | Lo crían para la guerra, no para el gobierno: los maestros de armas lo reciben a los cinco años y los escribas nunca. Nadie le enseña a leer porque nadie espera que mande |
 | ~291 (14 años) | **Un golpe en la corte**: un tío o un rival de su padre *(quién: sin fijar; por defecto, su tío)* toma el poder. La familia de Jian muere o es dispersada |
 | ~291–294 | Huye hacia el oeste con un único criado o guardián *(quién y qué fue de él: sin fijar; por defecto, murió en el camino)*. Atraviesa Qarth y las ciudades libres. Sobrevive con la espada: escolta caravanas, pelea en fosos de Meereen o de Volantis *(dónde: sin fijar)* |
@@ -148,7 +148,9 @@ Las fechas son aproximadas; lo que manda es el orden.
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
 ### 10.1 Es príncipe de verdad
-- Jian es **nieto de un emperador de Yi Ti** por la rama de su padre. En su tierra, **tiene derecho al trono** si los demás herederos mueren. Por eso lo quieren muerto.
+- Jian es **hijo de un emperador de Yi Ti**: el decimotercero de sus veintiséis hijos, nacido de una concubina. En su tierra, **tiene derecho al trono** si los herederos que lo preceden mueren. Por eso lo quieren muerto.
+- **Su familia:** su clan reinó varios años antes del golpe. Su abuela, concubina, mató a 46 mujeres para llegar a emperatriz. Su padre, de joven, ahorcó a 7 clanes (unas 560 personas). En el golpe, su tío tomó el poder. **De los 26 hijos del emperador solo queda Jian.**
+- **Las concubinas en Yi Ti:** allí no existe la idea ponienti de "bastardo". Los hijos de las concubinas son hijos legítimos del emperador. Entregar a un concubino o una concubina al emperador o a la emperatriz es la forma que tiene un clan de entrar en la élite.
 - **Varys** lo sabe por sus pajaritos de Qarth y lo ha anotado como **una pieza útil algún día**.
 
 ### 10.2 Lo buscan
