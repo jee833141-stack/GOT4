@@ -146,12 +146,14 @@
 > **Excluyente con D y E**, que también arrancan en 297. Si se elige G, el grano del Oeste y los juegos de la reina no han ocurrido.
 
 **El incidente (lo que ha pasado antes de arrancar):**
-- En la frontera entre el Oeste y el Dominio, donde el **Camino del Oro** baja de las colinas hacia el Mander, hay un vado con una aldea y un molino: **el Vado del Molino Rojo**, en tierras del Dominio. Cada año pasa por allí una **caravana de los Lannister**: oro de las minas camino de Desembarco, para pagar las deudas de la Corona.
-- **Una noche de otoño, la caravana muere en el vado.** Al amanecer hay **diecinueve capas rojas muertas**, carros volcados y **dos cofres de oro desaparecidos**. La aldea **también ha ardido**: el molino, media docena de casas y **once aldeanos muertos**, entre ellos dos niños.
-- **La versión de los Lannister:** la caravana acampó en paz y la atacaron de noche hombres del Dominio, quizá con la complicidad de la aldea, quizá de algún señor vasallo de los Tyrell. Robaron el oro y quemaron la aldea para borrar rastros. Un superviviente, herido, habla de "hombres con capas verdes".
-- **La versión de los Tyrell:** el capitán de la escolta Lannister exigió paja, comida y mujeres. Hubo una pelea en la taberna, mataron a un aldeano y los Lannister prendieron fuego al molino. Los de la aldea se defendieron y lo que pasó después en la oscuridad nadie lo sabe. El oro se lo habrán llevado los propios Lannister. Los supervivientes de la aldea juran haber visto a las capas rojas con antorchas.
+- En la frontera entre el Oeste y el Dominio, donde el **Camino del Oro** baja de las colinas hacia el Mander, hay un vado con una aldea y un molino: **el Vado del Molino Rojo**, en tierras del Dominio. Allí hace noche una **escolta de capas rojas** que baja hacia el Mander *(a qué iba, sin fijar)*.
+- **Una noche de otoño hay una pelea en el vado.** Empieza en la taberna, sigue en la calle y acaba a oscuras entre las casas y el molino. Al amanecer hay **cuatro capas rojas muertos**, entre ellos el sargento de la escolta, y **tres aldeanos muertos**. El molino ha ardido.
+- **Nadie puede decidir quién empezó.** Las dos partes tienen testigos, y los dos grupos de testigos son creíbles:
+  - **Los Lannister:** los aldeanos se negaron a venderles comida, los insultaron y, cuando se fueron a dormir, los atacaron con hoces y garrotes. El sargento murió apuñalado por la espalda.
+  - **Los aldeanos:** los soldados bebieron sin pagar, se pusieron pesados con la hija del molinero y, cuando el molinero protestó, lo tiraron al suelo. Los demás salieron a defenderlo.
+  - Las dos cosas pueden ser verdad a la vez. Nadie vio quién dio el primer golpe, y nadie sabe quién le pegó fuego al molino *(si alguien lo sabe, sin fijar)*.
 - **El problema de Olenna:** ella lleva años presumiendo de que en los bosques del Dominio **no hay bandidos, ni forajidos, ni rebeldes**. No puede echarles la culpa a unos bandidos sin desmentirse a sí misma, y Tywin lo sabe, porque lo ha oído repetir.
-- **Los ejércitos:** Tywin llama a sus banderizos y los acampa en la frontera, en las colinas sobre el Camino del Oro. Mace responde con la hueste del Dominio al otro lado del Mander. Durante semanas, los dos ejércitos se miran.
+- **Los ejércitos:** Tywin llama a sus banderizos y los acampa en la frontera, en las colinas sobre el Camino del Oro. Mace responde con la hueste del Dominio al otro lado del Mander. Ninguno de los dos quiere la guerra por siete muertos, pero ninguno puede ceder en público. Durante semanas, los dos ejércitos se miran.
 
 **La mediación:**
 - **Jon Arryn, la Mano**, no puede permitir una guerra entre las dos casas más ricas del reino, la que presta el oro y la que da el pan. Cita a las dos partes en **Desembarco del Rey**.
@@ -166,18 +168,18 @@
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Lo del vado, las dos versiones, que los ejércitos están en la frontera y que es el campeón del Dominio contra la Montaña. **No sabe** quién mató de verdad a la caravana. **Sí sabe** si él limpió o no esa zona de bandidos *(sin fijar; lo decide el jugador)*. **No sabe** lo de Loras y Renly. |
-| **Olenna** | Todo lo de arriba. Por qué ha elegido a Dintal y no ha cedido *(sus razones, sin fijar del todo; lo decide ella en la partida)*. Sabe lo que su nieto ha hecho en los bosques. Si sabe quién atacó la caravana, sin fijar. |
+| **Dintal** | Lo del vado, las dos versiones, que los ejércitos están en la frontera y que es el campeón del Dominio contra la Montaña. **No sabe** quién empezó la pelea del vado. **Sí sabe** si él limpió o no esa zona de bandidos *(sin fijar; lo decide el jugador)*. **No sabe** lo de Loras y Renly. |
+| **Olenna** | Todo lo de arriba. Por qué ha elegido a Dintal y no ha cedido *(sus razones, sin fijar del todo; lo decide ella en la partida)*. Sabe lo que su nieto ha hecho en los bosques. Si sabe quién empezó la pelea, sin fijar. |
 | **Mace** | Que su hijo va a pelear contra la Montaña. Lo celebra en público y tiene miedo en privado. |
 | **Margaery** | Ha venido con Olenna. Sabe que su gemelo va a pelear a muerte. |
 | **Alerie, Willas, Garlan** | *(Si viajan a la capital, lo fija el jugador; por defecto, Willas se queda en Altojardín y Garlan va con la hueste del Dominio en la frontera.)* |
 | **Loras** | En Desembarco, con Renly. |
-| **Tywin** | Su versión, que él cree o finge creer. Contaba con que Olenna cediera; no le gustan las sorpresas. **Oculto:** las minas empiezan a agotarse y esos dos cofres le importan más de lo que aparenta. |
+| **Tywin** | Su versión, que él cree o finge creer. Contaba con que Olenna cediera; no le gustan las sorpresas. No le importan siete muertos: le importa que nadie toque a un capa roja sin pagarlo. |
 | **Gregor Clegane** | Que va a matar a alguien, que es lo que mejor hace. Que su rival es más alto que él, y eso no le gusta. |
 | **Jon Arryn** | Todo lo de la mediación. Lo que quiere contarle a Ned. Teme que el duelo, gane quien gane, deje una herida peor que la que quería cerrar. |
 | **Ned Stark** | Que ha bajado al sur porque Jon se lo pidió. Sospecha que no es solo por la mediación. Conoce a Dintal de nada: el nombre y el tamaño. |
 | **Robert** | Le encanta: dos gigantes, a muerte, delante de él. Apuesta *(por quién, sin fijar)*. |
-| **Cersei, Jaime, Tyrion, Varys, Meñique, Renly** | Lo que saben en la serie en 297. Del vado, lo que se dice en la corte. *(Si alguno sabe algo más del ataque, sin fijar.)* |
+| **Cersei, Jaime, Tyrion, Varys, Meñique, Renly** | Lo que saben en la serie en 297. Del vado, lo que se dice en la corte. *(Si alguno sabe algo más de la pelea, sin fijar.)* |
 
 **Escena de apertura sugerida:** el salón del Consejo Pequeño, con las ventanas abiertas al calor de la tarde. Jon Arryn, cansado, a la cabecera; Ned Stark de pie junto a él, con su capa gris. Tywin acaba de decir "la Montaña" y se recuesta en la silla. Todos miran a Olenna. Ella se sirve vino, lo prueba, y el gigante que espera junto a la puerta, agachado bajo el dintel, todavía no sabe que lo van a nombrar.
 
