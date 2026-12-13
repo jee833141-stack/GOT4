@@ -141,9 +141,51 @@
 
 ---
 
+## OPCIÓN G — "EL JUICIO DEL VADO" (Desembarco del Rey, 297, ~un año antes de la serie)
+
+> **Excluyente con D y E**, que también arrancan en 297. Si se elige G, el grano del Oeste y los juegos de la reina no han ocurrido.
+
+**El incidente (lo que ha pasado antes de arrancar):**
+- En la frontera entre el Oeste y el Dominio, donde el **Camino del Oro** baja de las colinas hacia el Mander, hay un vado con una aldea y un molino: **el Vado del Molino Rojo**, en tierras del Dominio. Cada año pasa por allí una **caravana de los Lannister**: oro de las minas camino de Desembarco, para pagar las deudas de la Corona.
+- **Una noche de otoño, la caravana muere en el vado.** Al amanecer hay **diecinueve capas rojas muertas**, carros volcados y **dos cofres de oro desaparecidos**. La aldea **también ha ardido**: el molino, media docena de casas y **once aldeanos muertos**, entre ellos dos niños.
+- **La versión de los Lannister:** la caravana acampó en paz y la atacaron de noche hombres del Dominio, quizá con la complicidad de la aldea, quizá de algún señor vasallo de los Tyrell. Robaron el oro y quemaron la aldea para borrar rastros. Un superviviente, herido, habla de "hombres con capas verdes".
+- **La versión de los Tyrell:** el capitán de la escolta Lannister exigió paja, comida y mujeres. Hubo una pelea en la taberna, mataron a un aldeano y los Lannister prendieron fuego al molino. Los de la aldea se defendieron y lo que pasó después en la oscuridad nadie lo sabe. El oro se lo habrán llevado los propios Lannister. Los supervivientes de la aldea juran haber visto a las capas rojas con antorchas.
+- **El problema de Olenna:** ella lleva años presumiendo de que en los bosques del Dominio **no hay bandidos, ni forajidos, ni rebeldes**. No puede echarles la culpa a unos bandidos sin desmentirse a sí misma, y Tywin lo sabe, porque lo ha oído repetir.
+- **Los ejércitos:** Tywin llama a sus banderizos y los acampa en la frontera, en las colinas sobre el Camino del Oro. Mace responde con la hueste del Dominio al otro lado del Mander. Durante semanas, los dos ejércitos se miran.
+
+**La mediación:**
+- **Jon Arryn, la Mano**, no puede permitir una guerra entre las dos casas más ricas del reino, la que presta el oro y la que da el pan. Cita a las dos partes en **Desembarco del Rey**.
+- Para que lo escuchen, la Mano necesita espadas detrás. Trae **una hueste del Valle** y pide a **Ned Stark** que baje con **una hueste del Norte**. *(Cuántos hombres trae cada uno y dónde acampan, sin fijar; por defecto, a las afueras de la ciudad.)*
+- **La razón oculta de Jon:** la mediación le da una excusa perfecta para tener a Ned en la capital y **hablar con él a solas sin que nadie sospeche**. *(De qué quiere hablarle, sin fijar del todo. Por la serie, en 297–298 Jon empieza a investigar el linaje de los hijos de la reina. Cuánto sabe ya y cuánto se atreve a contar, lo decide la partida.)*
+- Jon escucha a las dos partes en el salón del Consejo. **No se puede probar quién empezó.** Para cerrar el asunto sin guerra, propone **un duelo con rendición**: un campeón por cada casa, a primera sangre o hasta que uno se rinda, y que la casa perdedora pague.
+- **Tywin acepta, pero lo cambia:** exige un **juicio por combate**, a la manera antigua: que los dioses digan quién miente. A muerte. Y nombra campeón en el acto: **ser Gregor Clegane, la Montaña**.
+- **Lo que todos esperan:** que Olenna, ante la Montaña, haga algo ingenioso para aceptar la culpa sin que se vea como una derrota, que Tywin rebaje un poco el precio y que todo acabe ahí. Es lo que Tywin ha calculado.
+- **Lo que pasa:** Olenna bebe un sorbo de vino, comenta en voz alta lo **predecibles que son algunos hombres** y nombra al campeón del Dominio: **su nieto Dintal**.
+
+**El combate:** *(fecha, lugar y reglas finas, sin fijar; por defecto, a los pocos días, en el patio de la Fortaleza Roja o en el campo del torneo, ante el rey y la corte)*. Es un juicio por combate: **a muerte**, salvo que uno se rinda y su casa acepte la culpa. **Dintal tiene 19 años** y ya mide sus 2,15 m. Es más alto; Gregor, mucho más pesado (canon §3). **Nunca ha luchado en una batalla, pero ya ha matado hombres** (canon §9).
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Dintal** | Lo del vado, las dos versiones, que los ejércitos están en la frontera y que es el campeón del Dominio contra la Montaña. **No sabe** quién mató de verdad a la caravana. **Sí sabe** si él limpió o no esa zona de bandidos *(sin fijar; lo decide el jugador)*. **No sabe** lo de Loras y Renly. |
+| **Olenna** | Todo lo de arriba. Por qué ha elegido a Dintal y no ha cedido *(sus razones, sin fijar del todo; lo decide ella en la partida)*. Sabe lo que su nieto ha hecho en los bosques. Si sabe quién atacó la caravana, sin fijar. |
+| **Mace** | Que su hijo va a pelear contra la Montaña. Lo celebra en público y tiene miedo en privado. |
+| **Margaery** | Ha venido con Olenna. Sabe que su gemelo va a pelear a muerte. |
+| **Alerie, Willas, Garlan** | *(Si viajan a la capital, lo fija el jugador; por defecto, Willas se queda en Altojardín y Garlan va con la hueste del Dominio en la frontera.)* |
+| **Loras** | En Desembarco, con Renly. |
+| **Tywin** | Su versión, que él cree o finge creer. Contaba con que Olenna cediera; no le gustan las sorpresas. **Oculto:** las minas empiezan a agotarse y esos dos cofres le importan más de lo que aparenta. |
+| **Gregor Clegane** | Que va a matar a alguien, que es lo que mejor hace. Que su rival es más alto que él, y eso no le gusta. |
+| **Jon Arryn** | Todo lo de la mediación. Lo que quiere contarle a Ned. Teme que el duelo, gane quien gane, deje una herida peor que la que quería cerrar. |
+| **Ned Stark** | Que ha bajado al sur porque Jon se lo pidió. Sospecha que no es solo por la mediación. Conoce a Dintal de nada: el nombre y el tamaño. |
+| **Robert** | Le encanta: dos gigantes, a muerte, delante de él. Apuesta *(por quién, sin fijar)*. |
+| **Cersei, Jaime, Tyrion, Varys, Meñique, Renly** | Lo que saben en la serie en 297. Del vado, lo que se dice en la corte. *(Si alguno sabe algo más del ataque, sin fijar.)* |
+
+**Escena de apertura sugerida:** el salón del Consejo Pequeño, con las ventanas abiertas al calor de la tarde. Jon Arryn, cansado, a la cabecera; Ned Stark de pie junto a él, con su capa gris. Tywin acaba de decir "la Montaña" y se recuesta en la silla. Todos miran a Olenna. Ella se sirve vino, lo prueba, y el gigante que espera junto a la puerta, agachado bajo el dintel, todavía no sabe que lo van a nombrar.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9): de Altojardín a Desembarco, semanas a caballo, y más para Dintal, que monta un caballo de tiro.
 - En la opción F, los sucesos de la serie hasta el arresto de Loras y Margaery ya han ocurrido, con Dintal en la guerra de Renly y en el Aguasnegras. Lo que pase desde la apertura lo decide la partida.
-- En las opciones D y E, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
+- En las opciones D, E y G, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
