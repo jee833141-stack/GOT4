@@ -4,7 +4,7 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 
 | Carpeta | Personaje | Contenido |
 |---|---|---|
-| [`Elys_Lafret/`](Elys_Lafret/) | Elys Lafret (Casa Lafret) | Prompt maestro, canon, contexto, puntos de entrada F y G, fichas de Elys/Aldric/Veyra, referencias y armas |
+| [`Elys_Lafret/`](Elys_Lafret/) | Elys Lafret (Casa Lafret) | Prompt maestro, canon, contexto, puntos de entrada F, G y H, fichas de Elys/Aldric/Veyra, referencias y armas |
 | [`Vidich_Hill/`](Vidich_Hill/) | Vidich Hill (bastardo de Tywin) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Vlimir_Tyrell/`](Vlimir_Tyrell/) | Vlimir Tyrell (gemelo de Margaery) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Lanly_Baratheon/`](Lanly_Baratheon/) | Lanly Baratheon (primogénito de Robert y Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
@@ -12,5 +12,11 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Wiken_Stark/`](Wiken_Stark/) | Wiken Stark (gemelo menor de Robb) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Jian/`](Jian/) | Jian (príncipe exiliado de Yi Ti) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencia y armas |
 | [`Aliandra_Martell/`](Aliandra_Martell/) | Aliandra Martell (hermana pequeña de Doran, Elia y Oberyn) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
+| [`Kivic/`](Kivic/) | Ser Kivic (el Caballero de las Putas, guarda de la Rosa Negra) | Prompt maestro, canon, puntos de entrada A–D, fichas de Kivic y Mirelle, y referencias |
+| [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
+| [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo de Joffrey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito y heredero de Jon Arryn) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
