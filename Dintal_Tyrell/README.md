@@ -12,6 +12,7 @@ Partida propia de **Dintal Tyrell**, único personaje jugador.
 ## Material de apoyo
 - `referencia_dintal.webp`: imagen de referencia de la cara de Dintal.
 - `referencia_dintal_cuerpo.webp`: dibujo de referencia del tipo de cuerpo (el pelo del dibujo no cuenta).
+- `equipo/`: escudo, armadura, piquetas, daga y lanza de Dintal, con imágenes (ver `equipo/README.md`).
 - `dintal_tyrell_ficha.html`: ficha visual de Dintal (resumen del canon).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.

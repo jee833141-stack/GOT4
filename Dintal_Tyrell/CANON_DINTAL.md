@@ -134,6 +134,9 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | **Letras, cuentas, cortesía** | Sí | Educado en Altojardín |
 | **Con las damas** | Torpe | Ver §5 |
 
+### Equipo personal
+Escudo (diseñado por su madre, con la Torre Alta y las rosas), armadura (diseño de Loras, acero oscuro grabado con enredaderas y corona de espinas de plata), dos piquetas lanzables, daga y lanza ligera. **Todo a su medida y "a su mano":** a él no le pesa; a un hombre normal le pesa mucho más de lo que cree. Detalle e imágenes en `equipo/README.md`.
+
 ## 7. POSICIÓN EN EL MUNDO (298)
 
 - En el Dominio es "el gemelo de lady Margaery", "el gigante de Altojardín" o "el milagro".
