@@ -115,6 +115,7 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 - **Respetuoso con su familia**, sobre todo con su madre y su padre.
 - **Protector:** con Margaery y con Loras, y en general con quien es más pequeño que él, que es casi todo el mundo.
 - **Le gustan los dulces.** Pastelillos de limón, tartas de frutas, panales de miel; las cocinas de Altojardín lo saben.
+- **Cazador.** Suele cazar solo, y solo lo que nadie más quiere cazar: los jabalíes más peligrosos del Dominio y los osos que bajan de las tierras de la Tormenta. Ver §6 y §9.
 - Tranquilo y paciente. Lento de cuerpo; de cabeza, *(sin fijar: lo decide el jugador)*.
 - (El simulador **no** decide nada de esto en escena: describe cómo lo ve el mundo. Ver Declaración de Control.)
 
@@ -124,7 +125,8 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 |---|---|---|
 | **Fuerza** | **Excepcional** | Levanta y mueve lo que hacen falta dos hombres para mover. Se le nota en todo |
 | **Armas enormes** | **Alto** | **Hachas enormes, lanzas enormes o cualquier cosa enorme que se pueda empuñar.** Maneja lo pesado porque es algo lento: cada golpe tiene que valer. Lo que a otro le exige dos manos y un escudero, él lo lleva en una. Las suyas se hacen a medida *(forjador y detalles de cada pieza, sin fijar; se describen la primera vez que importen)* |
-| **Melé** | **Con experiencia** | Ha combatido en **unas cuantas melés** de torneo (el cuerpo a cuerpo en grupo, a pie o a caballo) en el Dominio. Conoce el caos de muchos contra muchos, sabe que en la melé todos van primero a por el más grande, y sabe usar el alcance para mantener a varios lejos a la vez. *(Cuántas exactamente, en qué torneos y con qué resultados, sin fijar.)* **No es experiencia de guerra:** nunca ha estado en una batalla de verdad |
+| **Melé** | **Con experiencia** | Ha combatido en **unas cuantas melés** de torneo (el cuerpo a cuerpo en grupo, a pie o a caballo) en el Dominio. Conoce el caos de muchos contra muchos, sabe que en la melé todos van primero a por el más grande, y sabe usar el alcance para mantener a varios lejos a la vez. *(Cuántas exactamente, en qué torneos y con qué resultados, sin fijar.)* **No es experiencia de guerra:** nunca ha estado en una batalla de verdad. *(Matar sí ha matado: ver «Caza» y §9.)* |
+| **Caza** | **Muy alto** | **Caza solo.** Va a por los **jabalíes más peligrosos** y los **osos que bajan de las tierras de la Tormenta**, con lanza de jabalí o lo que haga falta. Conoce los bosques del Dominio mejor que los monteros de la casa: rastros, refugios, vados y caminos que no salen en ningún mapa. Es paciente al acecho; su lentitud importa menos cuando es él quien elige el terreno |
 | **Alcance** | Muy alto | Brazos largos y una zancada que acorta cualquier distancia |
 | **Velocidad** | **Baja** | Un rival rápido (Loras, Jaime, Oberyn, Bronn) lo castiga si no lo atrapa. El cansancio también cuenta |
 | **Resistencia** | Alta | Aguanta golpes que tumbarían a otro. No es invulnerable |
@@ -148,6 +150,8 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 | Que espanta a los pretendientes insistentes de Margaery | Altojardín, y los pretendientes espantados |
 | Que ha combatido en melés de torneo | El Dominio y quien siga los torneos; fuera, de oídas |
 | Que es tímido con las damas y le gustan los dulces | Altojardín, como chisme cariñoso |
+| Que caza solo jabalíes y osos | Público en el Dominio; de ahí parte de su fama |
+| Que «caza» para Olenna (§9) | **Olenna y Dintal.** Nadie más con certeza *(si Margaery lo sabe o lo intuye, sin fijar)*. Los monteros y los aldeanos de algunas zonas sospechan algo y callan |
 | Lo de Loras y Renly | Por canon, Olenna y Margaery lo saben o lo intuyen. **Dintal no lo sabe** |
 | Los planes de Olenna y Margaery para la corona | **Dintal no los conoce** salvo que la partida lo lleve ahí |
 
@@ -155,6 +159,11 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 
 - **No hay secreto de nacimiento.** Dintal es hijo legítimo de Mace y Alerie. Su tamaño es un capricho de la sangre, no una pista de otra paternidad. Si algún personaje insinúa lo contrario, es un rumor falso, y puede ser un rumor con intención.
 - **Lo que sí se mueve a su alrededor:** Olenna y Margaery juegan a la corona (Renly, Joffrey, Tommen, según la serie). Dintal es una pieza útil en ese juego por lo que es: un guardaespaldas que no se puede comprar, un hijo que no desobedece y un argumento físico en cualquier sala. **Hasta dónde lo usan y si él se da cuenta: sin fijar.**
+- **El cazador de Olenna.** Olenna repite siempre que en los bosques del Dominio no hay bandidos, ni forajidos, ni rebeldes. **Es verdad, y es porque ella manda a Dintal.** Cuando aparece una banda, le dice dónde y él sale "de caza". Limpia el bosque y los bandidos dejan de existir: no hay juicio, ni prisioneros, ni cadáveres a la vista *(qué hace con ellos, sin fijar)*.
+  - **Para todos**, Dintal ha salido a por un jabalí o un oso, y a veces vuelve con uno.
+  - **No es una batalla** (en eso §6 sigue valiendo): son emboscadas y cacerías en terreno que él conoce, contra grupos pequeños. Pero **Dintal ya ha matado hombres**, y más de uno *(cuántos, desde cuándo y cómo lo lleva, sin fijar)*.
+  - **Quién lo sabe:** Olenna y Dintal (§8). Mace no lo sabe; presume de la paz de sus bosques como si fuera mérito suyo.
+  - Esto da una capa nueva a la broma de Olenna: "el mejor nieto que se puede pedir" también quiere decir esto.
 - **Nada de lo anterior** lo convierte en heredero de Altojardín.
 
 ---
