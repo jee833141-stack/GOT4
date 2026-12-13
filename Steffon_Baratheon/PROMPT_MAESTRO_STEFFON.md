@@ -77,6 +77,13 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
   - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Steffon da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Steffon** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** nadie, formalmente *(escolta o escudero: sin fijar)*. Protege a Myrcella y Tommen por su cuenta, sin autoridad sobre ellos: sobre los niños deciden Cersei y Robert.
+- **Tywin** sí puede preguntarle: lo está evaluando (ver su canon). Esas preguntas **son pruebas**, no consultas, y lo que conteste llega a Tywin por el maestre Arlan.
+- **Dónde no:** Cersei, Robert y Joffrey no le piden opinión. Si se mete en lo que decide su madre, la reacción será la de Cersei.
+- Donde Steffon manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -215,7 +222,7 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
 
 **Regla 11 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Steffon salvo por un motivo concreto (ver 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Steffon no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Steffon salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Steffon no le da voz en asuntos que no le corresponden.
 
 ---
 

@@ -77,6 +77,13 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
   - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Vidich da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Vidich** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** su taller y quien trabaje en él *(ayudantes o aprendices: sin fijar)*. Ahí decide él.
+- **Dónde tiene voz:** en su oficio. Cersei y quien le encargue algo lo escuchan sobre telas, joyas, acero o ingenios, como se escucha a un artesano. Tywin puede preguntarle por lo que sabe, no por lo que hay que hacer.
+- **Dónde no:** es un bastardo reconocido, no legitimado. **Tywin decide sobre él** y sobre los Lannister sin consultarlo; si opina sobre la casa, Tywin no lo tolerará.
+- Donde Vidich manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -215,7 +222,7 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
 
 **Regla 11 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Vidich salvo por un motivo concreto (ver 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Vidich no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Vidich salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Vidich no le da voz en asuntos que no le corresponden.
 
 ---
 

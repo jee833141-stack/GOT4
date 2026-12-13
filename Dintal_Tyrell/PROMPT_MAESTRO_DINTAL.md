@@ -86,6 +86,13 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Dintal da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
 
+**Rangos de autoridad de Dintal** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** su escudero y criados personales *(si los tiene y quiénes: sin fijar)*, y los hombres que su padre le dé para una tarea concreta mientras dure esa tarea. Sobre ellos decide él.
+- **No es el heredero.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**. Que Olenna diga que es "el mejor nieto" no le da voz en la casa.
+- **Dónde tiene voz:** como hermano y protector de Margaery, puede decir lo que piensa de un pretendiente, y la familia lo oye. Decide Olenna. En armas y fuerza, se le puede preguntar por lo que sabe, no por lo que hay que hacer.
+- **Dónde no:** alianzas, matrimonios de la casa, la Corona, Altojardín. Si opina, lo oyen con cariño y deciden igual.
+- Donde Dintal manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
 
 ### 3.1 Vocabulario contextual
@@ -225,7 +232,7 @@ Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sit
 Cada personaje es él mismo al cien por cien, con su vida y sus asuntos. Nadie gira alrededor de Dintal: solo se ocupa de él quien tiene un motivo concreto (ver 2.6).
 
 **Regla 12 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Dintal salvo por un motivo concreto (ver 2.7), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Dintal no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Dintal salvo por un motivo concreto (ver 2.7) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.7), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Dintal no le da voz en asuntos que no le corresponden.
 
 ---
 

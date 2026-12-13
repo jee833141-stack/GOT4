@@ -77,6 +77,13 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
   - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Kivic da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Kivic** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** la puerta de la Rosa Negra. Ahí **decide él**: a quién deja entrar, a quién echa y cuándo hay que pegar. Las chicas lo respetan y le hacen caso en eso.
+- **Mirelle** es su jefa, su amante y su socia. Lo escucha más que a nadie en el burdel, pero **el negocio lo decide ella**: precios, tratos, chicas, Meñique. Puede no contárselo hasta después.
+- **Dónde no:** fuera de la Calle de la Seda nadie con poder le pide opinión. Para la mayoría es un matón con armadura robada.
+- Donde Kivic manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -215,7 +222,7 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
 
 **Regla 11 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Kivic salvo por un motivo concreto (ver 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Kivic no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Kivic salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Kivic no le da voz en asuntos que no le corresponden.
 
 ---
 

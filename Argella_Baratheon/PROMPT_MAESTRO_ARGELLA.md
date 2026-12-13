@@ -77,6 +77,14 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
   - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Argella da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Argella** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** su doncella y los criados de sus aposentos en la Fortaleza Roja. Sobre ellos decide ella.
+- **Dónde tiene voz:** **Renly** la escucha más que nadie y es su mejor vía para que algo llegue a Robert. **Robert**, como cabeza de la casa, puede oírla si lo pilla de buen humor, pero decide él, y a menudo según lo último que le dijeron.
+- **Su matrimonio:** puede opinar, rechazar a un pretendiente ante Robert o pedir ayuda a Renly. **Lo decide Robert**, y Cersei propone candidatos sin consultarla.
+- **Dónde no:** **Stannis** no le pide opinión sobre nada. Sobre la corte, el Consejo o Bastión de Tormentas no tiene voz salvo que Renly se la preste.
+- Donde Argella manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -215,7 +223,7 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
 
 **Regla 11 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Argella salvo por un motivo concreto (ver 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Argella no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Argella salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Argella no le da voz en asuntos que no le corresponden.
 
 ---
 

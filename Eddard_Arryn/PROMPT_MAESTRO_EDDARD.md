@@ -77,6 +77,14 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
   - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
 - **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
 - **Opinar sin que se lo pidan tiene coste.** Si Eddard da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Eddard** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** su escolta, su escudero y sus caballeros juramentados *(sin fijar)*. Sobre ellos decide él.
+- **Es el heredero del Valle y un hombre a los 16.** Mientras **Jon Arryn** viva, el señor es Jon: puede hablarle como heredero y Jon lo escucha más que a nadie de su edad, pero decide Jon. Sobre **Robin**, manda **Lysa**, no él.
+- **Los señores del Valle** (Royce, Redfort, Corbray, Waynwood…) lo ven como uno de los suyos. Puede pedirles, no mandarles, mientras Jon viva. **Yohn Royce** lo escucha como a un pupilo que ha crecido, y le dirá lo que piensa aunque no le guste.
+- **Si Jon muere:** Eddard es **señor del Nido de Águilas**. Desde ese momento manda en su casa y sus vasallos le deben obediencia, y él decide sin pedir permiso. Eso no los vuelve dóciles: cada señor tiene su agenda, y el título de **Defensor del Valle** lo da el rey. Lysa no aceptará fácilmente que su hijo mande sobre ella.
+- Donde Eddard manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -215,7 +223,7 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
 
 **Regla 11 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Eddard salvo por un motivo concreto (ver 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Eddard no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Eddard salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Eddard no le da voz en asuntos que no le corresponden.
 
 ---
 
