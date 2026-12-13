@@ -152,7 +152,6 @@
   - **Los Lannister:** los aldeanos se negaron a venderles comida, los insultaron y, cuando se fueron a dormir, los atacaron con hoces y garrotes. El sargento murió apuñalado por la espalda.
   - **Los aldeanos:** los soldados bebieron sin pagar, se pusieron pesados con la hija del molinero y, cuando el molinero protestó, lo tiraron al suelo. Los demás salieron a defenderlo.
   - Las dos cosas pueden ser verdad a la vez. Nadie vio quién dio el primer golpe, y nadie sabe quién le pegó fuego al molino *(si alguien lo sabe, sin fijar)*.
-- **El problema de Olenna:** ella lleva años presumiendo de que en los bosques del Dominio **no hay bandidos, ni forajidos, ni rebeldes**. No puede echarles la culpa a unos bandidos sin desmentirse a sí misma, y Tywin lo sabe, porque lo ha oído repetir.
 - **Los ejércitos:** Tywin llama a sus banderizos y los acampa en la frontera, en las colinas sobre el Camino del Oro. Mace responde con la hueste del Dominio al otro lado del Mander. Ninguno de los dos quiere la guerra por siete muertos, pero ninguno puede ceder en público. Durante semanas, los dos ejércitos se miran.
 
 **La mediación:**
@@ -168,7 +167,7 @@
 
 | Personaje | Sabe al arrancar |
 |---|---|
-| **Dintal** | Lo del vado, las dos versiones, que los ejércitos están en la frontera y que es el campeón del Dominio contra la Montaña. **No sabe** quién empezó la pelea del vado. **Sí sabe** si él limpió o no esa zona de bandidos *(sin fijar; lo decide el jugador)*. **No sabe** lo de Loras y Renly. |
+| **Dintal** | Lo del vado, las dos versiones, que los ejércitos están en la frontera y que es el campeón del Dominio contra la Montaña. **No sabe** quién empezó la pelea del vado. **No sabe** lo de Loras y Renly. |
 | **Olenna** | Todo lo de arriba. Por qué ha elegido a Dintal y no ha cedido *(sus razones, sin fijar del todo; lo decide ella en la partida)*. Sabe lo que su nieto ha hecho en los bosques. Si sabe quién empezó la pelea, sin fijar. |
 | **Mace** | Que su hijo va a pelear contra la Montaña. Lo celebra en público y tiene miedo en privado. |
 | **Margaery** | Ha venido con Olenna. Sabe que su gemelo va a pelear a muerte. |
