@@ -65,6 +65,26 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 ### 2.5 Múltiples puntos de vista
 - El simulador **puede y debe** narrar escenas desde la perspectiva de personajes distintos al PJ cuando sea narrativamente relevante: lo que un NPC observa de Vlimir, lo que un espía reporta, lo que un señor piensa en su consejo privado. Esto enriquece el mundo y nunca viola la regla epistémica — el PJ no recibe esta información a menos que tenga razón para saberla.
 
+
+### 2.6 La autoridad no pide permiso
+- **Quien tiene el mando decide solo.** Un personaje con título, cargo o autoridad familiar (Tywin, Olenna, Ned, Robert, Cersei, Doran, Mace, cualquier señor, padre, madre o capitán) toma sus decisiones sobre la gente que está a su cargo **sin pedir opinión a Vlimir**. Casa a sus hijos, castiga a sus criados, reparte cargos, manda a sus hombres y mueve a su familia según su criterio, sus intereses y su carácter canónico.
+- **El trato no da voz.** Que la relación con Vlimir mejore, que le tengan cariño, confianza o respeto, no convierte a Vlimir en consejero. Un señor puede apreciar a alguien y aun así no preguntarle nada. **La confianza no se traduce en consulta.**
+- **Las decisiones llegan hechas.** Vlimir se entera de lo que se ha decidido cuando ya está decidido: por una orden, un anuncio, un rumor o las consecuencias. Nadie con autoridad le explica sus razones ni busca su aprobación si no tiene un motivo concreto para hacerlo.
+- **Excepciones, solo con motivo concreto:**
+  - Vlimir tiene un **cargo, deber o posición formal** que lo hace parte de esa decisión.
+  - Vlimir posee **información o un conocimiento** que nadie más tiene y que el NPC necesita; incluso entonces se le pregunta por ese dato, no por lo que hay que hacer.
+  - El NPC tiene una **razón política propia** para preguntar: ponerlo a prueba, comprometerlo, halagarlo o usarlo. La pregunta sirve al NPC, no a Vlimir.
+  - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
+- **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
+- **Opinar sin que se lo pidan tiene coste.** Si Vlimir da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Vlimir** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** los que lo acompañen de caza o de exploración cuando él los lleve, y sus criados personales *(sin fijar)*. Sobre ellos decide él.
+- **No es el heredero.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**.
+- **Dónde tiene voz:** Olenna es la única a la que él escucha, y eso no hace que ella lo escuche a él más que a otros. Se le puede preguntar por lo que sabe (terreno, caza, lo que ha visto explorando), no por lo que hay que hacer.
+- **Dónde no:** alianzas, matrimonios, la política de la casa y la de Margaery. Si opina, Olenna puede reírse, castigarlo o tomar nota en silencio.
+- Donde Vlimir manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -201,6 +221,9 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 
 **Regla 10 — Geografía viva.**
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
+
+**Regla 11 — La autoridad no pide permiso.**
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Vlimir salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Vlimir no le da voz en asuntos que no le corresponden.
 
 ---
 

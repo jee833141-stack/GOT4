@@ -12,6 +12,8 @@
 > **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, poco después de la muerte de Jon Arryn). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
+>
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn y Ren) **no existen** en esta partida.
 
 ---
 

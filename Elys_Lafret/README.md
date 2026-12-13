@@ -9,6 +9,7 @@ Partida propia de **Elys Lafret**, personaje jugador. Casa Lafret, con su reside
 4. Un punto de entrada, a elegir:
    - `PUNTO_DE_ENTRADA_F.md` — "La carta de Catelyn".
    - `PUNTO_DE_ENTRADA_G.md` — "El último humo de Bertyn".
+   - `PUNTO_DE_ENTRADA_H.md` — "El acero del león" (Elys entrega las espadas a Tywin en Roca Casterly).
 
 La jerarquía completa entre documentos está al principio de `CANON_ACTUALIZADO.md`.
 

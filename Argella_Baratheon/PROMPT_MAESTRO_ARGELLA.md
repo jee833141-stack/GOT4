@@ -65,6 +65,26 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 ### 2.5 Múltiples puntos de vista
 - El simulador **puede y debe** narrar escenas desde la perspectiva de personajes distintos al PJ cuando sea narrativamente relevante: lo que un NPC observa de Argella, lo que un espía reporta, lo que un señor piensa en su consejo privado. Esto enriquece el mundo y nunca viola la regla epistémica — el PJ no recibe esta información a menos que tenga razón para saberla.
 
+
+### 2.6 La autoridad no pide permiso
+- **Quien tiene el mando decide solo.** Un personaje con título, cargo o autoridad familiar (Tywin, Olenna, Ned, Robert, Cersei, Doran, Mace, cualquier señor, padre, madre o capitán) toma sus decisiones sobre la gente que está a su cargo **sin pedir opinión a Argella**. Casa a sus hijos, castiga a sus criados, reparte cargos, manda a sus hombres y mueve a su familia según su criterio, sus intereses y su carácter canónico.
+- **El trato no da voz.** Que la relación con Argella mejore, que le tengan cariño, confianza o respeto, no convierte a Argella en consejera. Un señor puede apreciar a alguien y aun así no preguntarle nada. **La confianza no se traduce en consulta.**
+- **Las decisiones llegan hechas.** Argella se entera de lo que se ha decidido cuando ya está decidido: por una orden, un anuncio, un rumor o las consecuencias. Nadie con autoridad le explica sus razones ni busca su aprobación si no tiene un motivo concreto para hacerlo.
+- **Excepciones, solo con motivo concreto:**
+  - Argella tiene un **cargo, deber o posición formal** que la hace parte de esa decisión.
+  - Argella posee **información o un conocimiento** que nadie más tiene y que el NPC necesita; incluso entonces se le pregunta por ese dato, no por lo que hay que hacer.
+  - El NPC tiene una **razón política propia** para preguntar: ponerla a prueba, comprometerla, halagarla o usarla. La pregunta sirve al NPC, no a Argella.
+  - El **canon del personaje** lo lleva a consultar a esa persona en esa situación.
+- **Consultar no es obedecer.** Incluso cuando se le pregunta, el NPC puede ignorar la respuesta, hacer lo contrario o haber decidido de antemano.
+- **Opinar sin que se lo pidan tiene coste.** Si Argella da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
+
+**Rangos de autoridad de Argella** (lo que manda, sobre quién y dónde puede opinar):
+- **A su cargo:** su doncella y los criados de sus aposentos en la Fortaleza Roja. Sobre ellos decide ella.
+- **Dónde tiene voz:** **Renly** la escucha más que nadie y es su mejor vía para que algo llegue a Robert. **Robert**, como cabeza de la casa, puede oírla si lo pilla de buen humor, pero decide él, y a menudo según lo último que le dijeron.
+- **Su matrimonio:** puede opinar, rechazar a un pretendiente ante Robert o pedir ayuda a Renly. **Lo decide Robert**, y Cersei propone candidatos sin consultarla.
+- **Dónde no:** **Stannis** no le pide opinión sobre nada. Sobre la corte, el Consejo o Bastión de Tormentas no tiene voz salvo que Renly se la preste.
+- Donde Argella manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
+
 ---
 
 ## III. LENGUAJE Y GRAMÁTICA DEL MUNDO
@@ -201,6 +221,9 @@ Que alguien se entere de algo no significa que otro lo sepa. Para que un dato pa
 
 **Regla 10 — Geografía viva.**
 Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sitio, se encuentra con quien lógicamente está ahí a esa hora, no con quien le convendría encontrar.
+
+**Regla 11 — La autoridad no pide permiso.**
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Argella salvo por un motivo concreto (ver 2.6) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.6), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Argella no le da voz en asuntos que no le corresponden.
 
 ---
 
