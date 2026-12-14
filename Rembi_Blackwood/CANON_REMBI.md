@@ -59,12 +59,13 @@
 - Ve en su cuarto hijo un orgullo para la casa y una baza: un hijo así **se puede casar bien** *(si ya tiene planes de boda para él, sin fijar)*.
 
 ### La madre
-- **Lady Blackwood** murió hace años *(cuándo y de qué, sin fijar; nombre, sin fijar)*. Lord Tytos no se ha vuelto a casar.
+- **Lady Ysilla Blackwood, nacida Mallister** (de Varamar, en la costa de los Ríos). **Murió hacia el 287 al dar a luz a Ben**, cuando Rembi tenía 9 años. Era devota de los Siete, como los Mallister, pero aceptó el bosque de dioses de su marido. Lord Tytos no se ha vuelto a casar.
+- Rembi la recuerda bien. **Ella fue la primera que no tuvo miedo de sus ojos.**
 
 ### Los hermanos (de mayor a menor)
 | Nombre | Edad en 298 | Quién es |
 |---|---|---|
-| **Ser Brynden Blackwood** | ~32 | **El heredero.** Serio, responsable y buen administrador. Casado *(con quién, sin fijar)*. Se lleva bien con Rembi, pero sabe que todos miran al pequeño cuando entra en una sala |
+| **Ser Brynden Blackwood** | ~32 | **El heredero.** Serio, responsable y buen administrador. Casado con **lady Elyana Vance**, de la casa Vance de Atranta, vasallos de los Tully. Tienen un hijo pequeño *(edad, sin fijar)*. Se lleva bien con Rembi, pero sabe que todos miran al pequeño cuando entra en una sala |
 | **Ser Lucas Blackwood** | ~29 | Soldado de verdad, el más duro de los hermanos y el que lleva la guerra con los Bracken en la sangre. Le gusta tener a Rembi a su lado en una pelea; le molesta que le pidan siempre a él |
 | **Hoster Blackwood** | ~23 | El lector de la familia: libros, historia y genealogías. No es caballero ni quiere serlo. **Sabe de dónde vienen los ojos rojos de los Blackwood** mejor que nadie (ver §9) |
 | **Rembi** | 20 | — |
@@ -150,12 +151,15 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 | Su fama de mejor espada de los Ríos | Los Ríos; en el resto del reino, como mucho de oídas |
 | Que su técnica no está a la altura de su cuerpo | El Pez Negro y quien haya peleado con él con los ojos abiertos |
 | Lo de la apuesta de la armadura | El Valle (los Hunter y los caballeros de la Puerta de Sangre); en los Ríos, de oídas |
+| Los archivos de los ojos rojos | Hoster y lord Tytos |
 | De dónde viene la cicatriz | Rembi, el Pez Negro y quien estuviera allí |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Los ojos rojos
-- Por qué nació con ojos rojos *(sin fijar)*. **Hoster**, su hermano, es quien más ha leído sobre ello. Los Blackwood tienen sangre antigua (de los Primeros Hombres y, por una vieja boda, de los Targaryen; Brynden Ríos, el Cuervo de Sangre, era hijo de una Blackwood y tenía un ojo rojo). **No hay magia confirmada.** Si la hay, lo decide la partida y debe tener coste.
+- **Es la sangre, no la magia.** Los Blackwood tienen sangre de los Primeros Hombres y, por la vieja boda de Melissa Blackwood con el rey Aegon IV, de los Targaryen: de esa unión nació **Brynden Ríos, el Cuervo de Sangre**, que tenía un ojo rojo.
+- **Hoster ha encontrado en los archivos de Árbol de los Cuervos** que, cada pocas generaciones, nace un Blackwood con uno o los dos ojos rojos. Casi siempre son niños con un físico fuera de lo común. Antes que Rembi, el último fue hace más de un siglo *(quién, sin fijar)*. En la casa se dice que **el arciano marca a los que necesita**; Hoster cree que es solo herencia. **Solo Hoster y lord Tytos conocen esos archivos.**
+- Los Blackwood tienen sangre antigua (de los Primeros Hombres y, por una vieja boda, de los Targaryen; Brynden Ríos, el Cuervo de Sangre, era hijo de una Blackwood y tenía un ojo rojo). **No hay magia confirmada**: los ojos no le dan ningún poder. Si la hay, lo decide la partida y debe tener coste.
 
 ### 9.2 Los sucesos de la serie
 - **Ocurren si nada los cambia:** los saqueos de la Montaña en los Ríos, la guerra de Robb, el Bosque Susurrante, la Boda Roja, el asedio de Aguasdulces. Con Rembi vivo pueden cambiar. Cualquier cambio ramifica el canon (Regla de Oro 7).
