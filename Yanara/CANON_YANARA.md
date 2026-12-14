@@ -19,11 +19,11 @@
 
 ## 0. EL PUNTO DE PARTIDA: LA SACERDOTISA QUE SE RÍE
 
-Hay una sacerdotisa roja que sonríe con los ojos cerrados y enseña los colmillos. Viste de rojo y negro, lleva las uñas doradas y un abanico lacado que abre y cierra cuando alguien le aburre, que es casi siempre. Habla con una voz dulce como la miel, y a mitad de frase la miel se vuelve veneno.
+Hay una sacerdotisa roja que sonríe con los ojos cerrados y enseña los colmillos. Viste de negro con un manto de terciopelo rojo, y lleva un abanico lacado que abre y cierra cuando alguien le aburre, que es casi siempre. Suele ir sola. Habla con una voz dulce como la miel, y a mitad de frase la miel se vuelve veneno.
 
 Se llama **Yanara**. Sirve al **Señor de la Luz**, pero no por fe en las profecías: **cree que nadie sabe lo que quiere R'hllor**, ni Melisandre, ni el Sumo Sacerdote de Volantis, ni ella. Y precisamente por eso lo sigue: **no saberlo es divertido**.
 
-Desprecia a las demás sacerdotisas y sus hogueras. Su magia le parece **desagradable**. Ella llega a los mismos sitios **por otros caminos**.
+Desprecia a las demás sacerdotisas y sus hogueras. Su magia le parece **desagradable**. Lo que hace ella en su lugar, se verá.
 
 ---
 
@@ -54,26 +54,22 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Residencia en 298:** según el Punto de Entrada.
 - **En Poniente la llaman:** "la sacerdotisa que se ríe", "la bruja roja", "la de los colmillos" *(los apodos que se ganen en la partida los decide la partida)*.
 
-## 3. APARIENCIA (según la imagen de referencia del jugador)
+## 3. APARIENCIA (según `referencia_yanara.webp`)
 
-> La imagen de referencia **no se guarda en el repositorio**: su autor prohíbe resubirla y usarla para entrenar IA. Esta descripción la sustituye.
-
-- **Pelo rojo intenso**, largo y revuelto, con **las puntas anaranjadas y doradas**, como una llama.
+- **Pelo rojo intenso**, revuelto y ondulado, con un mechón largo que le cae por delante del hombro y **puntas más claras**, como una llama.
 - **Piel muy pálida**, casi blanca.
-- **Sonríe con los ojos cerrados**: pestañas rojas, maquillaje rojo en los párpados. *(Color de ojos: sin fijar.)*
-- **Colmillos** marcados y **dos aros de metal en el labio inferior**. Un pequeño **piercing en la frente**, junto a la ceja.
-- **Uñas largas pintadas de oro.**
-- **Ropa:** túnica roja y negra de seda brillante, de cuello alto, con un **collar bordado de colores** (verde, azul y oro). **Broche de oro con gemas y perlas** colgando del pecho, pendientes de oro.
-- **Abanico** lacado en negro, rojo y oro, con flores grabadas. Lo lleva siempre.
+- **Sonríe con los ojos cerrados**, con maquillaje rojo en los párpados. *(Color de ojos: sin fijar.)*
+- **Colmillos** marcados y **aros de metal en el labio inferior**. Un pequeño **piercing en la frente**, junto a la ceja. Pendiente oscuro.
+- **Ropa:** **túnica negra** amplia de cuello alto, con un adorno rojo y azul al cuello; **manto de terciopelo rojo** echado sobre los hombros; **estola negra bordada en plata y oro** cruzada al pecho, con una **cadena de anillas doradas**.
+- **Abanico** lacado. Lo lleva casi siempre.
 - Complexión y altura: *(sin fijar)*.
 
 ## 4. OBJETOS
 
 | Objeto | Notas |
 |---|---|
-| **El abanico** | Lacado en negro y rojo con flores de oro. Lo usa para hablar, para callar a otros y para sus rituales *(si tiene una varilla afilada u oculta algo: sin fijar)* |
-| **Joyas** | El broche, los pendientes y los aros del labio. *(Si alguna tiene uso ritual: sin fijar)* |
-| **Rubí** | *(Sin fijar si lleva el rubí al cuello como Melisandre. Por defecto, **no**: le parece de mal gusto)* |
+| **El abanico** | Lacado. Lo usa para hablar y para callar a otros *(si tiene otro uso: sin fijar)* |
+| **Joyas** | El pendiente, los aros del labio y la cadena dorada de la estola |
 
 ## 5. RELACIONES (estado al arrancar)
 
@@ -89,10 +85,11 @@ Las fechas son aproximadas; lo que manda es el orden.
 - Pocos en Poniente. Algunos marineros, esclavos libertos y gente de Essos en los puertos.
 
 ### Nadie más
-- *(Amigos, amantes, protectores: sin fijar; lo decide el jugador.)*
+- **Suele andar sola.** No lleva acólitos, guardias ni compañía fija. *(Amigos, amantes, protectores: sin fijar; lo decide el jugador.)*
 
 ## 6. CARÁCTER
 
+- **Anda sola.**
 - **Extravagante.** Viste, habla y se mueve para que la miren.
 - **Molesta.** Interrumpe, se ríe donde no toca, pregunta lo que nadie quiere oír.
 - **Voz dulce que se vuelve cruel** a mitad de frase.
@@ -100,25 +97,20 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Desprecia a las otras sacerdotisas** y la magia que hacen.
 - (El simulador **no** decide nada de esto en escena: describe cómo la ve el mundo. Ver Declaración de Control.)
 
-## 7. HABILIDADES Y RITUALES
+## 7. HABILIDADES Y MAGIA
 
 | Área | Nivel | Notas |
 |---|---|---|
-| **Ver en las llamas** | Sí | Como toda sacerdotisa roja. **Las visiones son ambiguas** y ella lo sabe mejor que nadie |
-| **Sus rituales propios** | **Alto** | **Llega a resultados parecidos a los de las demás por otros caminos** (ver abajo). Nadie los reconoce como sagrados |
-| **Magia de las demás** | La conoce, **no la usa** | Sangre de rey, sombras, quemar gente: le parece desagradable *(si sabría hacerla: sin fijar)* |
+| **Magia y rituales** | *(sin fijar)* | **Se verán en la partida cuando los use.** Lo único fijado: **no usa la magia de las demás sacerdotisas**, que le parece desagradable, y llega a resultados parecidos por otros caminos |
 | **Palabra y provocación** | **Muy alta** | Sabe encontrar dónde duele y apretar, siempre con una sonrisa |
-| **Veneno y pociones** | *(sin fijar)* | Por defecto, conoce los del templo |
-| **Combate** | **Bajo** *(sin fijar)* | Por defecto, nada más que algún cuchillo y el abanico. Un soldado la mata |
-| **Letras, lenguas, historia** | Sí | Educación del templo |
-| **Corte y política de Poniente** | Baja | Sabe de casas lo que le han contado y lo que le han enseñado las llamas, que no es lo mismo |
-| **Puntos flojos** | Extranjera, fe ajena, se gana enemigos sola, frágil en combate | |
+| **Combate** | *(sin fijar)* | |
+| **Letras, lenguas** | Sí | Educación del templo |
+| **Corte y política de Poniente** | Baja | |
+| **Puntos flojos** | Extranjera, fe ajena, sola, se gana enemigos sola | |
 
-### Sus rituales
-- **Mismos resultados, otros caminos.** Donde otra quema a alguien, Yanara hace otra cosa. **Qué rituales concretos usa: lo decide el jugador** *(ideas por defecto: juegos y apuestas con el fuego, danzas con el abanico, canciones, ofrendas de cosas valiosas en vez de vidas, adivinación con humo, cenizas o espejos)*.
-- **Nada es gratis.** Cada ritual tiene un **coste** *(cansancio, dolor, algo de valor perdido, años, recuerdos: lo fija el simulador la primera vez y luego no cambia)*.
-- **Nada es seguro.** El simulador decide si funciona, **a qué precio** y **qué parte de lo visto era verdad**, con la misma ambigüedad con la que R'hllor trata a Melisandre.
-- **No hay resurrecciones** salvo que el canon de la partida lo permita, y nunca gratis.
+### Su magia
+- **Sin fijar.** El simulador **no inventa** qué rituales tiene ni qué puede hacer: **los define el jugador la primera vez que Yanara los use**, y desde ese momento quedan fijados.
+- Cuando el jugador la usa, el mundo responde según su propia lógica (Regla de Oro 4): **la magia en Poniente es escasa, ambigua y nunca gratis**.
 
 ## 8. POSICIÓN EN EL MUNDO (298)
 
@@ -132,13 +124,13 @@ Las fechas son aproximadas; lo que manda es el orden.
 |---|---|
 | Que es sacerdotisa roja | Cualquiera que la vea |
 | Que no sigue los ritos del templo | El Templo Rojo de Volantis, otras sacerdotisas que la conocen |
-| Qué rituales usa y qué coste tienen | Solo Yanara |
+| Qué rituales usa | Solo Yanara |
 | §10 | Ver cada punto |
 
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
 ### 10.1 ¿Funciona?
-- **Sus rituales funcionan, a veces** *(cuánto y cuándo: lo decide el mundo, escena a escena)*. Ni ella ni nadie sabe si es porque R'hllor la escucha, porque escucha a cualquiera o porque es otra cosa. **Esa duda no se resuelve.**
+- Ni ella ni nadie sabe **por qué** le funciona lo que le funciona: si R'hllor la escucha, si escucha a cualquiera o si es otra cosa. **Esa duda no se resuelve.**
 
 ### 10.2 El templo
 - El Templo Rojo de Volantis **no la ha olvidado** *(qué quiere de ella: sin fijar; por defecto, que vuelva o que calle)*.

@@ -67,6 +67,6 @@
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9).
-- **Los rituales los elige el jugador; el resultado y el coste los decide el mundo** (`CANON_YANARA.md` §7).
-- **Las visiones son ambiguas.** El simulador describe lo que Yanara ve en el fuego, no lo que significa.
+- **Su magia está sin fijar** (`CANON_YANARA.md` §7): el simulador no le inventa rituales; el jugador los define cuando los use.
+- **Anda sola**: en ninguna opción la acompaña nadie al arrancar.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

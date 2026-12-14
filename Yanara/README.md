@@ -2,7 +2,7 @@
 
 Partida propia de **Yanara**, único personaje jugador.
 
-**Yanara**, ~26 años en 298 DC, es una **sacerdotisa roja de R'hllor**, extravagante y molesta, con una voz que pasa de **dulce a cruel** en la misma frase. Pelo rojo con las puntas como llamas, piel pálida, colmillos, uñas de oro y un abanico lacado siempre en la mano. **Cree que nadie sabe lo que quiere el Señor de la Luz**, ni las demás sacerdotisas ni ella, y por eso lo sigue: **no saberlo es divertido**. Desprecia a las otras sacerdotisas y su magia, que le parece desagradable; ella llega a los mismos resultados **con sus propios rituales**.
+**Yanara**, ~26 años en 298 DC, es una **sacerdotisa roja de R'hllor**, extravagante y molesta, con una voz que pasa de **dulce a cruel** en la misma frase. Pelo rojo como una llama, piel pálida, colmillos, túnica negra y manto de terciopelo rojo. **Suele andar sola.** **Cree que nadie sabe lo que quiere el Señor de la Luz**, ni las demás sacerdotisas ni ella, y por eso lo sigue: **no saberlo es divertido**. Desprecia a las otras sacerdotisas y su magia, que le parece desagradable; ella llega a resultados parecidos por otros caminos. **Su magia está sin fijar: se verá en la partida.**
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_YANARA.md`: las reglas del simulador y la Declaración de Control del PJ.
@@ -11,6 +11,6 @@ Partida propia de **Yanara**, único personaje jugador.
 
 ## Material de apoyo
 - `yanara_ficha.html`: ficha visual de Yanara (resumen del canon).
-- **Sin imagen de referencia en el repositorio:** la ilustración original lleva aviso de "No reuploading / No AI training" de su autor. La apariencia está descrita en el canon (§3).
+- `referencia_yanara.webp`: aspecto de Yanara.
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.
