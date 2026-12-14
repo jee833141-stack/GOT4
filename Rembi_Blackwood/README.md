@@ -2,7 +2,7 @@
 
 Partida propia de **Ser Rembi Blackwood**, único personaje jugador.
 
-**Ser Rembi Blackwood**, 20 años en 298 DC, hijo menor de lord Tytos Blackwood de Árbol de los Cuervos. Es lo que en los Ríos llaman un **capricho de la sangre**: 1,99 m y un cuerpo casi perfecto, más rápido, más fuerte, con más alcance y más aguante de lo que nadie espera. Su talento es bueno, no extraordinario, pero su físico lo potencia, y por eso muchos lo llaman **la mejor espada de las Tierras de los Ríos**. Maneja muchas armas. Tiene los ojos rojos y una cicatriz en la cara. Lo armó caballero **Ser Brynden Tully, el Pez Negro**.
+**Ser Rembi Blackwood**, 20 años en 298 DC, cuarto de los seis hijos de lord Tytos Blackwood de Árbol de los Cuervos. Es lo que en los Ríos llaman un **capricho de la sangre**: 1,99 m y un cuerpo casi perfecto, más rápido, más fuerte, con más alcance y más aguante de lo que nadie espera. Su talento es bueno, no extraordinario, pero su físico lo potencia, y por eso muchos lo llaman **la mejor espada de las Tierras de los Ríos**. Maneja muchas armas. Tiene los ojos rojos y una cicatriz en la cara. Lo armó caballero **Ser Brynden Tully, el Pez Negro**.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_REMBI.md`: las reglas del simulador y la Declaración de Control del PJ.
