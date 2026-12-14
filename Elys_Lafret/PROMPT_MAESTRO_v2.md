@@ -303,7 +303,7 @@ Durante la **Rebelión de Robert** (281-283 DC), cuando los ejércitos de los ci
 
 Después de la victoria, Robert Baratheon concedió a Bertyn el único deseo que el herrero se atrevió a pedir: un apellido. Robert lo llamó Lafret — una palabra sin historia, inventada esa tarde, que no le debía nada a ninguna casa antigua.
 
-Bertyn murió en su propia fragua, intentando encender el carbón con el humo (la técnica del "acero de humo"; ver canon §10.3 y §10.5), unas 3–4 semanas antes de la llegada del rey a Invernalia. Murió con ese apellido, habiendo visto a su hijo del medio convertirse en lord de algo que él construyó con las manos. *(Vale para el Punto F. En el Punto G Bertyn sigue vivo al arrancar; ver `PUNTO_DE_ENTRADA_G.md`.)*
+Bertyn murió en su propia fragua, intentando encender el carbón con el humo (la técnica del "acero de humo"; ver canon §10.3 y §10.5), unas 3–4 semanas antes de la llegada del rey a Invernalia. Murió con ese apellido, habiendo visto a su hijo del medio convertirse en lord de algo que él construyó con las manos. *(Vale para el Punto F. En los Puntos G y H Bertyn sigue vivo al arrancar; ver `PUNTO_DE_ENTRADA_G.md` y `PUNTO_DE_ENTRADA_H.md`.)*
 
 ### Elys — lo que el padre no esperaba
 
