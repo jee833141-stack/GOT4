@@ -29,6 +29,7 @@
 | **~291** | Con 13 años, **lo mandan al Valle como escudero de Ser Brynden Tully, el Pez Negro**, que es Caballero de la Puerta de Sangre al servicio de Jon Arryn *(por qué lo aceptó el Pez Negro, sin fijar; por defecto, un favor de los Tully a sus vasallos más leales)* |
 | 291–296 | Sirve al Pez Negro en la Puerta de Sangre: escaramuzas con los clanes de las Montañas de la Luna. **Ahí recibe la cicatriz de la cara** *(de quién, sin fijar)* |
 | **~296** | **El Pez Negro lo arma caballero** con 18 años, tras un combate contra los clanes *(cuál, sin fijar)*. Desde entonces es **Ser Rembi Blackwood** |
+| **~297** | **Gana la armadura blanca en una apuesta** contra Ser Harys Hunter, heredero de la Casa Hunter de Arcolargo, en el Valle (ver §6) |
 | 296–298 | Gana fama en torneos menores y combates de las Tierras de los Ríos *(cuáles, sin fijar)*. Empiezan a llamarlo **la mejor espada de los Ríos** |
 | **298** | Muere Jon Arryn. **Todas las opciones empiezan aquí o poco después** |
 
@@ -40,7 +41,7 @@
 
 - **Nombre:** Ser Rembi Blackwood.
 - **Casa:** Blackwood de Árbol de los Cuervos, vasallos de los Tully de Aguasdulces. Emblema: una bandada de cuervos alrededor de un árbol muerto, sobre campo escarlata. **Siguen adorando a los antiguos dioses**, cosa rara en el sur. Enemigos de la **Casa Bracken** desde hace siglos.
-- **Posición:** hijo legítimo y menor de lord Tytos Blackwood. **No es el heredero**: el heredero es su hermano mayor *(nombre, sin fijar; por defecto, Brynden)*. Cuántos hermanos tiene y en qué lugar está él *(sin fijar)*.
+- **Posición:** hijo legítimo de lord Tytos Blackwood, **el cuarto de seis hermanos**. **No es el heredero**: el heredero es su hermano mayor, Brynden (ver §4).
 - **Título:** caballero, armado por Ser Brynden Tully.
 - **Edad:** 20 años en 298 DC.
 - **Fama:** para mucha gente en los Ríos, **la mejor espada de las Tierras de los Ríos**. No tanto por su talento como por su cuerpo.
@@ -49,7 +50,7 @@
 
 - **Cara** (`referencia_rembi.jpg`): pelo **negro**, largo y lacio, con mechones que le caen sobre la cara. Ojos **rojos**, rasgados y de mirada fría. Piel pálida. **Una cicatriz** le cruza la mejilla izquierda. Lleva **aros rojos en las orejas**, con borlas rojas *(de dónde los sacó, sin fijar)*.
 - **Cuerpo** (`referencia_rembi_cuerpo.jpg`; el dibujo solo vale para el tipo de cuerpo): **1,99 m**. Hombros anchos, cintura estrecha, piernas y brazos largos y muy musculados, sin ser enorme. **Tiene el cuerpo justo**: no es una mole como la Montaña, es un atleta.
-- **Armadura** (`referencia_rembi_armadura.jpg`): armadura de placas **blanca**, gastada y llena de marcas, con cota de malla debajo, una capa de **piel blanca** sobre los hombros, yelmo cerrado con visera en ranura y faldones de cuero y tela azul oscuro *(de dónde la sacó, sin fijar)*.
+- **Armadura** (`referencia_rembi_armadura.jpg`): armadura de placas **blanca**, gastada y llena de marcas, con cota de malla debajo, una capa de **piel blanca** sobre los hombros, yelmo cerrado con visera en ranura y faldones de cuero y tela azul oscuro. **La ganó en una apuesta** a la Casa Hunter del Valle (ver §6).
 
 ## 4. FAMILIA Y RELACIONES (estado al arrancar)
 
@@ -57,8 +58,20 @@
 - Señor de Árbol de los Cuervos. Leal a los Tully, orgulloso y fiel a los antiguos dioses. **Decide por la casa sin consultar a Rembi.**
 - Ve en su hijo menor un orgullo para la casa y una baza: un hijo así **se puede casar bien** *(si ya tiene planes de boda para él, sin fijar)*.
 
-### Los hermanos
-- **El heredero** y los demás hermanos *(nombres, edades y relación, sin fijar)*. Que el menor sea el que todos miran puede dar orgullo o celos.
+### La madre
+- **Lady Blackwood** murió hace años *(cuándo y de qué, sin fijar; nombre, sin fijar)*. Lord Tytos no se ha vuelto a casar.
+
+### Los hermanos (de mayor a menor)
+| Nombre | Edad en 298 | Quién es |
+|---|---|---|
+| **Ser Brynden Blackwood** | ~32 | **El heredero.** Serio, responsable y buen administrador. Casado *(con quién, sin fijar)*. Se lleva bien con Rembi, pero sabe que todos miran al pequeño cuando entra en una sala |
+| **Ser Lucas Blackwood** | ~29 | Soldado de verdad, el más duro de los hermanos y el que lleva la guerra con los Bracken en la sangre. Le gusta tener a Rembi a su lado en una pelea; le molesta que le pidan siempre a él |
+| **Hoster Blackwood** | ~23 | El lector de la familia: libros, historia y genealogías. No es caballero ni quiere serlo. **Sabe de dónde vienen los ojos rojos de los Blackwood** mejor que nadie (ver §9) |
+| **Rembi** | 20 | — |
+| **Bethany Blackwood** | ~17 | La única hija. Lista y de lengua afilada; la que menos se impresiona con su hermano. Lord Tytos busca casarla *(con quién, sin fijar)* |
+| **Edmund "Ben" Blackwood** | ~11 | El pequeño. **Adora a Rembi** y quiere ser su escudero. Rembi aún no ha dicho que sí |
+
+- Lo que piensa cada uno de que el cuarto hijo sea el más famoso de la casa: lo que dice la tabla. Lo demás *(sin fijar)*.
 
 ### Ser Brynden Tully, el Pez Negro — el maestro
 - Fue su señor durante cinco años y **lo armó caballero**. Es el del canon: seco, duro y honrado; no regala elogios.
@@ -108,8 +121,14 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 | **Mando** | Bajo | Es caballero, no capitán |
 | **Letras y corte** | Lo justo para un hijo de lord *(sin fijar)* |
 
-### Armas (propuesta; el jugador la puede cambiar)
-- **Espada bastarda** *(nombre y origen, sin fijar)*.
+### La armadura blanca
+- Placas **blancas**, cota de malla y capa de **piel blanca** (ver §3). Es de buen acero del Valle, hecha para un caballero alto.
+- **La ganó en una apuesta hacia el 297** a **Ser Harys Hunter**, hijo y heredero de lord Eon Hunter de **Arcolargo**, en el Valle *(en qué consistió la apuesta, sin fijar; por defecto, un combate a primera sangre en el patio de la Puerta de Sangre)*. Harys apostó su armadura nueva convencido de que ganaría.
+- **Los Hunter no lo han olvidado.** Harys quedó en ridículo delante de los caballeros del Valle, y en Arcolargo hay quien dice que la apuesta no fue limpia *(si lo fue, sí: Rembi ganó limpiamente)*. Harys quiere recuperarla.
+- Está gastada y llena de marcas: Rembi la ha usado mucho desde entonces.
+
+### Armas
+- **Raíz Negra** — **su arma preferida.** Espada bastarda de hoja recta, larga y ancha, de acero de castillo con un ligero dibujo de forja. La **guarda** imita **ramas o raíces retorcidas con espinas**; la **empuñadura** es negra y anillada, larga para una o dos manos, con un anillo de acero en medio; el **pomo**, de acero, en forma de punta de diamante. Imagen: `arma_raiz_negra.jpg`. **No es acero valyrio.** Se la regaló **lord Tytos cuando el Pez Negro lo armó caballero** *(dónde se forjó, sin fijar; por defecto, en Árbol de los Cuervos)*. El nombre viene de las raíces del árbol muerto del emblema de la casa.
 - **Hacha de guerra de mango largo** para el combate a pie en el campo.
 - **Arco largo de arciano**: los Blackwood son famosos por sus arqueros.
 - **Daga** para el combate cuerpo a cuerpo.
@@ -118,9 +137,9 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 
 ## 7. SU GENTE
 
-- **Escudero:** *(nombre, edad y origen, sin fijar)*.
+- **Escudero:** **no tiene.** Su hermano pequeño Ben (~11) quiere serlo; Rembi aún no ha decidido.
 - **Hombres de armas:** los que su padre o su señor le den para cada encargo. No tiene compañía propia.
-- **Caballo de guerra:** *(sin fijar)*.
+- **Caballo de guerra: Marea.** Corcel castaño oscuro, casi negro, criado en las vegas del Forca Azul, en las tierras de los Blackwood. Grande para poder con un jinete de 1,99 m con armadura completa, pero rápido y de mucho fondo, como su dueño. Tranquilo en el campo y nervioso en los establos ajenos *(edad, sin fijar)*. Es un caballo, no un animal mágico: se cansa, se asusta y puede morir.
 
 ## 8. QUIÉN SABE QUÉ (al arrancar)
 
@@ -130,12 +149,13 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 | Que lo armó caballero el Pez Negro | Los Ríos y el Valle |
 | Su fama de mejor espada de los Ríos | Los Ríos; en el resto del reino, como mucho de oídas |
 | Que su técnica no está a la altura de su cuerpo | El Pez Negro y quien haya peleado con él con los ojos abiertos |
+| Lo de la apuesta de la armadura | El Valle (los Hunter y los caballeros de la Puerta de Sangre); en los Ríos, de oídas |
 | De dónde viene la cicatriz | Rembi, el Pez Negro y quien estuviera allí |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Los ojos rojos
-- Por qué nació con ojos rojos *(sin fijar)*. Los Blackwood tienen sangre antigua (de los Primeros Hombres y, por una vieja boda, de los Targaryen; Brynden Ríos, el Cuervo de Sangre, era hijo de una Blackwood y tenía un ojo rojo). **No hay magia confirmada.** Si la hay, lo decide la partida y debe tener coste.
+- Por qué nació con ojos rojos *(sin fijar)*. **Hoster**, su hermano, es quien más ha leído sobre ello. Los Blackwood tienen sangre antigua (de los Primeros Hombres y, por una vieja boda, de los Targaryen; Brynden Ríos, el Cuervo de Sangre, era hijo de una Blackwood y tenía un ojo rojo). **No hay magia confirmada.** Si la hay, lo decide la partida y debe tener coste.
 
 ### 9.2 Los sucesos de la serie
 - **Ocurren si nada los cambia:** los saqueos de la Montaña en los Ríos, la guerra de Robb, el Bosque Susurrante, la Boda Roja, el asedio de Aguasdulces. Con Rembi vivo pueden cambiar. Cualquier cambio ramifica el canon (Regla de Oro 7).

@@ -13,6 +13,7 @@ Partida propia de **Ser Rembi Blackwood**, único personaje jugador.
 - `referencia_rembi.jpg`: imagen de referencia de la cara.
 - `referencia_rembi_cuerpo.jpg`: dibujo de referencia del tipo de cuerpo.
 - `referencia_rembi_armadura.jpg`: imagen de referencia de la armadura.
+- `arma_raiz_negra.jpg`: Raíz Negra, su espada bastarda preferida.
 - `rembi_blackwood_ficha.html`: ficha visual de Rembi (resumen del canon).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.
