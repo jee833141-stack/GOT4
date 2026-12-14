@@ -17,6 +17,7 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo de Joffrey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito y heredero de Jon Arryn) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
