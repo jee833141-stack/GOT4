@@ -23,7 +23,7 @@
 
 | Año DC | Evento |
 |---|---|
-| **~278** | **Nace Rembi Blackwood** en Árbol de los Cuervos, hijo menor de lord Tytos Blackwood. Nace con los **ojos rojos**; la gente de la casa los llama "ojos de arciano" |
+| **~278** | **Nace Rembi Blackwood** en Árbol de los Cuervos, cuarto hijo de lord Tytos Blackwood. Nace con los **ojos rojos**; la gente de la casa los llama "ojos de arciano" |
 | 281–283 | Rebelión de Robert. Los Blackwood luchan por Robert junto a los Tully. Rembi es un niño |
 | ~288–290 | Rembi crece más rápido y más fuerte que cualquier chico de su edad. En el patio de armas de Árbol de los Cuervos ya vence a escuderos mayores que él |
 | **~291** | Con 13 años, **lo mandan al Valle como escudero de Ser Brynden Tully, el Pez Negro**, que es Caballero de la Puerta de Sangre al servicio de Jon Arryn *(por qué lo aceptó el Pez Negro, sin fijar; por defecto, un favor de los Tully a sus vasallos más leales)* |
@@ -56,7 +56,7 @@
 
 ### Lord Tytos Blackwood — el padre
 - Señor de Árbol de los Cuervos. Leal a los Tully, orgulloso y fiel a los antiguos dioses. **Decide por la casa sin consultar a Rembi.**
-- Ve en su hijo menor un orgullo para la casa y una baza: un hijo así **se puede casar bien** *(si ya tiene planes de boda para él, sin fijar)*.
+- Ve en su cuarto hijo un orgullo para la casa y una baza: un hijo así **se puede casar bien** *(si ya tiene planes de boda para él, sin fijar)*.
 
 ### La madre
 - **Lady Blackwood** murió hace años *(cuándo y de qué, sin fijar; nombre, sin fijar)*. Lord Tytos no se ha vuelto a casar.
@@ -124,7 +124,7 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 ### La armadura blanca
 - Placas **blancas**, cota de malla y capa de **piel blanca** (ver §3). Es de buen acero del Valle, hecha para un caballero alto.
 - **La ganó en una apuesta hacia el 297** a **Ser Harys Hunter**, hijo y heredero de lord Eon Hunter de **Arcolargo**, en el Valle *(en qué consistió la apuesta, sin fijar; por defecto, un combate a primera sangre en el patio de la Puerta de Sangre)*. Harys apostó su armadura nueva convencido de que ganaría.
-- **Los Hunter no lo han olvidado.** Harys quedó en ridículo delante de los caballeros del Valle, y en Arcolargo hay quien dice que la apuesta no fue limpia *(si lo fue, sí: Rembi ganó limpiamente)*. Harys quiere recuperarla.
+- **Los Hunter no lo han olvidado.** Harys quedó en ridículo delante de los caballeros del Valle, y en Arcolargo hay quien dice que la apuesta no fue limpia. **La verdad: Rembi ganó limpiamente**. Harys quiere recuperarla.
 - Está gastada y llena de marcas: Rembi la ha usado mucho desde entonces.
 
 ### Armas
