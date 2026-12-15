@@ -66,8 +66,30 @@
 
 ---
 
+## OPCIÓN E — "EL LEÓN EN EL JARDÍN" (Altojardín, 297, ~un año antes de la serie)
+
+**Premisa:** un verano de lluvias ha podrido buena parte de la cosecha en **las tierras del Oeste**, y el granero de sobra de los Siete Reinos es **el Dominio**. **Tywin Lannister viaja en persona a Altojardín** para negociar el grano: si mandara a un intendente, Mace se ofendería y Olenna se lo vendería más caro. Viene con capas rojas, un maestre y sus contadores; Kevan se queda gobernando Roca Casterly. **Y trae a Tyrion**, porque no se fía de dejarlo solo ni en Lannisport ni en la Roca (vino, burdeles y deudas a su nombre). Tyrion lo sabe y se lo toma como se lo toma todo: con una copa. Mace ha llamado a la familia para recibirlo. **Rina tiene 17 años** y Garritas, unos 13.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Rina** | Que viene lord Tywin con su hijo enano, que en el Oeste hubo mala cosecha y que su padre quiere a toda la familia presente. **No sabe** qué precio se negocia ni qué piensa la abuela. Que Garritas tenga que quedarse encerrado durante la visita *(lo decide Mace, Olenna o el jugador; por defecto, nadie lo ha dicho todavía)*. |
+| **Tywin** | Lo que necesita: grano, mucho y pronto. **Oculto:** las minas de oro de los Lannister **empiezan a agotarse** (en la serie, Tywin admite más tarde que llevan años sin dar oro). No puede pagar de más y nadie debe sospecharlo. Desprecia a Mace, respeta a Olenna, y vigila a Tyrion para que no lo avergüence. De Rina sabe el nombre y lo del oso. |
+| **Tyrion** | Que su padre lo ha traído como quien lleva un perro que muerde los muebles. Que Altojardín tiene buen vino. Ha oído lo de la dama del oso y **quiere verlo** *(lo que haga, lo decide la partida)*. No sabe nada de las minas. |
+| **Mace** | Que el señor más poderoso del reino viene a su casa, y eso le encanta. Cree que es un homenaje. |
+| **Olenna** | Que el Oeste tiene hambre y Tywin no viajaría si no la tuviera. Quiere sacarle todo lo posible. **No sabe** lo de las minas. Del enano opina lo que opina en la serie. |
+| **Margaery** | Lo que sabe Olenna, más o menos. Observa a Tywin y a su séquito. |
+| **Alerie** | Organiza el recibimiento y el banquete. |
+| **Willas** | En Altojardín. Lleva las cuentas de las cosechas mejor que su padre. |
+| **Garlan** | Ha venido con Leonette por la visita. |
+| **Loras** | *(Sin fijar; por defecto, con Renly, fuera de Altojardín.)* |
+
+**Escena de apertura sugerida:** el patio de Altojardín a media mañana, entre fuentes y rosales. Los Tyrell esperan formados, con Mace vestido de más. Llega la columna de capas rojas y estandartes del león; detrás de lord Tywin, un enano baja del caballo con ayuda de un mozo y mira alrededor buscando dos cosas: el vino y el oso. Desde las perreras se oye a Garritas, inquieto por tanto caballo.
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9), y con un oso adulto en un carro, más.
+- En la opción E, los sucesos de la serie empiezan después, cuando les toque (muerte de Jon Arryn en 298), salvo que la partida los altere.
 - En las opciones C y D, los sucesos de la serie hasta la apertura ya han ocurrido, sin que Rina los haya cambiado.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

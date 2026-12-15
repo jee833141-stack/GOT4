@@ -3,13 +3,13 @@
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
-> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_RINA.md`, opción A, B, C o D): manda **solo sobre el estado inicial del mundo**.
+> 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_RINA.md`, opción A, B, C, D o E): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§9 (Verdades ocultas) manda sobre §2–8**.
 > 4. **Ficha HTML** (`rina_tyrell_ficha.html`), que es solo un resumen visual.
 >
 > Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_RINA.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
 >
-> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fijan ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
+> **Este canon NO contiene sucesos de ninguna sesión.** Describe el mundo **antes de que empiece la simulación** (298 DC, o 297 en la opción E; si el Punto de Entrada arranca más tarde, lo ocurrido entre medias lo fijan ese Punto de Entrada y los sucesos de la serie). Lo que no aparece aquí no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar, y nadie sabe más de lo que se indica.
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
@@ -37,6 +37,7 @@ La serie no fija la edad de Loras. Aquí, como en las otras partidas Tyrell, **L
 | **~284 (4 años)** | **Se pierde en el bosque** (ver §6). Un jabalí la persigue; se mete en el hueco de un árbol donde se esconde **un osezno huérfano** (a su madre la habían matado unos cazadores). El jabalí intenta entrar; **Rina protege al osezno** y el jabalí le abre el brazo. **El osezno ataca al jabalí** y también se lleva una herida. Pasa **dos días** en el bosque con él hasta que la encuentran. **No se separa de él** |
 | 284 en adelante | Le hacen al oso **una perrera solo para él** en Altojardín. Crecen juntos. Lo llama **Garritas** |
 | ~284–298 | Rina crece junto a su madre, a ratos con su abuela, y paseando con Garritas por los jardines y los bosques de Altojardín |
+| **297** | **La opción E empieza aquí:** mala cosecha en el Oeste; Tywin viaja a Altojardín a negociar el grano y trae a Tyrion |
 | **298** | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
 **Edades en 298:** Willas ~26 · Garlan ~24 · Margaery ~20 · **Loras y Rina 18** · Olenna ~70 · **Garritas ~14** (adulto). Mace, Renly y Joffrey, las de la serie.
