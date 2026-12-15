@@ -34,7 +34,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 | Año DC | Evento |
 |---|---|
 | ~268 | Lord Gawen Westerling se casa con **Sybell Spicer**, nieta de un comerciante de especias, por su dinero |
-| ~269–271 | Nacen los **dos hermanos mayores** (ver §5) |
+| ~269–271 | Nacen los **dos hermanos mayores**, Gerold y Lewys (ver §5) |
 | **273** | **Nace Jonas** en El Risco |
 | 281–283 | Rebelión de Robert. El Oeste no se mueve hasta el final |
 | **283** | **Saqueo de Desembarco del Rey** por los Lannister; la Montaña mata a Elia Martell y a sus hijos. **Ese mismo año, Jonas se va de casa con 10 años** (ver §6) |
@@ -87,14 +87,21 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 - Su relación con Jonas *(sin fijar)*. Lo que sí sabe hacer es **pesar el oro**.
 
 ### Los hermanos (de mayor a menor)
-- **El primogénito y heredero** *(nombre: sin fijar)*, ~29. Será lord de una casa sin dinero y lo sabe.
-- **El segundo hijo** *(nombre: sin fijar)*, ~27 *(qué fue de él: sin fijar; por defecto, caballero al servicio de otra casa del Oeste)*.
+- **Ser Gerold Westerling**, ~29, el primogénito y heredero. Será lord de una casa sin dinero y lo sabe. Serio, práctico, desconfiado.
+- **Ser Lewys Westerling**, ~27, el segundo hijo. Caballero al servicio de la Casa Marbrand, en Marcaceniza.
 - **Jonas**, 25.
 - **Raynald**, ~20. Caballero joven y bien parecido, el orgullo de su madre.
 - **Jeyne**, ~15. La hija mayor, dulce y casadera… sin dote.
 - **Eleyna**, ~11, y **Rollam**, ~9. Los pequeños: nacieron cuando Jonas ya se había ido y **no lo conocen**.
 - *(Si hay más hermanos: sin fijar. La casa tiene "muchos hijos".)*
 - Cómo se lleva con cada uno *(sin fijar)*. Los mayores lo recuerdan niño; los demás, solo de oídas.
+
+### La gente de El Risco
+- **Barret**, sargento de la guardia. Ancho, canoso, con media oreja menos desde la Rebelión de Greyjoy. Conoció a Jonas de niño.
+- **Maestre Aldous**, el maestre de la casa. Mayor, con la cadena gastada y los dedos manchados de tinta.
+- **Hobert**, el mayordomo de lady Sybell. Seco, con un manojo de llaves en el cinto, que cuenta cada cosa que sale de la despensa.
+- **Merla**, la cocinera. Gruesa y gritona; duerme encima de las cocinas.
+- **Pip**, el pinche de cocina, de unos 12 años.
 
 ### Oberyn Martell — el hombre con el que habló
 - En Essos, Jonas coincidió con **Oberyn Martell**, la Víbora Roja, que en su juventud anduvo con compañías libres al otro lado del mar *(dónde y cuándo: sin fijar; por defecto, en las Tierras Disputadas, hacia 287–290)*. **Hablaron mucho, sobre todo de los Lannister**: de Elia, de la Montaña, de Tywin, que nunca castigó a nadie por aquello, y de lo que vale el honor de Roca Casterly.
