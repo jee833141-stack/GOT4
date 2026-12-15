@@ -12,9 +12,9 @@
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Jonas** | Que ha muerto la Mano del Rey (se dice en los muelles de Lannisport). Lo que recuerda de su casa a los 10 años. **No sabe** cómo están ahora las cuentas de El Risco ni quién se ha casado, ha muerto o ha nacido. |
-| **Lord Westerling** | Que su tercer hijo se fue hace quince años. Si lo cree vivo *(sin fijar)*. Que Roca Casterly pide más de lo que El Risco puede dar. |
-| **Lady Westerling** | Lo mismo. |
-| **Los hermanos** | Gerold lo recuerda niño (Lewys está en Marcaceniza). Los pequeños nunca lo han visto. |
+| **Lord Garrick** | Que su tercer hijo se fue hace quince años. Si lo cree vivo *(sin fijar)*. Que Roca Casterly pide más de lo que El Risco puede dar. |
+| **Lady Mylene** | Lo mismo, y lo que se debe en cada despensa. Piensa en la boda de Mara y en que no hay dote para Alys. |
+| **Los hermanos** | Gerold y Alys lo recuerdan niño; Harlan y Mara, apenas. Lewys está en Marcaceniza. Owen y Rosamund nunca lo han visto. |
 | **Tywin** | Nada de Jonas, todavía. |
 
 **Escena de apertura sugerida:** el camino que sube a El Risco, entre roca y mar gris. Un mozo de cuadras que baja con dos caballos ve aparecer un hombre con armadura negra y, detrás, dos tigresas. Los caballos se desbocan, y el mozo echa a correr hacia el castillo gritando.
@@ -45,7 +45,7 @@
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Jonas** | Que pelea por la casa que menos le gusta de Poniente. |
-| **Tywin** | Que el tercer hijo de lord Westerling ha vuelto de Essos con oro y dos tigres. Lo mide como mide a todo el mundo: **por lo que le sirve**. |
+| **Tywin** | Que el tercer hijo de lord Garrick Westerling ha vuelto de Essos con oro y dos tigres. Lo mide como mide a todo el mundo: **por lo que le sirve**. |
 | **Tyrion** | Llega al campamento con los hombres de las montañas, como en la serie. Le interesarán las tigresas y quien las trae. |
 | **La Montaña** | Está en el campamento. |
 | **Ser Gerold** | Que su casa paga con sangre una guerra que no es suya. |
@@ -56,17 +56,17 @@
 
 ## OPCIÓN D — "EL LOBO EN EL OESTE" (El Risco, 299)
 
-**Premisa:** Robb Stark ha invadido el Oeste y ha vencido en Cruce de Bueyes, como en la serie. **Lord Westerling no está en El Risco** *(dónde está: lo decide el jugador antes de empezar; por defecto, preso de los Stark)*, así que mandan **lady Westerling** y el heredero, **Ser Gerold**. El ejército del Norte está a pocos días. **En la serie (T2), Robb va al Risco a aceptar la rendición de lady Westerling.** Aquí todavía no se ha rendido nadie. Jonas está en casa.
+**Premisa:** Robb Stark ha invadido el Oeste y ha vencido en Cruce de Bueyes, como en la serie. **Lord Garrick no está en El Risco** *(dónde está: lo decide el jugador antes de empezar; por defecto, preso de los Stark)*, así que mandan **lady Mylene** y el heredero, **Ser Gerold**. El ejército del Norte está a pocos días. **En la serie (T2), Robb va al Risco a aceptar la rendición de lady Westerling.** Aquí todavía no se ha rendido nadie. Jonas está en casa.
 
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Jonas** | Que los Stark están cerca y que El Risco no aguantará un asedio. |
-| **Lady Westerling** | Que **hay que elegir**: aguantar por un señor que no los defiende, o rendirse al lobo. |
+| **Lady Mylene** | Que **hay que elegir**: aguantar por un señor que no los defiende, o rendirse al lobo. |
 | **Ser Gerold** | Que la decisión es suya sobre el papel y de su madre en la práctica. |
 | **Robb** | Que El Risco es una casa pobre y descontenta con los Lannister, y una buena presa. Va con **Talisa**, como en la serie. |
 | **Tywin** | Lejos, en Harrenhal. Lo que pase en El Risco lo sabrá tarde. |
 
-**Escena de apertura sugerida:** las almenas de El Risco al atardecer. Por el camino de la costa se ven las hogueras del ejército del Norte. En la sala, lady Westerling ha mandado llamar a toda la familia, y a las tigresas las han encerrado en el patio de abajo.
+**Escena de apertura sugerida:** las almenas de El Risco al atardecer. Por el camino de la costa se ven las hogueras del ejército del Norte. En la sala, lady Mylene ha mandado llamar a toda la familia, y a las tigresas las han encerrado en el patio de abajo.
 
 ---
 

@@ -33,18 +33,20 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 | Año DC | Evento |
 |---|---|
+| ~268 | Lord Garrick Westerling se casa con **Mylene Farman**, de Bellaisla |
 | ~269–271 | Nacen los **dos hermanos mayores**, Gerold y Lewys (ver §5) |
 | **273** | **Nace Jonas** en El Risco |
+| ~275–280 | Nacen **Alys**, **Harlan** y **Mara** (ver §5) |
 | 281–283 | Rebelión de Robert. El Oeste no se mueve hasta el final |
 | **283** | **Saqueo de Desembarco del Rey** por los Lannister; la Montaña mata a Elia Martell y a sus hijos. **Ese mismo año, Jonas se va de casa con 10 años** (ver §6) |
-| ~283 en adelante | Nacen los hermanos menores (ver §5) |
+| ~284–288 | Nacen **Owen** y **Rosamund**, que no conocerán a Jonas hasta que vuelva (ver §5) |
 | 283–298 | **Quince años en Essos:** grumete, mozo de compañía, espada de alquiler. Muchas ciudades, muchos barcos, **muchas compañías** (ver §6) |
 | ~289 | Rebelión de Greyjoy. Los hombres del hierro arrasan la costa del Oeste. Jonas está en Essos |
 | **~290–291** | **Consigue a Liara y Tiana**, dos cachorras de tigre que un esclavista abandonó porque lo mordieron (ver §4) |
 | *(sin fijar)* | Conoce a **Oberyn Martell** y habla mucho con él, sobre todo de los Lannister (ver §5) |
 | **298** | Muere Jon Arryn. **Jonas vuelve a Poniente con 25 años. Empieza la simulación** (según el Punto de Entrada) |
 
-**Edades en 298:** **Jonas 25** · **Liara y Tiana ~7–8** (adultas, en su plenitud) · lord y lady Westerling *(edades: sin fijar)*. Los hermanos, en §5.
+**Edades en 298:** **Jonas 25** · **Liara y Tiana ~7–8** (adultas, en su plenitud) · lord Garrick ~54 · lady Mylene ~50. Los hermanos, en §5.
 
 ---
 
@@ -52,7 +54,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 - **Nombre:** Jonas Westerling *(apodos ganados en Essos: sin fijar)*.
 - **Casa:** Westerling de El Risco, vasallos de los Lannister de Roca Casterly. Lema: *"Honor, no honores"*. Emblema: seis conchas blancas sobre campo de arena.
-- **Posición:** hijo legítimo de lord y lady Westerling, **tercer hijo varón**. No es heredero ni lo será salvo desgracia.
+- **Posición:** hijo legítimo de lord Garrick Westerling y lady Mylene Farman, **tercer hijo varón** y tercero de ocho hermanos. No es heredero ni lo será salvo desgracia.
 - **No es caballero** y no lo pretende. Es **espada de alquiler** y lo dice sin vergüenza: **pelea por oro**.
 - **Edad:** 25 años en 298 DC.
 - **Residencia:** ninguna fija desde hace quince años. Al arrancar, **vuelve a El Risco** (o ya está en Poniente, según el Punto de Entrada).
@@ -78,24 +80,31 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 ## 5. FAMILIA Y RELACIONES (estado al arrancar)
 
-### Lord Westerling — el padre
-- Señor de El Risco *(nombre y carácter: sin fijar)*. Lleva toda la vida sosteniendo una casa sin dinero y haciendo lo que le manda Roca Casterly *(cómo recibe a Jonas: sin fijar)*.
+### Lord Garrick Westerling — el padre
+- Señor de El Risco, ~54 años. **Orgulloso, honrado y cansado.** Se toma en serio el lema de la casa, *"Honor, no honores"*, porque es lo único que no ha tenido que vender. Lleva toda la vida sosteniendo una casa sin dinero y tragándose lo que le manda Roca Casterly.
+- **Odia a los Lannister en silencio** y no lo dirá nunca delante de nadie que no sea de la familia: se acuerda de Castamere.
+- Le dolió que un hijo suyo de 10 años se fuera a buscar el oro que él no supo dar. **Que vuelva convertido en mercenario le dolerá también**, por mucho oro que traiga *(cómo lo recibe en la escena: lo decide la partida)*.
 
-### Lady Westerling — la madre
-- **La de la serie**, donde solo se la menciona: es quien negocia la rendición de El Risco ante Robb (T2) *(nombre, casa de origen y carácter: sin fijar)*.
-- Su relación con Jonas *(sin fijar)*.
+### Lady Mylene Westerling — la madre
+- **La lady Westerling de la serie**, donde solo se la menciona: es quien negocia la rendición de El Risco ante Robb (T2). Aquí se llama **Mylene** y nació en la **Casa Farman de Bellaisla**, una casa de la costa del Oeste. ~50 años.
+- **Práctica, firme y con cabeza para las cuentas.** En El Risco, quien de verdad sabe lo que hay en la despensa y lo que se debe es ella. Su marido pone el honor; ella, que haya pan.
+- **Tuvo ocho hijos** y ha pasado veinte años buscando cómo casarlos sin dote. A Jonas lo despidió sin saberlo y lo ha rezado a la Madre cada noche *(cómo lo recibe en la escena: lo decide la partida)*. El oro que trae es para ella, antes que nada, **dotes**.
 
 ### Los hermanos (de mayor a menor)
 - **Ser Gerold Westerling**, ~29, el primogénito y heredero. Será lord de una casa sin dinero y lo sabe. Serio, práctico, desconfiado.
 - **Ser Lewys Westerling**, ~27, el segundo hijo. Caballero al servicio de la Casa Marbrand, en Marcaceniza.
 - **Jonas**, 25.
-- **Los hermanos menores** *(cuántos, nombres y edades: sin fijar)*. La casa tiene "muchos hijos", y los que nacieron después de 283 **no conocen a Jonas**.
-- Cómo se lleva con cada uno *(sin fijar)*. Gerold y Lewys lo recuerdan niño; los demás, solo de oídas.
+- **Alys Westerling**, ~23, la hija mayor. Lista y seca, la mano derecha de su madre en las cuentas. **Sin dote y sin pretendientes**, y lo lleva con una ironía que no engaña a nadie. Recuerda a Jonas, y es quien más lloró cuando se fue.
+- **Harlan Westerling**, ~21. Escudero de su hermano Gerold, sin espuelas todavía porque no hay dinero para el equipo. Impulsivo y orgulloso, **el que peor lleva el yugo de los Lannister** y el que más ganas tiene de demostrar algo. De Jonas recuerda poco; ha oído mucho.
+- **Mara Westerling**, ~18. Guapa y callada. **Prometida a Ser Bertram Kenning, un caballero viudo de más de cincuenta años** con tierras cerca de Kayce, porque fue el único que la quiso sin dote. La boda está fijada *(cuándo: sin fijar)*. Lo que Mara piensa de ello no se lo ha dicho a nadie.
+- **Owen Westerling**, ~14. Paje en El Risco. **Nació después de que Jonas se fuera** y lo conoce solo por las historias: para él, su hermano mayor es una leyenda. Las tigresas lo van a volver loco.
+- **Rosamund Westerling**, ~10, la pequeña. Curiosa, sin miedo y metomentodo. **No conoce a Jonas.** Será la primera en querer tocar a una tigresa.
+- Cómo se lleva Jonas con cada uno lo decide la partida. Gerold, Lewys, Alys y, apenas, Harlan y Mara lo recuerdan niño; Owen y Rosamund, solo de oídas.
 
 ### La gente de El Risco
 - **Barret**, sargento de la guardia. Ancho, canoso, con media oreja menos desde la Rebelión de Greyjoy. Conoció a Jonas de niño.
 - **Maestre Aldous**, el maestre de la casa. Mayor, con la cadena gastada y los dedos manchados de tinta.
-- **Hobert**, el mayordomo de lady Westerling. Seco, con un manojo de llaves en el cinto, que cuenta cada cosa que sale de la despensa.
+- **Hobert**, el mayordomo de lady Mylene. Seco, con un manojo de llaves en el cinto, que cuenta cada cosa que sale de la despensa.
 - **Merla**, la cocinera. Gruesa y gritona; duerme encima de las cocinas.
 - **Pip**, el pinche de cocina, de unos 12 años.
 
@@ -153,7 +162,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 | Dato | Lo saben |
 |---|---|
-| Que es el tercer hijo de lord Westerling y que se fue a los 10 años | El Risco y los vecinos de los Westerling |
+| Que es el tercer hijo de lord Garrick y que se fue a los 10 años | El Risco y los vecinos de los Westerling |
 | Que ha vuelto, con oro y con dos tigresas | Quien lo vea; en cuanto pise el Oeste, **corre como la pólvora** y crece con cada boca |
 | Cuánto oro trae y dónde lo guarda | **Solo Jonas** (y a quien se lo diga) |
 | Su pasado en las compañías libres | Lo que él cuente; en Essos, sus antiguos compañeros |

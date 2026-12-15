@@ -2,7 +2,7 @@
 
 Partida propia de **Jonas Westerling**, único personaje jugador.
 
-**Jonas Westerling**, 25 años en 298 DC, tercer hijo de lord Westerling de **El Risco**, una casa vieja, pobre y muy descontenta vasalla de los Lannister. Se fue de casa a los 10 años porque la casa necesitaba dinero: muchos hijos, ninguna dote y nadie que quisiera casarlos. Pasó quince años en Essos como espada de alquiler, en muchas compañías, ciudades y barcos, y habló mucho con **Oberyn Martell** sobre los Lannister. **No es caballero**: sabe que pelea por oro, y quiere demostrar que no hace falta matar reyes para ser de los mejores. Mide 1,86 m. Vuelve con oro ahorrado, una armadura oscura de estilo oriental, dos espadas curvas y **dos tigresas adultas, Liara y Tiana**, que crió desde cachorras después de que un esclavista las abandonara porque lo mordieron.
+**Jonas Westerling**, 25 años en 298 DC, tercer hijo de lord Garrick Westerling de **El Risco**, una casa vieja, pobre y muy descontenta vasalla de los Lannister. Se fue de casa a los 10 años porque la casa necesitaba dinero: muchos hijos, ninguna dote y nadie que quisiera casarlos. Pasó quince años en Essos como espada de alquiler, en muchas compañías, ciudades y barcos, y habló mucho con **Oberyn Martell** sobre los Lannister. **No es caballero**: sabe que pelea por oro, y quiere demostrar que no hace falta matar reyes para ser de los mejores. Mide 1,86 m. Vuelve con oro ahorrado, una armadura oscura de estilo oriental, dos espadas curvas y **dos tigresas adultas, Liara y Tiana**, que crió desde cachorras después de que un esclavista las abandonara porque lo mordieron.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_JONAS.md`: las reglas del simulador y la Declaración de Control del PJ.
