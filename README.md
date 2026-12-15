@@ -20,5 +20,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
 | [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja de R'hllor que no cree que nadie sepa lo que quiere su dios) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
+| [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
