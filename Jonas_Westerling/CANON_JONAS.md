@@ -29,11 +29,10 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 ## 1. CRONOLOGÍA (encajada en el canon de la serie)
 
-**Los Westerling no salen en la serie.** En la serie solo se menciona a **lady Westerling** y El Risco (T2: Robb va al Risco a aceptar su rendición). **En esta partida la casa existe como en los libros**, con lord Gawen, lady Sybell y sus hijos, más los que se añaden aquí (ver §5). Lo de Robb y Jeyne Westerling de los libros **no ocurre**: en esta partida, como en la serie, Robb conoce a Talisa.
+**Los Westerling no salen en la serie.** En la serie solo se menciona a **lady Westerling** y El Risco (T2: Robb va al Risco a aceptar su rendición). **En esta partida solo existen los personajes de la serie y los propios de esta partida** (ver §5): la familia de los libros (lord Gawen, lady Sybell Spicer, Raynald, Jeyne, Eleyna, Rollam) **no existe**. Como en la serie, Robb conoce a Talisa.
 
 | Año DC | Evento |
 |---|---|
-| ~268 | Lord Gawen Westerling se casa con **Sybell Spicer**, nieta de un comerciante de especias, por su dinero |
 | ~269–271 | Nacen los **dos hermanos mayores**, Gerold y Lewys (ver §5) |
 | **273** | **Nace Jonas** en El Risco |
 | 281–283 | Rebelión de Robert. El Oeste no se mueve hasta el final |
@@ -45,7 +44,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 | *(sin fijar)* | Conoce a **Oberyn Martell** y habla mucho con él, sobre todo de los Lannister (ver §5) |
 | **298** | Muere Jon Arryn. **Jonas vuelve a Poniente con 25 años. Empieza la simulación** (según el Punto de Entrada) |
 
-**Edades en 298:** **Jonas 25** · **Liara y Tiana ~7–8** (adultas, en su plenitud) · lord Gawen ~50 *(sin fijar)* · lady Sybell ~45 *(sin fijar)*. Los hermanos, en §5.
+**Edades en 298:** **Jonas 25** · **Liara y Tiana ~7–8** (adultas, en su plenitud) · lord y lady Westerling *(edades: sin fijar)*. Los hermanos, en §5.
 
 ---
 
@@ -53,7 +52,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 - **Nombre:** Jonas Westerling *(apodos ganados en Essos: sin fijar)*.
 - **Casa:** Westerling de El Risco, vasallos de los Lannister de Roca Casterly. Lema: *"Honor, no honores"*. Emblema: seis conchas blancas sobre campo de arena.
-- **Posición:** hijo legítimo de lord Gawen Westerling y lady Sybell Spicer, **tercer hijo varón**. No es heredero ni lo será salvo desgracia.
+- **Posición:** hijo legítimo de lord y lady Westerling, **tercer hijo varón**. No es heredero ni lo será salvo desgracia.
 - **No es caballero** y no lo pretende. Es **espada de alquiler** y lo dice sin vergüenza: **pelea por oro**.
 - **Edad:** 25 años en 298 DC.
 - **Residencia:** ninguna fija desde hace quince años. Al arrancar, **vuelve a El Risco** (o ya está en Poniente, según el Punto de Entrada).
@@ -79,27 +78,24 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 ## 5. FAMILIA Y RELACIONES (estado al arrancar)
 
-### Lord Gawen Westerling — el padre
-- Señor de El Risco. Un hombre **honrado y cansado**, que lleva toda la vida sosteniendo una casa sin dinero. Hace lo que le manda Roca Casterly y se lo traga *(cómo recibe a Jonas: sin fijar)*.
+### Lord Westerling — el padre
+- Señor de El Risco *(nombre y carácter: sin fijar)*. Lleva toda la vida sosteniendo una casa sin dinero y haciendo lo que le manda Roca Casterly *(cómo recibe a Jonas: sin fijar)*.
 
-### Lady Sybell Spicer — la madre
-- De una familia de comerciantes enriquecida con el comercio de especias; Gawen se casó con ella por su dote. **Lista, práctica y ambiciosa**: es quien de verdad hace las cuentas de El Risco. Ver §10.1.
-- Su relación con Jonas *(sin fijar)*. Lo que sí sabe hacer es **pesar el oro**.
+### Lady Westerling — la madre
+- **La de la serie**, donde solo se la menciona: es quien negocia la rendición de El Risco ante Robb (T2) *(nombre, casa de origen y carácter: sin fijar)*.
+- Su relación con Jonas *(sin fijar)*.
 
 ### Los hermanos (de mayor a menor)
 - **Ser Gerold Westerling**, ~29, el primogénito y heredero. Será lord de una casa sin dinero y lo sabe. Serio, práctico, desconfiado.
 - **Ser Lewys Westerling**, ~27, el segundo hijo. Caballero al servicio de la Casa Marbrand, en Marcaceniza.
 - **Jonas**, 25.
-- **Raynald**, ~20. Caballero joven y bien parecido, el orgullo de su madre.
-- **Jeyne**, ~15. La hija mayor, dulce y casadera… sin dote.
-- **Eleyna**, ~11, y **Rollam**, ~9. Los pequeños: nacieron cuando Jonas ya se había ido y **no lo conocen**.
-- *(Si hay más hermanos: sin fijar. La casa tiene "muchos hijos".)*
-- Cómo se lleva con cada uno *(sin fijar)*. Los mayores lo recuerdan niño; los demás, solo de oídas.
+- **Los hermanos menores** *(cuántos, nombres y edades: sin fijar)*. La casa tiene "muchos hijos", y los que nacieron después de 283 **no conocen a Jonas**.
+- Cómo se lleva con cada uno *(sin fijar)*. Gerold y Lewys lo recuerdan niño; los demás, solo de oídas.
 
 ### La gente de El Risco
 - **Barret**, sargento de la guardia. Ancho, canoso, con media oreja menos desde la Rebelión de Greyjoy. Conoció a Jonas de niño.
 - **Maestre Aldous**, el maestre de la casa. Mayor, con la cadena gastada y los dedos manchados de tinta.
-- **Hobert**, el mayordomo de lady Sybell. Seco, con un manojo de llaves en el cinto, que cuenta cada cosa que sale de la despensa.
+- **Hobert**, el mayordomo de lady Westerling. Seco, con un manojo de llaves en el cinto, que cuenta cada cosa que sale de la despensa.
 - **Merla**, la cocinera. Gruesa y gritona; duerme encima de las cocinas.
 - **Pip**, el pinche de cocina, de unos 12 años.
 
@@ -157,7 +153,7 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 | Dato | Lo saben |
 |---|---|
-| Que es el tercer hijo de lord Gawen y que se fue a los 10 años | El Risco y los vecinos de los Westerling |
+| Que es el tercer hijo de lord Westerling y que se fue a los 10 años | El Risco y los vecinos de los Westerling |
 | Que ha vuelto, con oro y con dos tigresas | Quien lo vea; en cuanto pise el Oeste, **corre como la pólvora** y crece con cada boca |
 | Cuánto oro trae y dónde lo guarda | **Solo Jonas** (y a quien se lo diga) |
 | Su pasado en las compañías libres | Lo que él cuente; en Essos, sus antiguos compañeros |
@@ -167,9 +163,8 @@ Es una casa vasalla del león y él vuelve con dos tigresas.
 
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
 
-### 10.1 Lady Sybell
-- **Sybell mira por su casa por encima de todo, incluido su hijo.** El oro de Jonas es para ella una oportunidad: dotes, alianzas, deudas, favor. Si un día le conviene **pactar con quien gane la guerra** (Tywin o quien sea), lo hará sin consultar a nadie y sin remordimientos, como en los libros.
-- **Por línea materna, hay un rumor viejo de que su abuela era una mujer de Essos con fama de bruja** *(si es verdad, sin fijar)*.
+### 10.1 El oro de Jonas
+- **En El Risco, el oro de Jonas es una oportunidad para todos**: dotes, deudas, alianzas, favor. Quién intenta usarlo y para qué *(sin fijar)*, pero nadie en una casa pobre lo mira con indiferencia.
 
 ### 10.2 El oro de los leones
 - **Las minas de oro de los Lannister se están agotando** (en la serie, Tywin admite más tarde que llevan años sin dar oro). Nadie fuera de Roca Casterly lo sabe. Una casa vasalla arruinada por sus minas sirve a un señor al que le está pasando lo mismo, y él lo esconde.
