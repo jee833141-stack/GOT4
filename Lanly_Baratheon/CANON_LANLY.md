@@ -42,7 +42,7 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 | D−40 (víspera del viaje al Norte) | **Robert le regala el martillo y la armadura del Tridente** (ver §6.1). En la opción B todavía no ha ocurrido |
 
-**Edades en 298:** **Lanly ~17** · Joffrey ~16 · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17-18 (unos meses mayor que Lanly: nació durante la Rebelión; Lanly, después de la boda).
+**Edades en 298:** **Lanly ~17** · Joffrey ~16 · Myrcella ~11 · Tommen ~9 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17-18 (unos meses mayor que Lanly: nació durante la Rebelión; Lanly, después de la boda).
 
 ---
 

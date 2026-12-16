@@ -40,7 +40,7 @@ Se usan **edades de la serie**: **Joffrey y Steffon ~16 en 298 DC**. Las fechas 
 | ~296 | **Tywin le manda un maestre de Roca Casterly**, el maestre Arlan, para que le enseñe. Steffon no sabe por qué (ver §9.2) |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
-**Edades en 298:** **Steffon ~16** · Joffrey ~16 (unos minutos mayor) · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Tywin, Barristan, Renly, Stannis: los de la serie.
+**Edades en 298:** **Steffon ~16** · Joffrey ~16 (unos minutos mayor) · Myrcella ~11 · Tommen ~9 · Robert, Cersei, Jaime, Tyrion, Tywin, Barristan, Renly, Stannis: los de la serie.
 
 ---
 

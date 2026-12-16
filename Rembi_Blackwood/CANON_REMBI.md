@@ -33,7 +33,7 @@
 | 296–298 | Gana fama en torneos menores y combates de las Tierras de los Ríos *(cuáles, sin fijar)*. Empiezan a llamarlo **la mejor espada de los Ríos** |
 | **298** | Muere Jon Arryn. **Todas las opciones empiezan aquí o poco después** |
 
-**Edades en 298 (serie):** **Rembi 20** · Robb 17 · Jaime ~40 · el Pez Negro ~60 · Edmure ~30.
+**Edades en 298 (serie):** **Rembi 20** · Robb 17 · Jaime ~32 · el Pez Negro ~60 · Edmure ~30.
 
 ---
 

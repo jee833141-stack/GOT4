@@ -31,7 +31,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 
 | Momento | Evento |
 |---|---|
-| ~282 | **Boda de Jon Arryn y Lysa Tully** en Aguasdulces, el mismo día que Ned y Catelyn, para atar a los Tully a la rebelión |
+| ~281 | **Boda de Jon Arryn y Lysa Tully** en Aguasdulces, el mismo día que Ned y Catelyn, para atar a los Tully a la rebelión |
 | **~282** | **Nace Eddard**, primogénito, en Aguasdulces o en el Nido de Águilas *(lugar: sin fijar)*. Nace con los **ojos azules de su padre** y el **pelo rojizo de su madre**, el de los Tully. Jon le pone el nombre de su pupilo |
 | ~283–289 | Lysa pierde varios embarazos (como en la serie). Su cabeza se resiente. Eddard es su único hijo vivo durante años, y lo agobia |
 | **~290 (8 años)** | **Eddard se da cuenta de que su madre no está bien de la cabeza** *(qué vio exactamente: sin fijar)*. Desde entonces lo sabe y lo calla |

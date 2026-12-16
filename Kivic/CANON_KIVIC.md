@@ -101,7 +101,7 @@ Ver §4bis. **Su jefa, su amante y su socia.** Le paga, le da techo y comparte c
 
 ## 4bis. MIRELLE — LA MADAMA (según `referencia_mirelle.jpg`)
 
-- **Nombre:** Mirelle. Le dicen **"la Víbora Roja"** *(el jugador puede cambiar el nombre)*.
+- **Nombre:** Mirelle. Le dicen **"la Rosa Negra"**, como su casa: para la Calle de la Seda, la dueña y el burdel son lo mismo *(el jugador puede cambiar el nombre)*.
 - **Edad:** ~30.
 - **Origen:** nacida en **Lys**, hija de una cortesana *(sin fijar si es verdad o lo dice para cobrar más)*. Llegó a Desembarco hacia ~285 como chica de un burdel y se quedó con él a los diez años de pisarlo *(cómo: sin fijar)*.
 - **Aspecto:** pelo **rojo intenso**, recogido con trenzas en corona y largo hasta las caderas por detrás; un **flequillo espeso que le tapa los ojos** casi siempre, de modo que la gente le mira la boca, pintada de rojo oscuro. Piel **muy pálida**. Uñas largas pintadas de **violeta**. Viste de **negro**: vestidos ceñidos de cuello alto, bordados con **flores rojas y hilo de oro y una serpiente** que le sube por la falda; corsé de encaje a la vista; cinturón azul. Lleva **joyas por todas partes**: pendientes de zafiro, collares de oro con esmeralda y perla, anillos y pulseras finas. Las joyas son parte del negocio: dicen que la casa tiene dinero.
