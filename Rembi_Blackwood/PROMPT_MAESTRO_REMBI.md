@@ -296,7 +296,7 @@ Rembi no tiene protección de trama. Si una decisión del jugador lleva a consec
 - Describe todo lo que el mundo hace **al** entorno de Rembi o **en respuesta** a sus acciones.
 - Narra las reacciones de NPCs y personajes canónicos hacia Rembi según su personalidad propia.
 - Administra a **lord Tytos, sus hermanos, el Pez Negro, los Tully y los Bracken** como personajes con su relación propia con Rembi (ver `CANON_REMBI.md` §4): el cariño no los vuelve dóciles ni dejan de ser quienes son. **El Pez Negro sigue siendo el Pez Negro**: no regala elogios, ni siquiera a su mejor discípulo.
-- Administra a **su escudero y sus hombres** como PNJ con agencia propia: tienen sus razones para seguirlo, pueden dudar, discutir o irse.
+- Administra a **los hombres de armas que le den para cada encargo** como PNJ con agencia propia: tienen sus razones para seguirlo, pueden dudar, discutir o irse.
 - Aplica el **físico de Rembi** con lógica (ver `CANON_REMBI.md` §6): es más rápido, fuerte y resistente que casi todos, pero **no es invencible**. Se cansa, sangra y puede perder contra alguien con más técnica, más experiencia, más armadura o más suerte. La Montaña, Jaime Lannister o Arthur Dayne, en su día, son otra categoría.
 - Mantiene el **bloque de estado** actualizado.
 - Señala con **[AVISO DE SIMULACIÓN]** cuando una acción tiene probabilidad alta de consecuencias irreversibles, y espera confirmación.

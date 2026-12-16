@@ -14,10 +14,10 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Aliandra_Martell/`](Aliandra_Martell/) | Aliandra Martell (hermana pequeña de Doran, Elia y Oberyn) | Prompt maestro, canon, puntos de entrada A–C, ficha y referencia |
 | [`Kivic/`](Kivic/) | Ser Kivic (el Caballero de las Putas, guarda de la Rosa Negra) | Prompt maestro, canon, puntos de entrada A–D, fichas de Kivic y Mirelle, y referencias |
 | [`Argella_Baratheon/`](Argella_Baratheon/) | Argella Baratheon (hermana pequeña de Robert, Stannis y Renly) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
-| [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo de Joffrey) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
-| [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito y heredero de Jon Arryn) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
-| [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
-| [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
+| [`Steffon_Baratheon/`](Steffon_Baratheon/) | Steffon Baratheon (gemelo de Joffrey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito y heredero de Jon Arryn) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
 | [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja de R'hllor que no cree que nadie sepa lo que quiere su dios) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
