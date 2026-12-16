@@ -5,14 +5,16 @@
 
 ---
 
-## OPCIÓN A — "EL PASILLO" (asedio de Bastión de Tormentas, 282)
+## OPCIÓN A — "EL PASILLO" (asedio de Bastión de Tormentas, 283)
 
-**Premisa:** Renel tiene **11 años** y va de copero y mozo en la hueste de Mace Tyrell, que sitia Bastión de Tormentas. Llega la noticia de que una columna enemiga viene por la retaguardia. **Los hombres designados para el paso acaban de huir.** En la tienda de su caballero quedan una armadura y una espada, **Castigo**, que le quedan grandes. La partida empieza **antes** del combate: lo que pase, y si los 34 llegan a caer, lo decide la partida (en esta opción §6 del canon es lo que **podría** pasar, no lo que ya pasó).
+**Premisa:** Renel tiene **12 años** y va de copero y mozo en la hueste de Mace Tyrell, que lleva un año sitiando Bastión de Tormentas. Robert ha ganado en el Tridente y **Ned Stark baja con su hueste a levantar el sitio**. Su vanguardia, hombres de Robert y del Norte, viene por la retaguardia. **Los hombres designados para el paso acaban de huir.** En la tienda de su caballero quedan una armadura y una espada, **Castigo**, que le quedan grandes. La partida empieza **antes** del combate: lo que pase, y si los 34 llegan a caer, lo decide la partida (en esta opción §6 del canon es lo que **podría** pasar, no lo que ya pasó).
 
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Renel** | Que los del paso han huido. Que viene gente. Dónde está la armadura |
-| **Mace Tyrell** | Que su retaguardia está cubierta. **No sabe** que la han abandonado |
+| **Mace Tyrell** | Que la hueste de Ned se acerca. Que su retaguardia está cubierta. **No sabe** que la han abandonado |
+| **Ned Stark** | Que su vanguardia va a romper la retaguardia de Mace. Nada del niño |
+| **Olenna** | Está con la hueste o en Altojardín *(sin fijar)*. De Renel, nada todavía |
 | **Los que huyeron** | Que han dejado el paso |
 | **Stannis** | Dentro de Bastión de Tormentas, muerto de hambre con la guarnición. Nada de esto |
 
