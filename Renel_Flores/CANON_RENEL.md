@@ -45,7 +45,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Nombre:** Renel Flores.
 - **Apodo:** **Renel Castigo de Tormentas**, por la espada y por el pasillo, en las Tierras de la Tormenta.
 - **Estatus:** **bastardo**. *Flores* es el apellido de los bastardos del Dominio.
-- **Padre:** **ser Garth Tyrell**, "Garth el Grueso", tío de Mace y senescal de Altojardín (ver §9.1).
+- **Padre:** **ser Lorent Tyrell**, primo de Mace (ver §9.1).
 - **Madre:** *(sin fijar)*.
 - **Edad:** 27 años en 298 DC (unos 12 en el pasillo).
 - **Caballero:** **no**. Olenna no ha querido (ver §9.3).
@@ -73,10 +73,10 @@ Las fechas son aproximadas; lo que manda es el orden.
 ## 4. FAMILIA Y RELACIONES (estado al arrancar)
 
 ### El padre
-- **Ser Garth Tyrell, "Garth el Grueso"**, hermano del difunto lord Luthor (el marido de Olenna), **tío de Mace** y **senescal de Altojardín**. Gordo, glotón y de buen humor, como en los libros (la serie no lo muestra). Tiene otros dos bastardos, **Garse y Garrett Flores**: medio hermanos de Renel *(cómo se llevan: sin fijar)*. Ver §9.1.
+- **Ser Lorent Tyrell**, primo de Mace, de una rama menor de la casa. Ver §9.1.
 
 ### Mace Tyrell
-- Era el señor de la hueste cuando ocurrió lo del pasillo. Mace es el de la serie: vanidoso, ruidoso, más títulos que cabeza. **Le encanta contar la historia del niño del pasillo**, y en su versión siempre suena a mérito suyo. Para Mace, Renel es **el bastardo de su tío Garth**, o sea, su primo bastardo, y un trofeo de la única guerra que "no perdió".
+- Era el señor de la hueste cuando ocurrió lo del pasillo. Mace es el de la serie: vanidoso, ruidoso, más títulos que cabeza. **Le encanta contar la historia del niño del pasillo**, y en su versión siempre suena a mérito suyo. Para Mace, Renel es **el bastardo de su primo Lorent** y un trofeo de la única guerra que "no perdió".
 
 ### Olenna Tyrell — su señora
 - **La persona que manda en su vida desde los 12 años.** Se lo quedó después del asedio y lo tiene a su lado desde entonces. Por qué, y para qué, en §9.3.
@@ -152,9 +152,9 @@ Las fechas son aproximadas; lo que manda es el orden.
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 El padre
-- **Es ser Garth Tyrell**, "Garth el Grueso", tío de Mace, cuñado de Olenna y senescal de Altojardín. Vive en Altojardín. Tuvo a Renel con una mujer de baja cuna *(quién: sin fijar)*, como tuvo a Garse y a Garrett Flores con otras.
+- **Es ser Lorent Tyrell**, primo de Mace, de una rama menor de la casa *(si vive y dónde: sin fijar)*. Tuvo a Renel con una mujer de baja cuna *(quién: sin fijar)*.
 - **Quién lo sabe:** el padre, Olenna y Mace. **Renel lo sabe** *(desde cuándo: sin fijar; por defecto, se lo dijo Olenna)*. En la casa, los que lo miran de cerca lo sospechan por el pelo.
-- **Que su padre lo reconozca en público:** no; que lo sea es un secreto a voces en Altojardín. Para Garth, el niño del pasillo es una deuda que paga Olenna, y Olenna se lo recuerda cada vez que le conviene: **también es la correa de Garth**.
+- **Que su padre lo reconozca en público:** no. Para ser Lorent, el niño del pasillo es una deuda que paga Olenna.
 
 ### 9.2 Los que huyeron
 - Que los designados huyeran **no se contó oficialmente**. A la casa Tyrell no le conviene que se sepa que sus hombres dejaron la retaguardia en manos de un niño *(quiénes eran: sin fijar)*. **Olenna enterró la historia** (§9.3).
