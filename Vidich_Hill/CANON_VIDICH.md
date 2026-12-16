@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas y Gerald) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald e Irya Stark) **no existen** en esta partida.
 
 ---
 

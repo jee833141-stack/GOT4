@@ -23,5 +23,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
 | [`Jonas/`](Jonas/) | Jonas (hijo de un minero del Oeste, espada de alquiler con dos tigresas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Gerald/`](Gerald/) | Gerald el Matamuertes (el arma de los dioses antiguos) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencia |
+| [`Irya_Stark/`](Irya_Stark/) | Irya Stark (gemela de Arya) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
