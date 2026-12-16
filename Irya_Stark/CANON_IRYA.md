@@ -108,9 +108,11 @@ Se usan **edades de la serie**: **Arya e Irya tienen 11 años en 298 DC**. Las f
 
 ## 7. LA CAMADA DE HUARGOS
 
-- Como en la serie: **cinco cachorros para los cinco hijos legítimos que estaban en Invernalia, más Fantasma para Jon**. Con Irya son seis hijos legítimos, y **no hay lobo para ella** *(por defecto)*.
-- **Si el jugador lo prefiere**, puede fijar **antes de empezar** que la camada tuvo un séptimo cachorro para Irya *(nombre, color y carácter: los fija el jugador)*. Si no lo fija, no hay.
-- Si hay cachorro, es un huargo de la serie: crece, muerde y tiene su propia lógica animal.
+- **La camada tiene siete cachorros**: uno para cada uno de los seis hijos legítimos que están en Invernalia, **Irya incluida**, más Fantasma para Jon. Así la camada sigue cuadrando con los hijos, como en la serie.
+- **El huargo de Irya:** nombre, color, sexo y carácter *(sin fijar; los fija el jugador antes de empezar o la primera vez que importe, y luego no cambian)*.
+- **Cronología:** la camada se encuentra en D−30, como en la serie, así que el cachorro **existe en todos los puntos de entrada**. En la opción A tiene un mes; desde ahí crece como los demás.
+- Es un **huargo de la serie**, no un animal mágico: crece deprisa, muerde, caza, se asusta y tiene su propia lógica animal. **Puede no obedecer.** *(Si Irya llega a tener un vínculo de cambiapieles con él: sin fijar; por defecto, no.)*
+- **Fuera del Norte es un problema**, igual que Nymeria y Dama: en el sur, un lobo que muerde a quien no debe lo paga él, o lo paga otro huargo.
 
 ## 8. QUIÉN SABE QUÉ (al arrancar)
 
@@ -119,6 +121,7 @@ Se usan **edades de la serie**: **Arya e Irya tienen 11 años en 298 DC**. Las f
 | Que es gemela de Arya e hija legítima de Ned | Público en el Norte; en el sur, quien se fije |
 | Que las gemelas se escapan y no quieren ser damas | Toda Invernalia |
 | Que su labor es peor que la de Arya | La septa Mordane, Sansa, Catelyn y las damas de la casa |
+| Que tiene un huargo de la camada | Toda Invernalia; en el sur, quien lo vea |
 | Sus planes para colarse en el patio de armas | Arya. Los demás, cuando las pillan |
 | La verdad sobre Jon (§9) | Ned (y Howland Reed). **Irya no** |
 

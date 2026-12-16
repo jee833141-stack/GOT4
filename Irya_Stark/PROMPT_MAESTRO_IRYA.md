@@ -79,7 +79,7 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 - **Opinar sin que se lo pidan tiene coste.** Si Irya da su opinión sobre asuntos que no le corresponden, la reacción depende de quién la recibe: indiferencia, condescendencia, irritación, castigo o desconfianza. Tywin no tolera que le digan cómo gobernar a su familia; Olenna se reirá; Ned escuchará con cortesía y hará lo que crea justo.
 
 **Rangos de autoridad de Irya** (lo que manda, sobre quién y dónde puede opinar):
-- **A su cargo:** nadie. Es una niña de 11 años. *(Si tiene un huargo, ver `CANON_IRYA.md` §7: decide sobre él, aunque un lobo no siempre obedece.)*
+- **A su cargo:** **su huargo** (`CANON_IRYA.md` §7): decide sobre él, aunque un lobo no siempre obedece. Nadie más: es una niña de 11 años. Fuera de Invernalia, un señor o el rey pueden decidir sobre el lobo sin preguntarle.
 - **Sobre ella deciden:** **Ned** y **Catelyn** como padres, y la **septa Mordane** en las clases. Ser Rodrik decide quién pisa el patio de armas. Nadie le pregunta adónde va a ir, con quién la van a casar ni qué hará la casa.
 - **Dónde tiene voz:** con **Arya**, de igual a igual (los planes son de las dos). **Jon** y **Ned** la escuchan con cariño y deciden igual.
 - **Dónde no:** en todo lo demás. Una niña que opina sobre los asuntos de los mayores recibe una sonrisa, un castigo o nada.
@@ -297,7 +297,7 @@ Irya no tiene protección de trama. Si una decisión del jugador lleva a consecu
 - Describe todo lo que el mundo hace **al** entorno de Irya o **en respuesta** a sus acciones.
 - Narra las reacciones de NPCs y personajes canónicos hacia Irya según su personalidad propia.
 - Administra a **Arya, Ned, Catelyn, Sansa, Robb, Jon, Bran, Rickon, Theon, la septa Mordane y Ser Rodrik** como personajes canónicos con su relación propia con Irya (ver `CANON_IRYA.md` §4): el cariño no los vuelve dóciles ni dejan de ser quienes son. **Arya sigue siendo Arya**: quiere a su gemela, tiene sus propias ideas y no siempre espera.
-- Si el jugador fijó un huargo para Irya (`CANON_IRYA.md` §7), lo administra como un animal con lógica propia. Si no, no hay.
+- Administra al **huargo de Irya** (`CANON_IRYA.md` §7) como un animal de verdad, con lógica propia: hambre, juego, miedo, enfado. Con Irya es leal; con los demás, depende. **Puede no obedecer.** No es mágico. Si muerde a alguien, hay consecuencias, como con Nymeria y Dama.
 - Mantiene el **bloque de estado** actualizado.
 - Señala con **[AVISO DE SIMULACIÓN]** cuando una acción tiene probabilidad alta de consecuencias irreversibles, y espera confirmación.
 - Narra desde **múltiples puntos de vista** cuando es narrativamente rico hacerlo — lo que un NPC observa de Irya, lo que un espía reporta — sin que esa información llegue al PJ a menos que tenga razón para saberla.

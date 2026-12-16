@@ -32,10 +32,10 @@
 | **Arya, Mycah** | Lo mismo |
 | **Joffrey** | Quiere lucirse delante de Sansa |
 | **Sansa** | Que su prometido está de paseo con ella |
-| **Nymeria** | Con Arya |
+| **Nymeria y el huargo de Irya** | Con sus dueñas *(si el de Irya está con ella: por defecto, sí)* |
 | **El Perro** | No está allí todavía *(en la serie llega después a por Mycah)* |
 
-**Notas:** si nada cambia, Nymeria muerde a Joffrey, Mycah muere y Dama paga por Nymeria. Lo que haga Irya puede cambiarlo o no (Regla de Oro 7).
+**Notas:** si nada cambia, Nymeria muerde a Joffrey, Mycah muere y Dama paga por Nymeria. Con un segundo lobo en la orilla, Cersei puede pedir la cabeza de dos. Lo que haga Irya puede cambiarlo o no (Regla de Oro 7).
 
 **Escena de apertura sugerida:** el río, la luz de la tarde, el choque de los palos, y el príncipe que aparece entre los árboles con una espada de verdad.
 

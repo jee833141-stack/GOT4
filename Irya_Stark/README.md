@@ -2,7 +2,7 @@
 
 Partida propia de **Irya Stark**, único personaje jugador.
 
-**Irya** es la **gemela de Arya Stark**: Arya nació primero. Tienen 11 años en 298 DC. Las dos son iguales en lo que importa: **ninguna quiere ser una dama**, las dos se escapan y las dos hacen planes para colarse en el patio de armas. **Casi no se separan.** Irya es **un poco más alta** que Arya y, si eso es posible, **todavía peor con la aguja**.
+**Irya** es la **gemela de Arya Stark**: Arya nació primero. Tienen 11 años en 298 DC. Las dos son iguales en lo que importa: **ninguna quiere ser una dama**, las dos se escapan y las dos hacen planes para colarse en el patio de armas. **Casi no se separan.** Irya es **un poco más alta** que Arya y, si eso es posible, **todavía peor con la aguja**. Tiene **su propio huargo** de la camada.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_IRYA.md`: las reglas del simulador y la Declaración de Control del PJ.
