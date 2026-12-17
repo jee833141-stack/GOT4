@@ -19,6 +19,13 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
+| [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, el de los ojos rojos) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencias y arma |
+| [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja que se ríe) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
+| [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, la del oso Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
+| [`Jonas/`](Jonas/) | Jonas (hijo de minero del Oeste y espada de alquiler, con dos tigresas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
+| [`Gerald/`](Gerald/) | Gerald el Matamuertes (el arma de los dioses antiguos) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencia |
+| [`Irya_Stark/`](Irya_Stark/) | Irya Stark (gemela de Arya) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
+| [`Renel_Flores/`](Renel_Flores/) | Renel Flores (Castigo de Tormentas, bastardo Tyrell y sombra de Olenna) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja de R'hllor que no cree que nadie sepa lo que quiere su dios) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
 | [`Jonas/`](Jonas/) | Jonas (hijo de un minero del Oeste, espada de alquiler con dos tigresas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
