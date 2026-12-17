@@ -7,14 +7,14 @@
 
 ## OPCIÓN A — "LA ROSA DE LOS GEMELOS" (los Gemelos, 298)
 
-**Premisa:** muere Jon Arryn y el reino todavía está en paz. En los Gemelos, Walder acaba de recibir **una nueva oferta por Lina** *(de quién: sin fijar)* y la está estudiando delante de toda la familia. Los hermanos se pelean por las migajas de siempre. La persona que sospecha de las hermanas muertas (§9.2) sigue en el castillo.
+**Premisa:** muere Jon Arryn y el reino todavía está en paz. En los Gemelos, Walder acaba de recibir **una nueva oferta por Lina** *(de quién: sin fijar)* y la está estudiando delante de toda la familia. Los hermanos se pelean por las migajas de siempre. El Walder Negro, que sospecha de ella por las hermanas muertas (§9.2), está en la sala.
 
 | Personaje | Sabe al arrancar |
 |---|---|
 | **Lina** | Que hay una oferta. Quién la ha hecho |
 | **Walder Frey** | Cuánto vale la oferta. Cuánto más podría sacar |
-| **Lothar, el Walder Negro** | Lo que les cuente el viejo |
-| **Quien sospecha** | Lo de §9.2. Nada probado |
+| **Lothar** | Lo que le cuente el viejo |
+| **El Walder Negro** | Lo de §9.2. Nada probado. Se lo calla |
 
 **Escena de apertura sugerida:** la sala de Walder, el viejo en su silla con la esposa niña al lado, leyendo la carta en voz alta, y treinta Frey escuchando cuánto vale su hermana.
 

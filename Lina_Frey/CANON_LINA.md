@@ -31,10 +31,10 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 | Año DC | Evento |
 |---|---|
-| **278** | **Nace Lina** en los Gemelos, hija de lord Walder Frey y de una de sus esposas intermedias *(quién y de qué casa: sin fijar; por defecto, una dama de una casa menor de los Ríos, casada con el viejo por necesidad, y ya muerta)* |
+| **278** | **Nace Lina** en los Gemelos, hija de lord Walder Frey y de una de sus esposas intermedias, **una Blackwood** de Árbol de los Cuervos (§4) |
 | Infancia | Crece entre un ejército de medio hermanos, sobrinos y primos, todos compitiendo por la atención y el favor de Walder. Aprende pronto que en los Gemelos **gana quien sabe qué quiere cada uno** |
 | ~290–293 | Empieza a crecer en belleza, y la casa empieza a mirarla como a la **mejor moneda de boda** que ha tenido nunca el viejo |
-| ~292–297 | **Las hermanas** (§9.1): varias de sus medio hermanas **se quitan la vida** en estos años. En los Gemelos se habla de melancolía, de bodas malas, de mala sangre. **Fue Lina** |
+| ~292–297 | **Las hermanas** (§9.1): **dos** de sus medio hermanas **se quitan la vida** en estos años. En los Gemelos se habla de melancolía, de bodas malas, de mala sangre. **Fue Lina** |
 | ~295–298 | Walder ha recibido ofertas por ella y ha subido el precio cada vez *(cuántas y de quién: sin fijar)*. Ninguna boda se ha cerrado *(si por la codicia del viejo o porque Lina las ha saboteado: sin fijar; ver §9.3)* |
 | **298** | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
@@ -68,14 +68,18 @@ Las fechas son aproximadas; lo que manda es el orden.
 - Lina **lo odia**. Él no lo sabe *(o no le importa)*.
 
 ### La casa Frey
-- **Lothar Frey, "el Cojo"** y **Walder Ríos, "el Walder Negro"**: los hijos que hacen el trabajo sucio del viejo, como en la serie. Qué saben de Lina y qué piensan de ella *(sin fijar)*.
+- **Lothar Frey, "el Cojo"** y **Walder Ríos, "el Walder Negro"**: los hijos que hacen el trabajo sucio del viejo, como en la serie. **El Walder Negro sospecha de Lina** (§9.2). Lo que piensa Lothar *(sin fijar)*.
 - **Roslin Frey**: la medio hermana que en la serie se casa con Edmure. Relación con Lina *(sin fijar)*.
 - **Ser Stevron**, el heredero, y el resto de hijos, nietos y bisnietos: decenas, cada uno con su rencilla y su ambición. **Para Lina son un tablero.**
 - **La esposa actual de Walder** *(en la serie, Joyeuse, de unos 15 años)*: más joven que Lina.
 - **Las hermanas muertas** (§9.1).
 
-### La madre
-- *(Sin fijar.)* Por defecto, una dama de una casa menor de los Ríos, casada con Walder por necesidad, que murió *(cuándo y de qué: sin fijar)*. Si de ella viene la belleza de Lina *(sin fijar; lo más probable)*.
+### La madre — una Blackwood
+- **Una Blackwood de Árbol de los Cuervos** *(nombre y parentesco con lord Tytos Blackwood: sin fijar)*. Los Blackwood y los Frey no se quieren; la boda fue **una moneda de cambio** entre casas de los Ríos *(qué se pagó con ella: sin fijar)*.
+- **De ella viene la belleza de Lina:** el pelo negro, la piel pálida y los rasgos que ningún Frey tiene.
+- **Murió** cuando Lina era niña *(cuándo y de qué: sin fijar)*.
+- Los Blackwood **siguen a los dioses antiguos**, cosa rara en el sur. Si la madre le dejó a Lina algo de esa fe *(sin fijar)*.
+- **Los parientes Blackwood:** Lina tiene sangre de Árbol de los Cuervos. Qué trato tiene con ellos *(sin fijar)*. Los **Bracken**, enemigos de los Blackwood desde hace siglos, lo saben.
 
 ### Los Tully y los Stark
 - Los Frey son vasallos de los Tully y nunca les han tenido cariño (Walder no perdona que Hoster lo llame "el Frey tardío", por llegar tarde al Tridente).
@@ -123,20 +127,24 @@ Las fechas son aproximadas; lo que manda es el orden.
 | Que Walder la reserva para una gran boda | La casa Frey y los pretendientes |
 | Que le gustan también las mujeres | **Solo quienes han estado con ella** *(quiénes: sin fijar)*. Ninguno lo cuenta, o no se le cree |
 | Que odia a su familia | **Solo Lina** |
-| Lo de las hermanas (§9.1) | **Solo Lina.** Alguien sospecha (§9.2) |
+| Lo de las hermanas (§9.1) | **Solo Lina.** El Walder Negro sospecha (§9.2) |
+| Que su madre era una Blackwood | Público en los Ríos |
 | Los planes de la Boda Roja (§9.4) | Los de la serie. **Lina no**, salvo que el Punto de Entrada diga otra cosa |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Las hermanas
-- Entre ~292 y ~297, **varias medio hermanas de Lina se quitaron la vida** *(cuántas exactamente, quiénes y cómo: sin fijar; por defecto, tres)*.
+- Entre ~292 y ~297, **dos medio hermanas de Lina se quitaron la vida** *(nombres, edades y cómo: sin fijar)*. Dos se pueden tomar por mala suerte, y así se tomaron.
 - **Lina las llevó a ello.** Sin tocarlas: con palabras, con secretos, con lo que les hizo creer de sí mismas y de los demás. **No se ha descubierto.**
 - En los Gemelos se achacan a la melancolía, a bodas desgraciadas, a la sangre del viejo. Walder lo lamentó por las dotes perdidas.
 - **Por qué lo hizo:** por placer, y porque cada hermana menos era una competidora menos para la mejor boda *(cuál pesó más: lo decide el jugador)*.
 - **Esto es lo más peligroso que guarda.** Si se sabe, ni la belleza ni el apellido la salvan.
 
-### 9.2 Alguien sospecha
-- **Hay una persona en los Gemelos que sospecha** *(quién: sin fijar; por defecto, una criada vieja que sirvió a las hermanas muertas, o una medio hermana que vio demasiado)*. No tiene pruebas. Tiene miedo.
+### 9.2 El Walder Negro sospecha
+- **Walder Ríos, el Walder Negro**, bastardo de Walder y el más peligroso de sus hijos, **sospecha que Lina tuvo que ver con las dos muertes** *(qué vio o qué ató: sin fijar)*.
+- **No tiene pruebas, y no se lo ha contado a nadie.** No por cariño a las muertas: **lo guarda como un arma** contra Lina, para el día que le convenga, o porque le divierte saberlo *(cuál de las dos pesa más: sin fijar)*.
+- **No le tiene miedo.** Es de los pocos en los Gemelos a los que Lina no puede manejar con una sonrisa.
+- **Lina no sabe que él sospecha** *(salvo que la partida se lo descubra)*.
 
 ### 9.3 Las bodas que no se cerraron
 - *(Sin fijar si Lina saboteó alguna.)* Lo que sí es cierto: **una boda que la saque de los Gemelos es su mejor camino hacia el poder**, y ella la quiere grande.

@@ -2,7 +2,7 @@
 
 Partida propia de **Lina Frey**, único personaje jugador.
 
-**Lina Frey**, 20 años en 298 DC, **hija legítima de lord Walder Frey** y, con diferencia, **la más hermosa de los Frey**: en ella la sangre del viejo dio en algo altísimo. Por fuera, una hija de lord tranquila y algo melancólica que su padre reserva para la mejor boda. Por dentro, **odia a su familia**, usa a las personas como piezas, seduce a mujeres y a hombres, le gusta dominar y **manipula y enfrenta a la gente por puro placer**. Ya ha llevado a **varias de sus medio hermanas a quitarse la vida**, y nadie lo sabe. Quiere **poder, dinero y prestigio**, todo lo que un apellido Frey no da. Y vive en la casa que está a punto de celebrar la Boda Roja.
+**Lina Frey**, 20 años en 298 DC, **hija legítima de lord Walder Frey** y, con diferencia, **la más hermosa de los Frey**: en ella la sangre del viejo dio en algo altísimo, con la belleza de su madre, una **Blackwood**. Por fuera, una hija de lord tranquila y algo melancólica que su padre reserva para la mejor boda. Por dentro, **odia a su familia**, usa a las personas como piezas, seduce a mujeres y a hombres, le gusta dominar y **manipula y enfrenta a la gente por puro placer**. Ya ha llevado a **dos de sus medio hermanas a quitarse la vida**, y nadie lo sabe: solo el **Walder Negro** lo sospecha, y se lo calla. Quiere **poder, dinero y prestigio**, todo lo que un apellido Frey no da. Y vive en la casa que está a punto de celebrar la Boda Roja.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_LINA.md`: las reglas del simulador y la Declaración de Control del PJ.
