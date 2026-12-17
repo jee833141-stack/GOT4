@@ -21,5 +21,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
 | [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja de R'hllor que no cree que nadie sepa lo que quiere su dios) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
+| [`Lina_Frey/`](Lina_Frey/) | Lina Frey (hija legítima de Walder Frey, la más hermosa de los Frey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
