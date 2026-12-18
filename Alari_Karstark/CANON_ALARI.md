@@ -58,10 +58,11 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ## 3. APARIENCIA (según `referencia_alari.webp`)
 
-- Pelo **claro, casi blanco**, corto y revuelto, con mechones sobre la frente *(de dónde le viene ese color en una casa de pelo oscuro: sin fijar)*.
+- Pelo **castaño**, corto y revuelto, con mechones sobre la frente. *(La imagen de referencia es en blanco y negro: el color que vale es este.)*
 - Ojos **oscuros**, grandes, de mirada seria y fija; parece más joven de lo que es.
 - Rasgos finos, casi aniñados.
 - **Delgado y menudo**: poco hombro, poco peso, nada de la anchura Karstark *(altura: sin fijar; por defecto, algo por debajo de la media)*.
+- **Dos hojas**, una larga y otra más corta (§6.3).
 - **Armadura ligera**: peto con el **sol de los Karstark** grabado, brazales y hombreras de placas finas, cota de malla en brazos y cintura, correas y hebillas. **Capa oscura con cuello de piel**.
 - **Vendas por todo el cuerpo** bajo la armadura y en las manos y antebrazos (§6.2).
 
@@ -100,7 +101,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 | Área | Nivel | Notas |
 |---|---|---|
-| **Espada** | **Talento sin igual** | Posiblemente el mayor talento natural que se ha visto. Lee al rival, encuentra el hueco y lo aprovecha antes de que el otro sepa que lo ha dejado. Aprende cualquier técnica viéndola una vez. **Su experiencia real es poca**: el talento no sustituye a haber estado en una batalla |
+| **Espada (dos hojas)** | **Talento sin igual** | Posiblemente el mayor talento natural que se ha visto. Lee al rival, encuentra el hueco y lo aprovecha antes de que el otro sepa que lo ha dejado. Aprende cualquier técnica viéndola una vez. **Su experiencia real es poca**: el talento no sustituye a haber estado en una batalla |
 | **Velocidad de manos y de lectura** | **Excepcional** | Con un arma, nadie es más rápido en decidir |
 | **Fuerza** | **Baja** | **Nunca la ha tenido.** Pierde cualquier forcejeo, cualquier trabado de hojas que dure, cualquier empujón |
 | **Aguante** | **Bajo** | Se agota antes que nadie. **Una pelea larga es su peor enemigo** |
@@ -116,8 +117,12 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Bajo ella se venda casi todo el cuerpo**, capa sobre capa. Las vendas **frenan los cortes de refilón** para que no lleguen hondo.
 - **Lo que no paran:** un tajo dado de lleno, una estocada, una maza, una flecha. Las vendas son un remedio, no una armadura.
 
-### 6.3 Su espada
-- Espada larga de hoja recta y estrecha, guarda en cruz con **anillos de protección para el dedo** *(nombre, de dónde la sacó y si es de acero corriente: sin fijar; por defecto, acero de castillo, nada valyrio)*.
+### 6.3 Sus dos hojas
+- **Pelea con dos hojas a la vez, una más corta que la otra.** En la imagen de referencia no se aprecia la segunda.
+- **La larga:** espada de hoja recta y estrecha, guarda en cruz con **anillos de protección para el dedo**.
+- **La corta:** *(tipo exacto, largo y aspecto: sin fijar; por defecto, una espada corta o daga larga, ligera)*.
+- Dos hojas ligeras le van mejor que una pesada: no necesita fuerza para moverlas, y con su lectura del combate una para y la otra hiere.
+- *(Nombres, de dónde las sacó y acero: sin fijar; por defecto, acero de castillo, nada valyrio.)*
 
 ## 7. POSICIÓN EN EL MUNDO (298)
 
