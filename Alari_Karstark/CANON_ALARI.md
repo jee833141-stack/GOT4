@@ -123,7 +123,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **La corta** (`arma_hoja_corta.png`): **sin nombre**. Espada corta de hoja recta, estrecha y de doble filo que se afila hasta una punta fina. Guarda en cruz de acero oscuro con los brazos rematados en puntas facetadas y una más pequeña hacia la hoja; empuñadura negra envuelta en cuero en espiral, con virola de acero; pomo de acero en forma de punta de diamante.
 - Dos hojas ligeras le van mejor que una pesada: no necesita fuerza para moverlas, y con su lectura del combate una para y la otra hiere.
 - **Ninguna de las dos tiene nombre.**
-- *(De dónde las sacó y acero: sin fijar; por defecto, acero de castillo, nada valyrio.)*
+- **Las sacó de la armería de Bastión Kar.** *(Acero: por defecto, acero de castillo, nada valyrio.)*
 
 ## 7. POSICIÓN EN EL MUNDO (298)
 
