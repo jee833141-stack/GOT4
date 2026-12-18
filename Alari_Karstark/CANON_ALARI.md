@@ -119,10 +119,11 @@ Las fechas son aproximadas; lo que manda es el orden.
 
 ### 6.3 Sus dos hojas
 - **Pelea con dos hojas a la vez, una más corta que la otra.** En la imagen de referencia no se aprecia la segunda.
-- **La larga:** espada de hoja recta y estrecha, guarda en cruz con **anillos de protección para el dedo**.
+- **La larga:** sin nombre. Espada de hoja recta y estrecha, guarda en cruz con **anillos de protección para el dedo**.
 - **La corta** (`arma_hoja_corta.png`): **sin nombre**. Espada corta de hoja recta, estrecha y de doble filo que se afila hasta una punta fina. Guarda en cruz de acero oscuro con los brazos rematados en puntas facetadas y una más pequeña hacia la hoja; empuñadura negra envuelta en cuero en espiral, con virola de acero; pomo de acero en forma de punta de diamante.
 - Dos hojas ligeras le van mejor que una pesada: no necesita fuerza para moverlas, y con su lectura del combate una para y la otra hiere.
-- *(Nombre de la larga, de dónde las sacó y acero: sin fijar; la corta no tiene nombre; por defecto, acero de castillo, nada valyrio.)*
+- **Ninguna de las dos tiene nombre.**
+- *(De dónde las sacó y acero: sin fijar; por defecto, acero de castillo, nada valyrio.)*
 
 ## 7. POSICIÓN EN EL MUNDO (298)
 
