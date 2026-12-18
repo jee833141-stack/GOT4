@@ -12,5 +12,6 @@ Partida propia de **Alari Karstark**, único personaje jugador.
 ## Material de apoyo
 - `alari_karstark_ficha.html`: ficha visual de Alari (resumen del canon).
 - `referencia_alari.webp`: aspecto de Alari.
+- `arma_hoja_corta.png`: su hoja corta (sin nombre).
 
 Los datos marcados *(sin fijar)* en el canon los decide el jugador.
