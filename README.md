@@ -27,5 +27,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Renel_Flores/`](Renel_Flores/) | Renel Flores (bastardo del Dominio, Castigo de Tormentas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Lina_Frey/`](Lina_Frey/) | Lina Frey (hija legítima de Walder Frey, la más hermosa de los Frey) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Alari_Karstark/`](Alari_Karstark/) | Alari Karstark (el Sol del Invierno, hijo menor de lord Rickard) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
+| [`Soren_Tyrell/`](Soren_Tyrell/) | Soren Tyrell (el menor de los Tyrell, con dos kusarigamas) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencia y armas |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
