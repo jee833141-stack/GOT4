@@ -80,7 +80,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 
 ### Sansa, Arya, Bran y Rickon
 - **Sansa:** le encanta chincharla. Ella lo encuentra insoportable.
-- **Arya:** **intentó acompañarlo en una de las fugas** *(en cuál y hasta dónde llegó: sin fijar)*. Es la que más lo entiende.
+- **Arya:** **fue con él en la tercera fuga**; no llegaron muy lejos. Es la que más lo entiende.
 - **Bran:** **se le pega** a todas partes, sobre todo cuando trepa.
 - **Rickon:** **se llevan bien.**
 
@@ -118,7 +118,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 | Que lleva garfios plegables | Quien lo vea |
 | Que han sido diez fugas | Su familia, Luwin y Rodrik |
 | Que las marcas de los garfios son las fugas | Calder. Los demás, si se lo cuenta o lo adivinan |
-| Que Arya lo acompañó en una fuga | Su familia *(quién más: sin fijar)* |
+| Que Arya lo acompañó en la tercera fuga | Su familia *(quién más: sin fijar)* |
 | Que la primera fuga fue a Puerto Blanco y que de allí vienen los garfios | Su familia |
 | Que los garfios son robados | **Solo Calder.** A todos les ha jurado que los pagó |
 | Adónde iba en las otras fugas | *(sin fijar)* |
@@ -130,7 +130,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 - **Todas han fallado**: lo encontraron, lo trajeron de vuelta o tuvo que volver solo.
 - **La primera fuga fue en 296**, a **Puerto Blanco**. Allí **robó los garfios de un barco**. **Él jura que los pagó**, y lo sigue jurando. *(Quién se lo cree, y si alguien del barco lo recuerda: sin fijar.)*
 - **Por cada intento ha grabado una marca en las hojas de los garfios**: diez en total.
-- **En una de ellas, Arya intentó ir con él** *(cuál, y si llegó a salir del castillo: sin fijar)*.
+- **En la tercera fuga, Arya fue con él.** No llegaron muy lejos *(hasta dónde exactamente: sin fijar)*.
 - **Tras la última fuga, en Invernalia lo vigilan** *(quién y cuánto: sin fijar)*.
 - *(Adónde quiere llegar de verdad: sin fijar.)*
 
