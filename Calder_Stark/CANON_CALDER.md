@@ -76,7 +76,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 - El heredero. **Se llevan bien**: Robb lo cubre cuando puede y le echa la bronca cuando no.
 
 ### Jon Nieve
-- *(Relación: sin fijar.)*
+- **Se llevan bien.**
 
 ### Sansa, Arya, Bran y Rickon
 - **Sansa:** le encanta chincharla. Ella lo encuentra insoportable.
@@ -87,7 +87,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ### Otros
 - **Maestre Luwin:** le enseña mapas cuando no puede enseñarle otra cosa.
 - **Ser Rodrik Cassel:** le ha enseñado a pelear *(con qué éxito: sin fijar)*.
-- **Theon Greyjoy:** *(sin fijar)*.
+- **Theon Greyjoy:** **le cae mal** *(por qué: sin fijar)*.
 
 ## 6. ARMAS Y COMBATE
 
