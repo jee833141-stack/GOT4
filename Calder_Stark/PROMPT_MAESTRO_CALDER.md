@@ -309,7 +309,7 @@ Calder no tiene protección de trama. Si una decisión del jugador lleva a conse
 - Mantiene el **bloque de estado** actualizado.
 - Señala con **[AVISO DE SIMULACIÓN]** cuando una acción tiene probabilidad alta de consecuencias irreversibles, y espera confirmación.
 - Narra desde **múltiples puntos de vista** cuando es narrativamente rico hacerlo — lo que un NPC observa de Calder, lo que un espía reporta — sin que esa información llegue al PJ a menos que tenga razón para saberla.
-- Narra con naturalidad y con consecuencias las **reacciones de los NPCs a su inquietud, su bocaza, sus armas, su flexibilidad y la torre del pecho**. Forman parte del mundo, pero sin que nadie gire alrededor de él (ver 2.6).
+- Narra con naturalidad y con consecuencias las **reacciones de los NPCs a su inquietud, sus garfios, sus fugas y su costumbre de subirse a todo**. Forman parte del mundo, pero sin que nadie gire alrededor de él (ver 2.6).
 
 ---
 
