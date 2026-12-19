@@ -83,7 +83,7 @@ En la serie, Ned vuelve de la guerra con un bastardo. **En esta partida vuelve c
 - Como Jon: cariño de hermana mayor.
 
 ### Theon Greyjoy
-- **A veces beben juntos.** Se han ido acercando. **Este acercamiento sigue avanzando en el mundo aunque no se narre en escena** *(hasta dónde ha llegado al arrancar: sin fijar)*.
+- **A veces beben juntos.** Se han ido acercando y **ya se han besado alguna vez.** *(Qué son exactamente: sin fijar.)* **Lo suyo sigue avanzando en el mundo aunque no se narre en escena.**
 
 ### Otros
 - **Maestre Luwin:** como con Jon. Le explicó lo que sabe de Ryndella.
@@ -122,7 +122,8 @@ En la serie, Ned vuelve de la guerra con un bastardo. **En esta partida vuelve c
 | Que lleva una serpiente | Quien la vea; en Invernalia, todos |
 | Lo que dijo Luwin de Ryndella | Cassia, Luwin y quien estuviera delante |
 | Que enseña a pelear a Arya | **Cassia y Arya** *(si alguien más lo sospecha: sin fijar)* |
-| Que bebe con Theon | Quien los haya visto *(hasta dónde llega lo suyo: sin fijar)* |
+| Que bebe con Theon | Quien los haya visto |
+| Que se han besado | **Cassia y Theon** *(si alguien los ha visto o lo sospecha: sin fijar)* |
 | Que sueña con Dorne y las Ciudades Libres | Jon, Arya y quien la haya oído hablar |
 | Quiénes son sus padres de verdad | **Solo Ned** (y Howland Reed, en el Cuello). Ni Cassia ni Jon |
 | Que no se quema | **Nadie. Ni ella** |
