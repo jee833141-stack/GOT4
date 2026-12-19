@@ -31,8 +31,8 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 | ~284 | **Nace Calder** *(dónde: sin fijar; por defecto, Invernalia)*. |
 | 286 | Nace Sansa. |
 | ~291 | Primeras escaladas: las murallas, la torre rota, el bosque de dioses. |
-| ~293–297 | **Intentos de fuga** (ver §9.1). Todos fallan. |
-| *(sin fijar)* | Consigue los **dos garfios plegables** en un barco en **Puerto Blanco** *(en qué fuga: sin fijar)*. |
+| 296 | **Primera fuga**, con ~12 años: llega a **Puerto Blanco** y **roba los dos garfios plegables de un barco**. Lo traen de vuelta. |
+| 296–298 | Las otras nueve fugas (ver §9.1). Todas fallan. |
 | 298 | Muere Jon Arryn. Robert viaja al Norte. **Arranque de la partida.** |
 
 ## 2. IDENTIDAD
@@ -94,7 +94,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ### Los garfios (según `arma_garfios.jpg`)
 - **Dos hojas curvas en forma de media luna**, de acero oscuro con **diez marcas grabadas, una por cada fuga fallida** (ver §9.1), y **mango negro envuelto**.
 - **Se pliegan y se despliegan**: plegados van en el cinturón sin estorbar; desplegados son garfios para escalar y armas para pelear.
-- En Poniente no hay nada igual. **Los sacó de un barco en Puerto Blanco** *(qué barco, de dónde venía y si los compró, los ganó o los robó: sin fijar)*.
+- En Poniente no hay nada igual. **Los sacó de un barco en Puerto Blanco en su primera fuga (296).** **Jura que los pagó**; en realidad los robó (ver §9.1). *(Qué barco y de dónde venía: sin fijar.)*
 
 ### Cómo pelea
 - De cerca, rápido y por los lados: engancha, desarma y tira.
@@ -119,13 +119,16 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 | Que han sido diez fugas | Su familia, Luwin y Rodrik |
 | Que las marcas de los garfios son las fugas | Calder. Los demás, si se lo cuenta o lo adivinan |
 | Que Arya lo acompañó en una fuga | Su familia *(quién más: sin fijar)* |
-| Adónde iba en cada fuga | *(sin fijar)* |
+| Que la primera fuga fue a Puerto Blanco y que de allí vienen los garfios | Su familia |
+| Que los garfios son robados | **Solo Calder.** A todos les ha jurado que los pagó |
+| Adónde iba en las otras fugas | *(sin fijar)* |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Las fugas
 - Calder **ha intentado escaparse de casa **diez veces** para explorar el mundo.
 - **Todas han fallado**: lo encontraron, lo trajeron de vuelta o tuvo que volver solo.
+- **La primera fuga fue en 296**, a **Puerto Blanco**. Allí **robó los garfios de un barco**. **Él jura que los pagó**, y lo sigue jurando. *(Quién se lo cree, y si alguien del barco lo recuerda: sin fijar.)*
 - **Por cada intento ha grabado una marca en las hojas de los garfios**: diez en total.
 - **En una de ellas, Arya intentó ir con él** *(cuál, y si llegó a salir del castillo: sin fijar)*.
 - **Tras la última fuga, en Invernalia lo vigilan** *(quién y cuánto: sin fijar)*.

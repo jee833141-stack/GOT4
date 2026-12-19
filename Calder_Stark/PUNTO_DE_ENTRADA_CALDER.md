@@ -48,9 +48,9 @@
 
 ---
 
-## OPCIÓN D — "LA PRIMERA FUGA LEJOS" (al sur de Invernalia, 296)
+## OPCIÓN D — "LA PRIMERA FUGA" (camino de Puerto Blanco, 296)
 
-**Premisa:** Calder, con ~13 años, se ha escapado de noche. Ha llegado más lejos que nunca. *(Hacia dónde: lo decide el jugador antes de empezar; por defecto, Puerto Blanco y un barco.)* En Invernalia ya lo están buscando.
+**Premisa:** Calder, con ~12 años, se ha escapado de casa por primera vez. Va hacia **Puerto Blanco** y los barcos. **Todavía no tiene los garfios** ni ninguna marca. En Invernalia ya lo están buscando.
 
 | Personaje | Sabe al arrancar |
 |---|---|
@@ -64,6 +64,6 @@
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9).
-- En la opción D, lo que ocurra en la fuga sustituye a la fuga correspondiente de §9.1 del canon, y los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
+- En la opción D, lo que ocurra en la fuga sustituye a la primera fuga de §9.1 del canon (incluido si consigue los garfios y cómo), y los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
 - En la opción C, los sucesos de la serie hasta la apertura ya han ocurrido sin que Calder los haya cambiado.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
