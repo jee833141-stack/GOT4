@@ -32,7 +32,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 | 286 | Nace Sansa. |
 | ~291 | Primeras escaladas: las murallas, la torre rota, el bosque de dioses. |
 | ~293–297 | **Intentos de fuga** (ver §9.1). Todos fallan. |
-| *(sin fijar)* | Consigue los **dos garfios plegables** *(de dónde: sin fijar)*. |
+| *(sin fijar)* | Consigue los **dos garfios plegables** en un barco en **Puerto Blanco** *(en qué fuga: sin fijar)*. |
 | 298 | Muere Jon Arryn. Robert viaja al Norte. **Arranque de la partida.** |
 
 ## 2. IDENTIDAD
@@ -82,7 +82,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 - **Sansa:** le encanta chincharla. Ella lo encuentra insoportable.
 - **Arya:** **intentó acompañarlo en una de las fugas** *(en cuál y hasta dónde llegó: sin fijar)*. Es la que más lo entiende.
 - **Bran:** **se le pega** a todas partes, sobre todo cuando trepa.
-- **Rickon:** *(sin fijar)*.
+- **Rickon:** **se llevan bien.**
 
 ### Otros
 - **Maestre Luwin:** le enseña mapas cuando no puede enseñarle otra cosa.
@@ -94,7 +94,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ### Los garfios (según `arma_garfios.jpg`)
 - **Dos hojas curvas en forma de media luna**, de acero oscuro con **diez marcas grabadas, una por cada fuga fallida** (ver §9.1), y **mango negro envuelto**.
 - **Se pliegan y se despliegan**: plegados van en el cinturón sin estorbar; desplegados son garfios para escalar y armas para pelear.
-- En Poniente no hay nada igual. *(De dónde los sacó: sin fijar.)*
+- En Poniente no hay nada igual. **Los sacó de un barco en Puerto Blanco** *(qué barco, de dónde venía y si los compró, los ganó o los robó: sin fijar)*.
 
 ### Cómo pelea
 - De cerca, rápido y por los lados: engancha, desarma y tira.
