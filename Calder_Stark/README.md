@@ -2,7 +2,7 @@
 
 Partida propia de **Calder Stark**, único personaje jugador.
 
-**Calder Stark**, ~15 años en 298 DC, **el segundo hijo de Eddard y Catelyn**: menor que Robb, mayor que Sansa. Pelirrojo como los Tully, de ojos grises como los Stark. No se está quieto ni piensa antes de lanzarse (en Westeros lo llaman "sangre de lobo"), y es un explorador nato: trepa, rastrea y busca caminos. Lleva **dos garfios curvos plegables** que le sirven para escalar y para pelear. **Ha intentado escaparse de casa varias veces para ver el mundo**, y lleva en el cuerpo las marcas de cada intento fallido.
+**Calder Stark**, ~15 años en 298 DC, **el segundo hijo de Eddard y Catelyn**: menor que Robb, mayor que Sansa. Pelirrojo como los Tully, de ojos grises como los Stark. No se está quieto ni piensa antes de lanzarse (en Westeros lo llaman "sangre de lobo"), y es un explorador nato: trepa, rastrea y busca caminos. Lleva **dos garfios curvos plegables** que le sirven para escalar y para pelear. **Ha intentado escaparse de casa diez veces para ver el mundo**, y ha grabado en las hojas una marca por cada intento fallido.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_CALDER.md`: las reglas del simulador y la Declaración de Control del PJ.

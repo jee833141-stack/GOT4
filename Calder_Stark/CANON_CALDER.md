@@ -19,7 +19,7 @@
 
 ## 0. EL PUNTO DE PARTIDA: EL LOBO QUE NO SE QUEDA EN CASA
 
-En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: Calder.** En Invernalia todo el mundo sabe tres cosas de él: que no se está quieto, que se sube a todo (antes que Bran, y más alto) y que **se ha escapado de casa varias veces para ver qué hay más allá**. Siempre lo han traído de vuelta. Cada vuelta le ha dejado una marca.
+En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: Calder.** En Invernalia todo el mundo sabe tres cosas de él: que no se está quieto, que se sube a todo (antes que Bran, y más alto) y que **se ha escapado de casa varias veces para ver qué hay más allá**. Siempre lo han traído de vuelta. **Diez veces.** Cada una está grabada en las hojas de sus garfios.
 
 ---
 
@@ -51,7 +51,6 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 - **Ojos:** grises, de Stark.
 - **Cara:** facciones finas; sonrisa ladeada, a medio camino entre el descaro y la travesura.
 - **Ropa:** jubón claro de cuello alto, **capa negra de lana enrollada al cuello** a modo de bufanda, correaje de cuerda con **anilla de hierro** cruzado al pecho y una franja roja en la capa.
-- **Marcas:** cicatrices de sus fugas fallidas (ver §4.2).
 
 ## 4. CUERPO Y CABEZA
 
@@ -64,7 +63,6 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ### 4.2 El cuerpo
 - Ágil, ligero y fibroso; trepa mejor que nadie en Invernalia.
 - Aguanta el frío, el hambre y las caminatas largas.
-- **Las marcas de las fugas:** cada intento le dejó una cicatriz *(cuáles y dónde: sin fijar)*. Él las conoce todas.
 
 ## 5. FAMILIA Y RELACIONES (estado al arrancar)
 
@@ -75,13 +73,16 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 - Cada fuga le quita años. Lo vigila más que a ninguno.
 
 ### Robb — el hermano mayor
-- El heredero. *(Relación: sin fijar.)*
+- El heredero. **Se llevan bien**: Robb lo cubre cuando puede y le echa la bronca cuando no.
 
 ### Jon Nieve
 - *(Relación: sin fijar.)*
 
 ### Sansa, Arya, Bran y Rickon
-- **Bran** lo admira porque trepa más alto que él. *(El resto: sin fijar.)*
+- **Sansa:** le encanta chincharla. Ella lo encuentra insoportable.
+- **Arya:** **intentó acompañarlo en una de las fugas** *(en cuál y hasta dónde llegó: sin fijar)*. Es la que más lo entiende.
+- **Bran:** **se le pega** a todas partes, sobre todo cuando trepa.
+- **Rickon:** *(sin fijar)*.
 
 ### Otros
 - **Maestre Luwin:** le enseña mapas cuando no puede enseñarle otra cosa.
@@ -91,7 +92,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ## 6. ARMAS Y COMBATE
 
 ### Los garfios (según `arma_garfios.jpg`)
-- **Dos hojas curvas en forma de media luna**, de acero oscuro con grabados de símbolos *(qué significan: sin fijar)*, y **mango negro envuelto**.
+- **Dos hojas curvas en forma de media luna**, de acero oscuro con **diez marcas grabadas, una por cada fuga fallida** (ver §9.1), y **mango negro envuelto**.
 - **Se pliegan y se despliegan**: plegados van en el cinturón sin estorbar; desplegados son garfios para escalar y armas para pelear.
 - En Poniente no hay nada igual. *(De dónde los sacó: sin fijar.)*
 
@@ -115,14 +116,18 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 | Que trepa a todo | Invernalia |
 | Que se ha escapado varias veces | Invernalia y los señores vasallos cercanos; en el resto del Norte, de oídas |
 | Que lleva garfios plegables | Quien lo vea |
-| Cuántas fugas y adónde iba en cada una | Su familia, Luwin y Rodrik *(los detalles: sin fijar)* |
+| Que han sido diez fugas | Su familia, Luwin y Rodrik |
+| Que las marcas de los garfios son las fugas | Calder. Los demás, si se lo cuenta o lo adivinan |
+| Que Arya lo acompañó en una fuga | Su familia *(quién más: sin fijar)* |
+| Adónde iba en cada fuga | *(sin fijar)* |
 
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Las fugas
-- Calder **ha intentado escaparse de casa varias veces** para explorar el mundo *(cuántas: sin fijar)*.
+- Calder **ha intentado escaparse de casa **diez veces** para explorar el mundo.
 - **Todas han fallado**: lo encontraron, lo trajeron de vuelta o tuvo que volver solo.
-- **Cada intento le dejó una marca** en el cuerpo *(cuáles: sin fijar)*.
+- **Por cada intento ha grabado una marca en las hojas de los garfios**: diez en total.
+- **En una de ellas, Arya intentó ir con él** *(cuál, y si llegó a salir del castillo: sin fijar)*.
 - **Tras la última fuga, en Invernalia lo vigilan** *(quién y cuánto: sin fijar)*.
 - *(Adónde quiere llegar de verdad: sin fijar.)*
 
