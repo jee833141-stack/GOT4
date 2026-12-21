@@ -61,10 +61,37 @@
 
 ---
 
+## OPCIÓN E — "JOANNA VIVE" (Roca Casterly, 298, ~D−30)
+
+> **Esta opción cambia el pasado de Cyrril y de su familia.** Sustituye en el canon todo lo que depende de la muerte de Joanna: §0, §1 (273 y la decisión de esconderla), §2 (Padres, Posición, Residencia), §5 (Tywin, Kevan, Otros), §8 y lo que el prompt maestro dice de que Cyrril está escondida y solo hay rumores. El resto del canon sigue valiendo.
+
+**Trasfondo (fijado):**
+- **273:** Joanna da a luz a **Cyrril y a Tyrion** y **sobrevive** *(con qué secuelas: sin fijar)*.
+- **Tywin no tiene a nadie a quien culpar.** Sigue siendo frío, calculador y la casa va antes que nada, pero con Joanna al lado **es menos cruel**: no desprecia a Tyrion como en la serie *(cuánto lo acepta: sin fijar)*.
+- **Cyrril no está escondida.** Es una dama de la Roca a la vista de todos, con su madre como escudo. Fuera de la Roca se sabe que es rara: los sentidos, y que a veces «cambia».
+- **Cersei la maltrató igual, a escondidas de Joanna.** **La otra existe**, nació igual y odia a Cersei igual. *(Si Joanna llegó a descubrir el maltrato: sin fijar.)*
+- **Joanna sabe que hay dos** y las quiere a las dos *(cómo trata a la otra: sin fijar)*.
+- Lo de la serie sigue: Cersei se casa con Robert, Jaime entra en la Guardia Real y mata a Aerys. *(Si Joanna ha cambiado algo de eso, por ejemplo lo de Cersei y Jaime: sin fijar; por defecto, no.)*
+
+**Premisa:** el rey Robert va hacia el Norte. **Joanna decide ir a Desembarco** a ver a su hija y a sus nietos, y **se lleva a Cyrril** *(por qué la lleva: sin fijar)*.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Cyrril** | Que se va a Desembarco con su madre. Que allí está Cersei *(la corte está de viaje en el Norte; volverá)*. |
+| **Joanna** | Lo mismo, y que Cyrril y Cersei no pueden estar en la misma sala sin que pase algo. |
+| **Tywin** | Que su esposa y su hija se van; lo permite *(o lo ordena: sin fijar)*. |
+| **Tyrion** | Va al Norte con la corte, como en la serie. |
+| **Cersei** | Que su madre viene, y que trae a Cyrril. |
+
+**Escena de apertura sugerida:** los aposentos de Joanna en la Roca, la víspera de partir. Su madre le arregla las trenzas mientras le pide, con suavidad, que «la otra se quede en casa».
+
+---
+
 ## Reglas comunes
 
 - Los viajes duran lo que duran (Regla de Oro 9).
 - En la opción D, los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
+- En la opción E, Joanna está viva y es un personaje que el simulador administra con su carácter: firme, lista y la única que suaviza a Tywin. Todo lo que cambia su presencia se proyecta con lógica (Regla de Oro 7).
 - En la opción C, los sucesos de la serie hasta la apertura ya han ocurrido sin que Cyrril los haya cambiado.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
 - **Lo que no se narra también pasa** (canon §9.1).
