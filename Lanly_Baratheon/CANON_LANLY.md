@@ -32,10 +32,10 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 | Momento | Evento |
 |---|---|
 | Fin de la Rebelión | **Boda de Robert y Cersei.** Ella intenta quererlo; él aún llora a Lyanna |
-| ~1 año después (~281) | **Nace Lanly**, primogénito. Moreno como su padre. Robb Stark, nacido durante la guerra, es unos meses mayor |
+| Poco después de la boda | **Nace Lanly**, primogénito. Moreno como su padre. Robb Stark, nacido durante la guerra, es unos meses mayor *(con las edades de la serie las fechas se comprimen: el año exacto no importa, solo el orden)* |
 | Primeros meses | **La fiebre.** El bebé enferma y todos lo dan por muerto. Cersei no se separa de él *(cuánto tiempo y quién lo atendió, sin fijar)*. **Sobrevive.** Robert lo celebra como una victoria |
 | Después | El matrimonio se rompe: Robert llama a Cersei por el nombre de Lyanna; Cersei vuelve a Jaime |
-| ~282 | Nace **Joffrey** (hijo de Jaime; ver §9) |
+| ~1 año después | Nace **Joffrey** (hijo de Jaime; ver §9) |
 | Más tarde | Nacen **Myrcella** y **Tommen** (también de Jaime) |
 | Infancia | Robert caza con Lanly desde que el niño se sostiene en un caballo. Lanly aprende el martillo con los maestros de armas y con su padre |
 | Desde pequeño | Lanly se convierte en **el único freno de Joffrey**. Robert lo ignora; Cersei lo consiente; Lanly le para los pies |

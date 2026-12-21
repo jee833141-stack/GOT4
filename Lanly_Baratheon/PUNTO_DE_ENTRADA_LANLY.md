@@ -77,7 +77,7 @@
 **Notas:**
 - **La armadura del Tridente aún no le ha sido regalada.**
 - **Jon Arryn muere dentro de un año si nada lo cambia** (Regla de Oro 7).
-- En el D0 Lanly sigue teniendo 17 años; cumple 18 poco después.
+- Lanly cumple **18 hacia el D0**, más o menos cuando la comitiva real llega a Invernalia: su siguiente día del nombre cae de nuevo en la fiesta de la Doncella. En las opciones A, B y C, por tanto, tiene 17 y está a punto de cumplir 18.
 
 **Escena de apertura sugerida:** las campanas del Gran Septo al amanecer, los estandartes que entran por la Puerta de los Dioses y por la Puerta del Rey, y los hermanos pequeños que llaman a la puerta del príncipe.
 
