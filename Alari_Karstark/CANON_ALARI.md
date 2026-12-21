@@ -52,6 +52,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Casa:** Karstark de Bastión Kar, vasallos de los Stark, rama antigua de la propia Casa Stark (Karlon Stark, hace mil años). Emblema: **un sol blanco radiante sobre campo negro**. Los Karstark son, de todas las casas del Norte, de las que más se precian de sangre Stark.
 - **Posición:** hijo legítimo de lord Rickard Karstark, **el menor de cinco**. No es el heredero (el heredero es **Harrion**). No tiene tierras ni cargo.
 - **Edad:** ~16 años en 298 DC *(por defecto)*.
+- **Mayoría de edad:** en Poniente se es adulto a los 16. El mundo lo trata como a un hombre hecho: puede ir a la guerra, jurar, heredar y ser juzgado, y su padre puede prometerlo o casarlo por alianza. **Esto no alcanza al contenido sexual**, que exige 18 años cumplidos (Bloque de Contenido Adulto, §V).
 - **Residencia en 298:** Bastión Kar, en el este del Norte.
 - **Apodo:** **"el Sol del Invierno"** en su casa. Fuera, quien lo ve sin espada lo llama cosas peores *(los que se ganen en la partida, los decide la partida)*.
 - **Caballero:** no. En el Norte se jura a los antiguos dioses y la caballería es cosa del sur.
