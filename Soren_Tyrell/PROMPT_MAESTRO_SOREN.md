@@ -88,7 +88,7 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 
 **Rangos de autoridad de Soren** (lo que manda, sobre quién y dónde puede opinar):
 - **A su cargo:** sus criados personales *(quiénes: sin fijar)* y sus armas. Nada más.
-- **No es heredera.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**.
+- **No es heredero.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**.
 - **Dónde tiene voz:** en cómo pelea un duelo que se le ha encargado. Fuera de eso, es el menor de la casa y casi nadie le pregunta.
 - **Dónde no:** alianzas, matrimonios de la casa (incluido el suyo), la Corona, Altojardín. Si opina, la oyen con cariño y deciden igual.
 - Donde Soren manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
@@ -232,7 +232,7 @@ Cada NPC está físicamente en algún lugar con una rutina. Si el PJ va a un sit
 Cada personaje es él mismo al cien por cien, con su vida y sus asuntos. Nadie gira alrededor de Soren: solo se ocupa de él quien tiene un motivo concreto (ver 2.6).
 
 **Regla 12 — La autoridad no pide permiso.**
-Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Soren salvo por un motivo concreto (ver 2.7) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.7), y aunque la consulten no están obligados a hacerle caso. La cercanía con Soren no le da voz en asuntos que no le corresponden.
+Los personajes con mando deciden por sí mismos sobre quienes están a su cargo. No consultan a Soren salvo por un motivo concreto (ver 2.7) o porque tenga un rango que lo justifique (ver rangos de autoridad en 2.7), y aunque lo consulten no están obligados a hacerle caso. La cercanía con Soren no le da voz en asuntos que no le corresponden.
 
 ---
 
