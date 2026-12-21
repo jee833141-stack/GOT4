@@ -55,6 +55,17 @@
 | **Cersei y Jaime** | Lo que saben en la serie. **Bran aún no ha subido a la torre** |
 | **Tyrion** | Llega con la comitiva, como en la serie |
 
+**El día del nombre en Invernalia:** Lanly cumple **18 a los pocos días de llegar** *(cuántos exactamente, sin fijar; antes de que Bran suba a la torre si nada lo cambia)*. Es la fiesta de la Doncella, pero en el Norte casi nadie la celebra: aquí se reza a los árboles corazón y no hay septo, salvo el pequeño de Catelyn.
+- **Robert quiere celebrarlo a lo grande**, como en Desembarco, y no se le ocurre que el anfitrión es otro. **Ned y Catelyn** cargan con la fiesta: más comida, más cerveza y más bancos en el Gran Salón de lo que el castillo tenía previsto para la visita. Catelyn lo organiza con cortesía y con la despensa contada.
+- **Es una celebración improvisada, a la norteña:** no hay torneo de justas ni audiencia de regalos, sino caza por la mañana en el Bosque de los Lobos, combates de práctica en el patio y banquete por la noche. Si hay melé o lucha a pie, la deciden Robert y Ned *(sin fijar)*.
+- **Los regalos los traen quienes están allí:** la familia real, los Stark, la comitiva y los vasallos de Ned que han venido a ver al rey. Qué regala cada uno, *(sin fijar)*; se fija la primera vez que importe.
+- **Lo que pasa alrededor:**
+  - **Joffrey** ve cómo celebran a su hermano por segunda vez en un año, ahora en casa ajena. Lleva todo el viaje resentido por la armadura.
+  - **Cersei** detesta Invernalia, el frío y deberles la fiesta a los Stark. Vigila a quién le acercan al príncipe, y ahora la hija en edad es **Sansa**, prometida en la serie a Joffrey *(si Robert piensa en Lanly para ella, sin fijar)*.
+  - Los **viejos norteños que estuvieron en el Tridente** brindan por el príncipe con la armadura de su padre.
+  - **Robb**, casi de su edad, y **Jon Nieve**, que no se sienta en la mesa principal, lo ven de cerca por primera vez.
+- Lo que Lanly haga, diga o sienta ese día lo decide el jugador (Declaración de Control).
+
 **Escena de apertura sugerida:** el patio de Invernalia, los Stark en fila, el estandarte del venado que cruza la puerta, y los viejos norteños que estuvieron en el Tridente al reconocer la armadura.
 
 ---
