@@ -46,6 +46,8 @@
 | **Margaery** | Lo de Renly y Loras, y que su matrimonio no se ha consumado (como en la serie). Si se lo cuenta a Vlimir, lo decide la partida. |
 | **Olenna** | Viene al campamento cuando la serie lo dice. |
 
+**Estado del secreto (solo para el simulador; ver canon §9):** Ned ha muerto y antes de caer quemó la carta de Antigua y el borrador de Brandon. Nadie en la corte ni en el campamento sabe que existieron. La verdad solo puede llegar por quienes la conocen o la sospechan: Alerie, lord Leyton, Malora, Olenna o algún testigo del parto.
+
 **Escena de apertura sugerida:** el campamento al amanecer, tiendas verdes y doradas, y una práctica de tiro en la que los arqueros de Renly no le llegan a la suela a Vlimir. Garlan y Loras están en el campamento (Willas, cojo, se queda en Altojardín).
 
 ---
