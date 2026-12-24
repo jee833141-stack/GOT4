@@ -7,7 +7,7 @@ Partida propia de **Nora Lannister**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_NORA.md`: las reglas del simulador, la Declaración de Control del PJ y cómo se juega la voz de Nora.
 2. `CANON_NORA.md`: cronología, ficha, la voz, el cuerpo, relaciones, verdades ocultas y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_NORA.md`: elegir la opción A (el Gnomo y la muda, en Invernalia), la B (la posada del cruce), la C (el campeón, en el Nido de Águilas), la D (la Mano y su espada, en 299) o la E (catorce años, en 287).
+3. `PUNTO_DE_ENTRADA_NORA.md`: elegir la opción A (el Gnomo y la muda, en Invernalia), la B (la posada del cruce), la C (el campeón, en el Nido de Águilas), la D (la Mano y su espada, en 299), la E (catorce años, en 287) o la F (Joanna vive: cambia el pasado).
 
 ## Material de apoyo
 - `referencia_nora.jpg`: Nora con el rostro descubierto.

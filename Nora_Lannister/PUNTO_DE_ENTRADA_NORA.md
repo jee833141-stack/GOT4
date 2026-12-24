@@ -97,11 +97,49 @@
 
 ---
 
+## OPCIÓN F — "JOANNA VIVE" (Roca Casterly, 298, ~D−45)
+
+> **Esta opción cambia el pasado de Nora y de su familia.** Sustituye en el canon todo lo que depende de la muerte de Joanna: §0, §1 (273, ~289 y lo que viene después), §2 (Padres), §4.2 (quién entiende las señas), §7 (Tywin, Cersei), §9 y §10.2. El resto del canon sigue valiendo.
+
+**Trasfondo** *(el jugador puede cambiar cualquier punto antes de empezar)*:
+- **273:** Joanna da a luz a **Nora y a Tyrion** y **sobrevive**, pero el parto la deja **sin poder tener más hijos** y con la salud más frágil que antes. En 298 tiene unos cincuenta años.
+- **Tywin no tiene a nadie a quien culpar.** Sigue siendo frío, calculador y la casa va antes que nada, pero con Joanna al lado **es menos cruel**. Un hijo enano y una hija muda no son lo que quería. Lo lleva con frialdad, **no con odio**.
+- **Tyrion** sigue siendo ingenioso, cínico y bebedor, con menos rencor que en la serie. Ha tenido una madre.
+- **Joanna aprendió las señas.** Cuando vio que su hija hablaba con las manos, se sentó en el suelo con los gemelos hasta entenderlas. **Es la única persona, además de Tyrion, con la que Nora habla de corrido.** También es la única delante de la que los gemelos no pueden cuchichear.
+- **Nora aprendió a pelear igual:** mirando y practicando sola. Joanna la vio desde una ventana. No se lo prohibió, y convenció a Tywin de que mirara para otro lado.
+- **Desde los catorce sigue siendo el músculo de los dos.** La diferencia es que alguien los espera despierta.
+- **Cersei** ya no puede odiar a Tyrion por matar a su madre. Le quedan **la vergüenza** de sus hermanos **y los celos**: por Nora, Joanna aprendió una lengua entera *(por defecto)*.
+- **Cersei y Jaime:** Joanna los pilló de niños y los separó. **No sirvió de nada**: lo suyo siguió a escondidas. Joanna **lo sospecha** y no tiene pruebas. Los hijos de Cersei son de Jaime, como en la serie.
+- **El secreto de Nora a los veinte años** (canon §10.6) **sigue siendo verdad y siguen sabiéndolo solo dos** *(por defecto)*. Aquí pesa de otra manera: se lo oculta a una madre que la entiende.
+
+**Tysha: el jugador elige antes de empezar.** Es lo que más cambia a Nora.
+
+| Versión | Qué pasó | Quién es Nora hoy |
+|---|---|---|
+| **1. Joanna lo paró** *(por defecto)* | Tyrion se casó con Tysha y Tywin deshizo el matrimonio. **No hubo soldados.** Joanna se plantó delante de su marido y la muchacha salió de la Roca viva, con dinero y sin nombre. Tyrion perdió a su mujer; no lo perdió todo | **Nora no vio nada y no le ha roto los dientes a nadie.** Pelea por talento y por su hermano, no por lo que aprendió ese día. Sabe que su padre fue capaz de pensarlo |
+| **2. Ocurrió a espaldas de Joanna** | Joanna estaba de viaje. Tywin hizo lo de la serie, y **vale el canon §10.2 entero**: a Nora la obligaron a mirar, y después les rompió los dientes a los soldados | La Nora de las otras opciones, con una diferencia: **su madre lo descubrió tarde.** Desde entonces hay una puerta cerrada entre Joanna y Tywin, y Joanna no se perdona no haber estado |
+
+**Premisa:** Jon Arryn ha muerto y el rey va hacia el Norte. **Los gemelos salen mañana de la Roca** para unirse a la comitiva: Tyrion quiere ver el Muro. Esta noche, **Joanna llama a Nora a solas**. Lleva años sospechando de Cersei y de Jaime, y ya no se fía de su salud ni de las cartas. Le pide que mire. Nora oye todo, nadie se calla delante de ella y no va a gritarlo por accidente. **Y le pide otra cosa: que no se lo cuente a Tyrion.**
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Nora** | Que sale mañana. Lo que su madre le pida esta noche |
+| **Joanna** | Lo que sospecha de Cersei y Jaime. Que su salud no va bien *(cuánto: sin fijar)* |
+| **Tyrion** | Que su madre ha llamado a Nora y a él no. **Se ha dado cuenta** |
+| **Tywin** | Que los gemelos se van. De la sospecha de su mujer, nada: Joanna no se la ha contado |
+| **Cersei, Jaime** | Que los gemelos se unen al viaje. De Joanna, nada |
+
+**Escena de apertura sugerida:** los aposentos de Joanna, con una sola vela. Echa a las doncellas, cierra la puerta y no dice una palabra: le habla a su hija con las manos.
+
+---
+
 ## Reglas comunes
 
 - **Nora no habla en ninguna opción**, y el simulador no escribe lo que dice: lo escribe el jugador, por señas, en papel o con un gesto (canon §4).
 - **Lo que Tyrion dice por los dos es cosa de Tyrion.** Nunca fija lo que Nora piensa o quiere (canon §4.3).
 - En las opciones B, C y D, los sucesos de la serie hasta la apertura **ya han ocurrido**, salvo lo que el jugador fije antes de empezar.
+- **En la opción F**, Joanna está viva y es un personaje que el simulador administra con su carácter: firme, lista y la única que suaviza a Tywin. Todo lo que cambia su presencia se proyecta con lógica (Regla de Oro 7). Si el jugador elige la versión 2 de Tysha, tampoco se narra.
+- **En la opción F nadie decide por Nora** si acepta el encargo de su madre, si se lo cuenta a Tyrion o qué hace con lo que vea.
 - En la opción E, los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
 - **En A, B, C y D, lo de Tysha y el secreto de Nora ya han pasado** (canon §10.2 y §10.6). Son parte de quién es, no escenas: el simulador no los saca por su cuenta y nunca narra lo de Tysha.
 - **En la opción E, si la partida llega hasta Tysha (~289)** y nada lo ha cambiado, lo que hicieron los soldados **queda fuera de escena**: se sabe que ha ocurrido y la partida sigue con lo que viene después. Nora y Tyrion son menores.
