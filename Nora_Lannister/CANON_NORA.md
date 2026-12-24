@@ -132,12 +132,12 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - **Es la relación central de su vida.** Él es la voz; ella, el músculo. Se entienden con una mirada.
 - **Desde los catorce, cada aventura ha sido de los dos.** Él los mete y los saca hablando; cuando hablar no basta, los saca ella.
 - **Tyrion es el de la serie:** ingenioso, cínico, bebedor, generoso con quien sufre y herido por su padre. Quiere a Nora y también **la mete en líos sin pedirle permiso**.
-- **Se guardan el uno al otro lo peor que les ha pasado.** Lo de Tysha lo vivieron juntos. Lo de Nora a los veinte solo lo sabe él (§10.6).
+- **Se guardan el uno al otro lo peor que les ha pasado.** Lo de Tysha lo vivieron juntos, y él sabe lo que ella les hizo después a los soldados (§10.2). Lo de Nora a los veinte solo lo sabe él (§10.6).
 - *(Quién cuida de quién, y qué se echan en cara: sin fijar.)*
 
 ### Tywin Lannister — el padre
 - *(Qué siente por ella: sin fijar.)* **Por defecto:** la trata con la misma frialdad que a Tyrion, **sin el mismo odio**. A él le culpa de la muerte de Joanna; a ella le reprocha que no sirva para una boda.
-- **Es el hombre que la obligó a mirar** (§10.2). *(Si alguna vez han vuelto a hablar de ello: sin fijar.)*
+- **Es el hombre que la obligó a mirar** (§10.2). Nunca han vuelto a hablar de ello, y **él se calla algo** sobre lo que vino después (§10.2).
 - **No la esconde**, y tampoco presume de ella. Le molesta que una hija suya vaya armada, y sabe que mientras esté con Tyrion no tiene que pagar otra escolta.
 
 ### Cersei Lannister — la hermana mayor
@@ -172,7 +172,7 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 | **Lo buena que es** | Tyrion. *(Jaime: sin fijar.)* Y los que la han tenido enfrente |
 | Que nadie le enseñó a pelear | Tyrion. En la Roca, quien la haya visto practicar sola |
 | **Lo de Tysha, y que Nora lo vio** | Tywin, Tyrion, Jaime *(que Nora estaba: por defecto, sí)* y los soldados que estuvieron |
-| **Quién les rompió los dientes** | Cada uno de ellos. *(Tyrion y Tywin: sin fijar.)* |
+| **Quién les rompió los dientes** | Cada uno de ellos y **Tyrion**. **Tywin** ató cabos y se calló *(que él lo sabe: por defecto, nadie más)* |
 | **Lo que pasó cuando tenía veinte años** | **Solo Nora y Tyrion** (§10.6) |
 | Lo que han hecho los dos en once años | Ellos dos. Tywin, lo que haya tenido que pagar |
 
@@ -189,7 +189,9 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - **Después, Nora buscó a los soldados.** A todos, uno por uno. **Y a cada uno le rompió los dientes.** No falta ninguno.
 - *(Cuántos eran, cuánto tardó, cómo los encontró y si lo hizo a cara descubierta: sin fijar.)*
 - **Los que siguen vivos la recuerdan.** Son hombres de los Lannister: puede haber alguno en la guardia de la Roca, en una escolta o en una taberna, con la boca hundida. *(Por defecto, ninguno ha dicho quién fue: tendría que contar por qué.)*
-- *(Si Tyrion sabe lo que hizo ella después, y si Tywin ató cabos: sin fijar.)*
+- **Tyrion lo sabe.** *(Si se lo contó ella, si lo vio o si la ayudó a encontrarlos: sin fijar.)*
+- **Tywin ató cabos y se calló.** Uno tras otro, los hombres que estuvieron allí aparecieron con la boca rota, y él sabe contar. No castigó a nadie, no preguntó y no lo ha mencionado nunca. *(Por qué calla: sin fijar.)*
+- **Que Tywin lo sabe no lo sabe nadie más** *(por defecto)*: ni Nora ni Tyrion. El simulador puede dejarlo ver en lo que Tywin hace, nunca explicarlo.
 - **Quién era Tysha:** los dos creen lo que le contaron a Tyrion, que era una prostituta pagada por Jaime. *(En los libros eso es mentira. La serie no lo desmiente nunca. Aquí, sin fijar.)*
 - **Cómo se trata:** es un hecho del pasado, con peso y con consecuencias. **Se nombra; no se narra.** El simulador no lo describe ni en recuerdos ni en sueños. Tampoco le dice al jugador qué siente Nora al recordarlo.
 
