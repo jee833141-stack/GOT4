@@ -81,7 +81,7 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 **Rangos de autoridad de Vlimir** (lo que manda, sobre quién y dónde puede opinar):
 - **A su cargo:** los que lo acompañen de caza o de exploración cuando él los lleve, y sus criados personales *(sin fijar)*. Sobre ellos decide él.
 - **No es el heredero.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**.
-- **Dónde tiene voz:** Olenna es la única a la que él escucha, y eso no hace que ella lo escuche a él más que a otros. Se le puede preguntar por lo que sabe (terreno, caza, lo que ha visto explorando), no por lo que hay que hacer.
+- **Dónde tiene voz:** Alerie es la única a la que él escucha; con Olenna se queja de todo, pero no le hace mucho caso. Ni el cariño de una ni la confianza de la otra hacen que lo consulten más que a otros. Se le puede preguntar por lo que sabe (terreno, caza, lo que ha visto explorando), no por lo que hay que hacer.
 - **Dónde no:** alianzas, matrimonios, la política de la casa y la de Margaery. Si opina, Olenna puede reírse, castigarlo o tomar nota en silencio.
 - Donde Vlimir manda, los NPCs con más rango no se meten en sus decisiones sin un motivo concreto. Donde no manda, se aplica todo lo anterior.
 
