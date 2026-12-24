@@ -72,7 +72,8 @@
 - **Cersei la maltrató igual, a escondidas de Joanna.** **La otra existe**, nació igual y odia a Cersei igual.
 - **Joanna lo descubrió tarde**, cuando la otra ya había aparecido. Castigó a Cersei y la vigiló desde entonces. Cersei nunca le perdonó a Cyrril que su madre se pusiera de su lado, y la odia todavía más.
 - **Joanna sabe que hay dos** y las quiere a las dos. A la otra la trata como a una hija más: sin miedo, con firmeza y sin consentirle nada. **Es la única persona a la que la otra no odia y a la que escucha**, aunque no siempre obedezca.
-- Lo de la serie sigue: Cersei se casa con Robert, Jaime entra en la Guardia Real y mata a Aerys. - **Cersei y Jaime:** Joanna los pilló de niños y los separó. **No sirvió de nada**: lo suyo siguió a escondidas. Joanna **lo sospecha**, pero no tiene pruebas y no quiere tenerlas. Los hijos de Cersei son de Jaime, como en la serie.
+- Lo de la serie sigue: Cersei se casa con Robert, Jaime entra en la Guardia Real y mata a Aerys.
+- **Cersei y Jaime:** Joanna los pilló de niños y los separó. **No sirvió de nada**: lo suyo siguió a escondidas. Joanna **lo sospecha**, pero no tiene pruebas y no quiere tenerlas. Los hijos de Cersei son de Jaime, como en la serie.
 
 **Premisa:** el rey Robert va hacia el Norte. **Joanna decide ir a Desembarco** a ver a su hija y a sus nietos, y **se lleva a Cyrril** por dos razones: tiene ~25 años y **Joanna quiere buscarle marido en la corte**, y quiere **intentar que sus dos hijas se reconcilien** mientras ella viva.
 

@@ -15,7 +15,7 @@
 | **Gerald** | Que una mujer embarazada reza por su hijo en una casa de troncos. Que algo frío espera en el bosque |
 | **Craster** | Nada de Gerald. Que la Guardia de la Noche está en su casa (la expedición del Lord Comandante Mormont) |
 | **Gilly** | Que, si es niño, Craster lo entregará |
-| **Jon Snow, Sam, Mormont** | Nada. Están de paso, rumbo al Puño de los Primeros Hombres |
+| **Jon Nieve, Sam, Mormont** | Nada. Están de paso, rumbo al Puño de los Primeros Hombres |
 | **Los Otros** | *(sin fijar si sienten su llegada)* |
 
 **Escena de apertura sugerida:** nieve, humo de la chimenea de Craster, hermanos negros con los perros en el patio y, entre los árboles, un llanto de recién nacido que nadie se atreve a mirar.
@@ -67,7 +67,7 @@
 | **Gerald** | Que un hombre libre va a arder al sur del hielo |
 | **Melisandre** | *(sin fijar si las llamas le han mostrado algo azul y frío)* |
 | **Stannis** | Que Mance no se arrodillará |
-| **Jon Snow** | Que van a quemar a Mance. En la serie, él lo mata con una flecha por piedad |
+| **Jon Nieve** | Que van a quemar a Mance. En la serie, él lo mata con una flecha por piedad |
 | **Los salvajes presos** | Miran |
 
 **Escena de apertura sugerida:** el patio del Castillo Negro al amanecer, la pira lista y Melisandre hablando del Señor de la Luz mientras, al otro lado del hielo, cae una nevada que nadie esperaba.

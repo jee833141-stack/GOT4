@@ -120,7 +120,7 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 | **Equitación** | Alta | |
 | **Experiencia real** | Media-alta | Cinco años de escaramuzas con los clanes del Valle. **Ha matado hombres.** **Nunca ha estado en una batalla campal** |
 | **Mando** | Bajo | Es caballero, no capitán |
-| **Letras y corte** | Lo justo para un hijo de lord *(sin fijar)* |
+| **Letras y corte** | Lo justo para un hijo de lord *(sin fijar)* | |
 
 ### La armadura blanca
 - Placas **blancas**, cota de malla y capa de **piel blanca** (ver §3). Es de buen acero del Valle, hecha para un caballero alto.
@@ -159,7 +159,7 @@ Es **el capricho de la sangre**. Todo lo que tiene es **más de lo que la gente 
 ### 9.1 Los ojos rojos
 - **Es la sangre, no la magia.** Los Blackwood tienen sangre de los Primeros Hombres y, por la vieja boda de Melissa Blackwood con el rey Aegon IV, de los Targaryen: de esa unión nació **Brynden Ríos, el Cuervo de Sangre**, que tenía un ojo rojo.
 - **Hoster ha encontrado en los archivos de Árbol de los Cuervos** que, cada pocas generaciones, nace un Blackwood con uno o los dos ojos rojos. Casi siempre son niños con un físico fuera de lo común. Antes que Rembi, el último fue hace más de un siglo *(quién, sin fijar)*. En la casa se dice que **el arciano marca a los que necesita**; Hoster cree que es solo herencia. **Solo Hoster y lord Tytos conocen esos archivos.**
-- Los Blackwood tienen sangre antigua (de los Primeros Hombres y, por una vieja boda, de los Targaryen; Brynden Ríos, el Cuervo de Sangre, era hijo de una Blackwood y tenía un ojo rojo). **No hay magia confirmada**: los ojos no le dan ningún poder. Si la hay, lo decide la partida y debe tener coste.
+- **No hay magia confirmada**: los ojos no le dan ningún poder. Si la hay, lo decide la partida y debe tener coste.
 
 ### 9.2 Los sucesos de la serie
 - **Ocurren si nada los cambia:** los saqueos de la Montaña en los Ríos, la guerra de Robb, el Bosque Susurrante, la Boda Roja, el asedio de Aguasdulces. Con Rembi vivo pueden cambiar. Cualquier cambio ramifica el canon (Regla de Oro 7).

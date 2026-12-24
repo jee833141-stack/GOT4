@@ -126,7 +126,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Las fugas
-- Calder **ha intentado escaparse de casa **diez veces** para explorar el mundo.
+- Calder **ha intentado escaparse de casa diez veces** para explorar el mundo.
 - **Todas han fallado**: lo encontraron, lo trajeron de vuelta o tuvo que volver solo.
 - **La primera fuga fue en 296**, a **Puerto Blanco**. Allí **robó los garfios de un barco**. **Él jura que los pagó**, y lo sigue jurando. *(Quién se lo cree, y si alguien del barco lo recuerda: sin fijar.)*
 - **Por cada intento ha grabado una marca en las hojas de los garfios**: diez en total.
