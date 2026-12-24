@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eloch — El primero que corrió</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#070b10; --carbon:#0e151d; --plomo:#1f2e3d; --ascua:#f08a24; --hielo:#5aa9e6; --crema:#eef4f9; --gris:#9db0c0; --rojo:#d2342b; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--crema); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.75; }
+  header { background:var(--carbon); border-bottom:1px solid var(--plomo); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.32em; color:var(--hielo); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.8rem,9vw,5.2rem); font-weight:900; color:var(--crema); letter-spacing:.12em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .ojos { display:flex; justify-content:center; gap:clamp(.9rem,4vw,2.4rem); margin-top:1.6rem; }
+  .ojos span { width:18px; height:5px; background:
+      radial-gradient(circle at 2.5px 50%, var(--hielo) 0 2.2px, transparent 2.6px),
+      radial-gradient(circle at 15.5px 50%, var(--hielo) 0 2.2px, transparent 2.6px); }
+  .ojos .ruther { background:
+      radial-gradient(circle at 2.5px 50%, var(--rojo) 0 2.2px, transparent 2.6px),
+      radial-gradient(circle at 15.5px 50%, var(--rojo) 0 2.2px, transparent 2.6px); }
+  .banda { background:var(--plomo); border-block:1px solid var(--hielo); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.2em; color:var(--gris); font-style:italic; }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--carbon); border:1px solid var(--plomo); border-left:3px solid var(--hielo); padding:1.8rem 1.4rem; min-width:0; }
+  .bloque.ruther { border-left-color:var(--rojo); }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.72rem; font-weight:600; letter-spacing:.28em; text-transform:uppercase; color:var(--hielo); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--plomo); }
+  .ruther .bloque-titulo { color:#ff6a5e; }
+  .retrato { display:block; width:100%; max-width:380px; height:auto; margin:0 auto 1.4rem; border:1px solid var(--plomo); }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--plomo); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.15em; color:var(--hielo); }
+  td:first-child { color:var(--ascua); white-space:nowrap; }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  footer { text-align:center; color:var(--gris); font-size:.85rem; padding:0 1rem 3rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Pueblo libre · Más allá del Muro</div>
+  <h1>Eloch</h1>
+  <p class="subtitulo">El primero que corrió</p>
+  <div class="ojos" aria-hidden="true"><span></span><span></span><span></span><span class="ruther"></span><span></span><span></span></div>
+</header>
+<div class="banda">Salvaje · Solo · Con Ruther, su oso polar · ~22 años en 298 DC</div>
+<main>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Identidad y apariencia</h2>
+    <img class="retrato" src="referencia_eloch.webp" width="844" height="1184" alt="Eloch tensa un arco grande en plena ventisca: pelo negro muy largo, ojos naranjas y abrigo azul forrado de piel blanca. Detrás, esqueletos de ojos azules y un solo punto rojo">
+    <table>
+      <tr><td>Nombre</td><td>Eloch, sin apellido</td></tr>
+      <tr><td>Edad</td><td>~22 años en 298 DC <em>(por defecto)</em></td></tr>
+      <tr><td>Origen</td><td>El extremo norte, más allá de los Colmillos Helados <em>(por defecto)</em></td></tr>
+      <tr><td>Familia</td><td><em>sin fijar</em></td></tr>
+      <tr><td>Cabello</td><td>Negro, muy largo y revuelto, con mechones que tiran a violeta y dos cintas claras</td></tr>
+      <tr><td>Ojos</td><td>Naranjas, como dos ascuas</td></tr>
+      <tr><td>Abrigo</td><td>Azul vivo, forrado de piel blanca. Se ve desde lejos en la nieve</td></tr>
+      <tr><td>Lleva</td><td>Un arco grande, pocas flechas (en la imagen, cuatro), un cuchillo y con qué hacer fuego</td></tr>
+    </table>
+  </section>
+  <section class="bloque ruther">
+    <h2 class="bloque-titulo">Ruther</h2>
+    <img class="retrato" src="referencia_ruther.webp" width="831" height="1248" alt="Ruther, un oso polar enorme pintado al óleo: blanco, sentado, con la cabeza baja y los ojos rojos encendidos">
+    <ul>
+      <li><b>Es para Eloch lo que Fantasma para Jon Nieve:</b> blanco, de ojos rojos y callado. No ruge, no gruñe y no avisa.</li>
+      <li><b>Va a su aire y vuelve.</b> Se marcha a cazar horas o días.</li>
+      <li>Más de media tonelada. En la nieve, tumbado, no se le ve.</li>
+      <li><b>Nota a los muertos antes que nadie.</b></li>
+      <li>Nada durante días. Lejos del mar, darle de comer es un problema. El calor lo agota.</li>
+      <li>No es una mascota: casi siempre hace caso a Eloch, <b>y puede no hacerlo</b>.</li>
+      <li><b>Mientras tenga los ojos rojos, es él.</b></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Solo</h2>
+    <ul>
+      <li>Nadie vivía más al norte. Podía pasar un invierno entero sin oír otra voz.</li>
+      <li><b>Por qué vivía solo:</b> <em>sin fijar. Lo decide el jugador.</em></li>
+      <li><b>Lo que se cuenta junto al fuego:</b> que lo echaron por cambiapieles, que su gente murió y él no, que no aguantaba a nadie.</li>
+      <li><b>¿Es cambiapieles?</b> <em>Por defecto, no.</em> Todo el mundo cree que sí.</li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Lo que sabe hacer</h2>
+    <table>
+      <tr><th>Área</th><th>Nivel</th></tr>
+      <tr><td>Arco</td><td>Excepcional</td></tr>
+      <tr><td>Vivir en el hielo</td><td>Excepcional</td></tr>
+      <tr><td>Con Ruther</td><td>Excepcional: es el único al que hace caso</td></tr>
+      <tr><td>Rastrear</td><td>Muy alto, y no dejar rastro también</td></tr>
+      <tr><td>Aguante</td><td>Muy alto</td></tr>
+      <tr><td>Cuchillo</td><td>Medio. Si un guerrero hecho lo agarra de cerca, pierde</td></tr>
+      <tr><td>Letras, caballos</td><td>Nada</td></tr>
+      <tr><td>El sur</td><td>Nada: ni casas, ni reyes, ni monedas</td></tr>
+      <tr><td>Puntos flojos</td><td><em>sin fijar</em></td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Lo que ha aprendido corriendo</h2>
+    <ul>
+      <li>Los muertos llegan con el frío, casi siempre de noche. Se les conoce por los <b>ojos azules</b>.</li>
+      <li>No duermen, no comen y no se cansan.</li>
+      <li><b>Una flecha no los para. El fuego, sí.</b></li>
+      <li>No entran en el agua honda. Si se hiela, cruzan.</li>
+      <li>Lo que muere cerca de ellos se levanta: a los muertos se les quema.</li>
+      <li>Hay otros, altos y blancos, y los muertos van donde van ellos. Qué los mata, <b>no lo sabe</b>.</li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Cómo lo ven</h2>
+    <ul>
+      <li><b>El pueblo libre:</b> un cambiapieles, o alguien a quien echaron por algo.</li>
+      <li><b>Mance Rayder:</b> alguien que ha visto lo que él necesita saber.</li>
+      <li><b>Tormund:</b> le encanta el oso.</li>
+      <li><b>Los cuervos:</b> un salvaje armado. Primero se dispara.</li>
+      <li><b>Jon Nieve:</b> un salvaje con un animal blanco, callado y de ojos rojos. Él tiene otro.</li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <h2 class="bloque-titulo">Puntos de entrada</h2>
+    <table>
+      <tr><td>A</td><td>La huida (Colmillos Helados, 298): la escena de la imagen</td></tr>
+      <tr><td>B</td><td>El explorador (Bosque Encantado, 298)</td></tr>
+      <tr><td>C</td><td>Los dos blancos (Puño de los Primeros Hombres, 299)</td></tr>
+      <tr><td>D</td><td>La hueste de Mance (Colmillos Helados, ~300)</td></tr>
+      <tr><td>E</td><td>Casa Austera (~301)</td></tr>
+      <tr><td>F</td><td>La primera noche (finales de 297)</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_ELOCH.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
