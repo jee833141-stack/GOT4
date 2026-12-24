@@ -143,7 +143,7 @@
 
 ## OPCIÓN G — "EL JUICIO DEL VADO" (Desembarco del Rey, 297, ~un año antes de la serie)
 
-> **Excluyente con D y E**, que también arrancan en 297. Si se elige G, el grano del Oeste y los juegos de la reina no han ocurrido.
+> **Excluyente con D, E, H e I**, que también arrancan en 297. Si se elige G, ni el grano del Oeste, ni los juegos de la reina (en ninguna de sus dos variantes), ni el ataque de los guardias de Joffrey han ocurrido.
 
 **El incidente (lo que ha pasado antes de arrancar):**
 - En la frontera entre el Oeste y el Dominio, donde el **Camino del Oro** baja de las colinas hacia el Mander, hay un vado con una aldea y un molino: **el Vado del Molino Rojo**, en tierras del Dominio. Allí hace noche una **escolta de capas rojas** que baja hacia el Mander *(a qué iba, sin fijar)*.
