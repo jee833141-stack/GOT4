@@ -72,7 +72,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 ### 4.1 Cómo es
 - **Muda de nacimiento.** No es un voto, ni un susto, ni una herida: nunca ha dicho una palabra y nunca la dirá.
 - **Oye perfectamente** *(por defecto)*. Mucha gente la trata como si fuera sorda, o tonta, o las dos cosas.
-- *(Si puede hacer algún sonido, como una risa, un quejido o un silbido: sin fijar.)*
+- **De la garganta no le sale nada:** ni una risa, ni un quejido, ni un grito. **Pero sabe silbar.**
 
 ### 4.2 Cómo se comunica
 
@@ -88,7 +88,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **También habla en plural sin preguntarle.** Cuando Tyrion dice "mi hermana está encantada", eso es una frase de Tyrion, **no un hecho**. Lo que Nora piensa lo decide el jugador.
 
 ### 4.4 Lo que no puede hacer
-- Gritar un aviso, pedir ayuda, dar una orden en una batalla o decir quién es a un centinela en la oscuridad.
+- Gritar un aviso, pedir ayuda, dar una orden en una batalla o decir quién es a un centinela en la oscuridad. **Silbar, sí:** llama la atención, pero no explica nada a quien no conozca el silbido *(si Tyrion y ella tienen alguno acordado: sin fijar)*.
 - **Rendirse de palabra**, ni aceptar la rendición de otro si no la mira.
 - Jurar en voz alta: votos de boda, juramentos, testimonio ante un señor. Alguien tiene que hablar por ella o leer lo que escriba, y siempre hay quien discute si vale.
 - **Sin Tyrion, está casi sola.** El mundo no la espera: quien no sabe leer ni tiene paciencia, se da la vuelta y se va.
