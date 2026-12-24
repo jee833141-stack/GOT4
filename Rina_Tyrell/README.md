@@ -7,7 +7,7 @@ Partida propia de **Rina Tyrell**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_RINA.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_RINA.md`: cronología, ficha, Garritas, relaciones, verdades ocultas y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_RINA.md`: elegir la opción A (los jardines), la B (el torneo de la Mano), la C (el campamento de Renly) la D (la boda púrpura) o la E (el león en el jardín: Tywin y Tyrion en Altojardín, 297).
+3. `PUNTO_DE_ENTRADA_RINA.md`: elegir la opción A (los jardines), la B (el torneo de la Mano), la C (el campamento de Renly), la D (la boda púrpura) o la E (el león en el jardín: Tywin y Tyrion en Altojardín, 297).
 
 ## Material de apoyo
 - `rina_tyrell_ficha.html`: ficha visual de Rina (resumen del canon).

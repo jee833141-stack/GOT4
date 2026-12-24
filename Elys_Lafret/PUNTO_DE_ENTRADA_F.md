@@ -145,7 +145,7 @@ Quién llega a Invernalia con el rey (D0). Ninguno de ellos tiene relación con 
 - **Guardias Lannister ("capas rojas"):** el grueso de la escolta armada, que responde principalmente a la reina.
 - **Sirvientes, doncellas y cortesanos:** la logística de un viaje de más de un mes y el mantenimiento de la gigantesca casa rodante de madera en la que viaja Cersei.
 
-**No viajan al Norte:** Barristan Selmy, Renly, Meñique, Varys y el Gran Maestre Pycelle se quedan en Desembarco del Rey (Barristan, Renly e Ilyn se suman a la comitiva más adelante, en el viaje de vuelta; la partida decide qué pasa con ellos).
+**No viajan al Norte:** Barristan Selmy, Renly, Meñique, Varys y el Gran Maestre Pycelle se quedan en Desembarco del Rey (Barristan y Renly se suman a la comitiva más adelante, en el viaje de vuelta; la partida decide qué pasa con ellos).
 
 > **Nota de fuente:** la lista la fija el jugador. Una búsqueda sobre la serie confirmó a Robert, Cersei, los tres hijos, Jaime, Tyrion, Sandor y Meryn. **Lancel, Boros Blount e Ilyn Payne** no se confirmaron en la serie con esa búsqueda (pueden venir de los libros); aquí se aceptan como decisión del jugador y mandan sobre la serie en esta partida.
 

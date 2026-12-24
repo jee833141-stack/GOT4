@@ -73,7 +73,7 @@ Bertyn murió **en su propia fragua, intentando encender el carbón con el humo*
 
 Tras su muerte, Elys cumplió el protocolo: aviso por carta a Altojardín, que escribió a Palacio Real, donde la carta se archivó como irrelevante para el rey. **Robert no sabe que Bertyn murió.**
 
-Llevaba unos quince años con el apellido Lafret cuando murió. **En las Opciones A y F, la simulación arranca unas 3–4 semanas después de su muerte.** En la Opción G (`PUNTO_DE_ENTRADA_G.md`) Bertyn sigue vivo al arrancar.
+Llevaba unos quince años con el apellido Lafret cuando murió. **En las Opciones A y F, la simulación arranca unas 3–4 semanas después de su muerte.** En las Opciones G (`PUNTO_DE_ENTRADA_G.md`) y H (`PUNTO_DE_ENTRADA_H.md`) Bertyn sigue vivo al arrancar.
 
 ---
 
@@ -155,7 +155,7 @@ El jugador envía referencia visual antes de cada aparición relevante. Los pers
 
 **Robert Baratheon** trató a Bertyn durante la Rebelión y le tomó cariño. Durante la guerra, los otros cuatro hijos vivieron en Bastión de Tormentas bajo su protección. Robert los vio crecer lo suficiente como para recordarlos. A Elys, sin embargo, lo conoce menos directamente: Elys estaba en Invernalia. El vínculo de Robert con la familia Lafret es real y afectivo —Bertyn fue uno de sus hombres desde el principio— pero Elys específicamente no es el Lafret que Robert conocía bien.
 
-**Implicación narrativa clave (Opciones A y F; en G no aplica):** cuando Robert descubra que Bertyn lleva solo 3–4 semanas muerto, lo golpeará. No era solo un proveedor de acero. Era un hombre de los tiempos de la guerra, de los que ya quedan pocos.
+**Implicación narrativa clave (Opciones A y F; en G y H no aplica):** cuando Robert descubra que Bertyn lleva solo 3–4 semanas muerto, lo golpeará. No era solo un proveedor de acero. Era un hombre de los tiempos de la guerra, de los que ya quedan pocos.
 
 ### Los Stark — La segunda familia
 
@@ -194,7 +194,7 @@ Esto explica por qué Catelyn sabe más de Casa Lafret que Ned. Y por qué la in
 
 ---
 
-## VII. ALDRIC — EL CABALLERO MUDO
+## VII. ALDRIC — EL CABALLERO SIN NOMBRE
 
 1,90 m, atlético (el rumor lo agranda hasta "la Montaña"). Armadura de placas completa, yelmo cerrado con visera en ranura, bufanda oscura al cuello y **hacha de guerra** siempre a la espalda. Tiene 21 años (nació ~277) pero aparenta unos 25: cara ancha y dura, pelo oscuro rapado, cicatriz blanca que parte la ceja izquierda, nariz rota, ojos grises muy claros; su cuello no tiene ninguna cicatriz. Mudo de nacimiento. Fue armado caballero por un caballero errante que conocieron viajando por Essos. **Creció en Invernalia junto a Elys**: Robb, Jon, Theon, Ser Rodrik (que lo entrenó), Luwin, Hodor y la Vieja Tata lo conocen. Sabe coser heridas (la última vez cosió a Elys a los 12 años, tras una pelea). Permanece cerca de Elys con la presencia de un peso muerto que podría moverse en cualquier dirección sin previo aviso.
 
@@ -363,6 +363,13 @@ Variante de la Opción A con **Bertyn vivo**: enfermo, tosiendo y todavía inten
 
 ---
 
+### OPCIÓN H — "El acero del león"
+**Punto temporal:** primavera tardía de 298 DC, unos tres meses antes de la muerte de Jon Arryn.
+
+Elys entrega en persona 30 espadas a Tywin Lannister en Roca Casterly, con un pie dentro para pasarle información a Oberyn. **Bertyn está vivo** y enfermo en la Madriguera. El trato con Tywin y el combate con Jaime que da el canon (§7) aún no han ocurrido. Detalle completo y escena de apertura: `PUNTO_DE_ENTRADA_H.md`.
+
+---
+
 ## XIII. TABLA DE INFORMACIÓN — QUIÉN SABE QUÉ
 
 | Tipo de personaje | Qué sabe |
@@ -381,7 +388,7 @@ Variante de la Opción A con **Bertyn vivo**: enfermo, tosiendo y todavía inten
 - El nivel real de conocimiento técnico de Elys
 - Los contactos específicos en Essos comercial
 - La posición con el Banco de Hierro
-- El linaje valyrio de Seyue y la nana (nadie lo sabe con certeza; Bertyn lo sospecha y calla: muerto en A y F, vivo en G)
+- El linaje valyrio de Seyue y la nana (nadie lo sabe con certeza; Bertyn lo sospecha y calla: muerto en A y F, vivo en G y H)
 - La verdad de la boda de Bertyn y Seyue (solo Olenna Tyrell la sabe entera)
 - Que Colmillo de la Tormenta es acero valyrio (solo la casa: Elys y Bertyn; fuera de ella, solo en Invernalia la han visto desnuda) ni su origen real (nadie lo conoce entero; ver `CANON_ACTUALIZADO.md` §10.4)
 - La técnica del acero de humo (solo Elys)

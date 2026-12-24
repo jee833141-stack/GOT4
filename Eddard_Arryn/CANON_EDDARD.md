@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Ren, Rembi Blackwood, Yanara y Rina Tyrell) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida.
 
 ---
 
@@ -31,7 +31,7 @@ Se usan **edades de la serie**; las fechas son aproximadas y lo que manda es el 
 
 | Momento | Evento |
 |---|---|
-| ~282 | **Boda de Jon Arryn y Lysa Tully** en Aguasdulces, el mismo día que Ned y Catelyn, para atar a los Tully a la rebelión |
+| ~281 | **Boda de Jon Arryn y Lysa Tully** en Aguasdulces, el mismo día que Ned y Catelyn, para atar a los Tully a la rebelión |
 | **~282** | **Nace Eddard**, primogénito, en Aguasdulces o en el Nido de Águilas *(lugar: sin fijar)*. Nace con los **ojos azules de su padre** y el **pelo rojizo de su madre**, el de los Tully. Jon le pone el nombre de su pupilo |
 | ~283–289 | Lysa pierde varios embarazos (como en la serie). Su cabeza se resiente. Eddard es su único hijo vivo durante años, y lo agobia |
 | **~290 (8 años)** | **Eddard se da cuenta de que su madre no está bien de la cabeza** *(qué vio exactamente: sin fijar)*. Desde entonces lo sabe y lo calla |

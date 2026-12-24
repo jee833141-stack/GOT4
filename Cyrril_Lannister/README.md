@@ -7,7 +7,7 @@ Partida propia de **Cyrril Lannister**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_CYRRIL.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_CYRRIL.md`: cronología, ficha, sentidos, las dos personalidades, relaciones, combate y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_CYRRIL.md`: elegir la opción A (la hija de la Roca), la B (Tywin la saca), la C (Tyrion preso) la D (Cersei vuelve) o la E (Joanna vive: cambia el pasado).
+3. `PUNTO_DE_ENTRADA_CYRRIL.md`: elegir la opción A (la hija de la Roca), la B (Tywin la saca), la C (Tyrion preso), la D (Cersei vuelve) o la E (Joanna vive: cambia el pasado).
 
 ## Material de apoyo
 - `cyrril_lannister_ficha.html`: ficha visual de Cyrril (resumen del canon).

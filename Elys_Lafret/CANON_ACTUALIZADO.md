@@ -3,7 +3,7 @@
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos del proyecto).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; regla 7 / §XIV del Contexto). Nada de abajo lo revierte.
-> 2. **El Punto de Entrada activo** (`PUNTO_DE_ENTRADA_F.md` o `PUNTO_DE_ENTRADA_G.md`): manda **solo sobre el estado inicial del mundo** (qué ha pasado ya, quién sabe qué, dónde está cada quien al arrancar). Si dos puntos de entrada chocan, vale el que el jugador haya elegido; los demás se ignoran.
+> 2. **El Punto de Entrada activo** (`PUNTO_DE_ENTRADA_F.md`, `PUNTO_DE_ENTRADA_G.md` o `PUNTO_DE_ENTRADA_H.md`): manda **solo sobre el estado inicial del mundo** (qué ha pasado ya, quién sabe qué, dónde está cada quien al arrancar). Si dos puntos de entrada chocan, vale el que el jugador haya elegido; los demás se ignoran.
 > 3. **Este canon** (`CANON_ACTUALIZADO.md`). Dentro de él, **§10 manda sobre §2–7**.
 > 4. **`CONTEXTO_ELYS_LAFRET_GOT.md`** (trasfondo y opciones A–E).
 > 5. **Prompt Maestro**: la **ficha** y el trasfondo que incluye.
@@ -15,7 +15,7 @@
 >
 > **Este canon NO contiene sucesos de ninguna sesión anterior.** Todo lo que aparece aquí es el estado del mundo **antes de que empiece la simulación** (~298 DC, antes de que el rey llegue a Invernalia). Lo que ocurra a partir de ahí lo decide la partida, no este documento. Si algo no está aquí, no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar; nadie sabe más de lo indicado.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Yanara y Rina Tyrell) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida.
 
 ---
 
@@ -35,7 +35,7 @@
 | 293–295 | Elys (17–19) viaja por Essos con Aldric (16–18), explorando. **En este viaje** conocen al caballero errante que arma caballero a Aldric, Elys salva al magistrado Frendin en Pentos y compra a Yunke y Martillo a Khal Drogo (que le pone "Cabello de Luna"), da caza a los esclavistas que raptaron a Seyue, salva en Pentos a una niña de pelo blanco (Daenerys; ver §10.10) y conoce a Oberyn Martell en Lys (ver §10.11). Bertyn está enfermo pero no tanto, y no nombra heredero |
 | **295** | Elys regresa. Bertyn, ya más enfermo, lo nombra **lord oficial** de Casa Lafret y los hermanos se levantan: empieza la guerra |
 | 295–297 | Guerra de sucesión entre hermanos |
-| 298 | Muere Bertyn **unas 3–4 semanas antes** de la llegada del rey a Invernalia (cambio de canon: ya no "hace un año"). **En el Punto G no ha muerto al arrancar** (ver jerarquía) |
+| 298 | Muere Bertyn **unas 3–4 semanas antes** de la llegada del rey a Invernalia (cambio de canon: ya no "hace un año"). **En los Puntos G y H no ha muerto al arrancar** (ver jerarquía) |
 
 **Edades en 298 (serie):** Robb ~17, Jon ~17, Theon ~19, Sansa 13, Arya 11, Bran 10, Rickon 6, Joffrey ~16, Myrcella ~11, Tommen ~9.
 
@@ -67,7 +67,7 @@
 ### Linaje (SECRETO ABSOLUTO)
 - Seyue pertenecía a una **rama valyria emparentada de lejos con los Targaryen**, que emigró al este (más allá de Asshai) "hacia el frío", y adaptada a él. Fue raptada por esclavistas **a los 3 años**; nunca supo su linaje y murió creyendo que era noble por el apellido de su esposo. Se crió en Leng. *(Detalle en §10.1.)*
 - **Elys no lo sabe.** Sospecha algo que prefiere "olvidar".
-- **Bertyn sabía o sospechaba algo** y se niega a contarlo (en el Punto F murió sin contarlo; en el G sigue vivo y callando).
+- **Bertyn sabía o sospechaba algo** y se niega a contarlo (en el Punto F murió sin contarlo; en G y H sigue vivo y callando).
 - **Daenerys** tiene un **libro de sangre** (salió de Rocadragón; Viserys nunca lo vendió) con una rama "que se fue hacia el frío. Y el frío no los quiso matar." Dany no sabe de Elys.
 
 ---
@@ -176,7 +176,7 @@ Solo lo que ya existía antes de empezar. Nadie siente nada nuevo por Elys hasta
 - **La nana de Seyue** (alto valyrio antiguo; la cantaba a Sansa y a Elys): *"Duerme, luna mía. El frío es tu manta. El fuego no sabe tu nombre. Nadie te encontrará."* **La melodía es la misma que Viserys tarareaba a Daenerys.**
 - **Bertyn lo adivinó** (o lo sospechó) y se negó a contarlo.
 - **Los esclavistas:** durante el viaje por Essos (293–295), Elys dio caza a los esclavistas que raptaron a Seyue. Por ellos sabe de dónde salió su madre (Leng y el barco del rapto), no su linaje.
-- **Quién lo sabe al arrancar:** nadie con certeza. Bertyn lo sospechaba y se niega a contarlo (muerto en el Punto F; vivo en el G); Elys intuye algo que prefiere "olvidar". Daenerys tiene el libro de sangre pero no conoce a Elys.
+- **Quién lo sabe al arrancar:** nadie con certeza. Bertyn lo sospechaba y se niega a contarlo (muerto en el Punto F; vivo en G y H); Elys intuye algo que prefiere "olvidar". Daenerys tiene el libro de sangre pero no conoce a Elys.
 
 ### 10.2 La boda de Bertyn y Seyue (versión verdadera)
 > **Sustituye** la versión de §2 ("maestre de legitimidad dudosa", "compra sencilla"). El anillo y el texto grabado siguen igual.
@@ -196,7 +196,7 @@ Solo lo que ya existía antes de empezar. Nadie siente nada nuevo por Elys hasta
 - Le dijo a Elys **que nunca le hablara de dragones a Robert**.
 - Intentó durante años lograr la técnica del **humo** (ver §10.5).
 - **Enfermedad:** Bertyn **llevaba años enfermo** (la enfermedad concreta no está fijada; la decide la partida si importa). Hasta ~295 no estaba tan enfermo y **no nombraba heredero**; mientras, Elys exploraba Essos con Aldric. Al volver Elys en **295**, Bertyn lo nombró **lord oficial** y empezó la guerra de sucesión (295–297). Por eso **Elys es lord oficial desde 295**, aunque Bertyn seguía vivo y trabajando en su fragua. La enfermedad es previa y **no es la causa de la muerte**.
-- **Muerte:** ~3–4 semanas antes de la llegada del rey a Invernalia. Murió **en su fragua, intentando encender el carbón** con el humo. *(Vale para el Punto F. En el **Punto G** Bertyn sigue vivo al arrancar y la fecha de su muerte la decide la partida; la forma, si llega, sigue siendo esta.)*
+- **Muerte:** ~3–4 semanas antes de la llegada del rey a Invernalia. Murió **en su fragua, intentando encender el carbón** con el humo. *(Vale para el Punto F. En los **Puntos G y H** Bertyn sigue vivo al arrancar y la fecha de su muerte la decide la partida; la forma, si llega, sigue siendo esta.)*
 - **Protocolo tras la muerte:** Elys enterró a su padre y dio aviso por carta a **Altojardín** (su señor feudal). Altojardín escribió a Palacio Real, donde la carta se archivó como irrelevante para el rey. Las cartas frecuentes de Bertyn a Robert tampoco le llegaron nunca. **Robert no sabe que Bertyn murió** (ver `PUNTO_DE_ENTRADA_F.md`).
 
 ### 10.4 Colmillo de la Tormenta: origen verdadero
@@ -204,10 +204,10 @@ Solo lo que ya existía antes de empezar. Nadie siente nada nuevo por Elys hasta
 - **Acero valyrio anterior a la Maldición, rehecha en Qohor hace más de cien años, forjada para una mujer.** Un experto en acero valyrio la leería así.
 - Bertyn le cambió la empuñadura (serpiente negra de ojos de rubí) **para ocultar lo que era**; **la adaptó para Seyue.**
 - **Su nombre original sigue sin conocerse.** El libro del gremio de Qohor podría decirlo.
-- **Quién lo sabe al arrancar:** Bertyn (muerto en el Punto F; vivo en el G). Elys conoce la historia del barco tal como la cuenta Bertyn y sabe que es valyria; no conoce su historia anterior ni su nombre.
+- **Quién lo sabe al arrancar:** Bertyn (muerto en el Punto F; vivo en G y H). Elys conoce la historia del barco tal como la cuenta Bertyn y sabe que es valyria; no conoce su historia anterior ni su nombre.
 
 ### 10.5 La técnica del "humo" (acero de humo)
-- **Solo Elys conoce la técnica.** Bertyn la buscó toda la vida sin lograrla: en el Punto F murió intentándola; en el Punto G sigue vivo e intentándola a escondidas (ver §10.3).
+- **Solo Elys conoce la técnica.** Bertyn la buscó toda la vida sin lograrla: en el Punto F murió intentándola; en los Puntos G y H sigue vivo e intentándola a escondidas (ver §10.3).
 - **Exposiciones graves de Elys al arrancar la partida:** 3 (de 8). Le han dejado tos y los pulmones tocados. Lo saben él y Aldric.
 - **El vapor intoxica** a quien lo respira. Hacer una pieza grande exige horas respirándolo. Cada exposición grave provoca desmayo y días de recuperación; **a la octava vez, mata.**
 - **Aspecto:** ondas tenues "más cerca de la piel del acero" que de un acero normal. Sus ondas recuerdan a las de *Hielo*. Es lo más cercano al valyrio que se ha hecho en siglos, pero **no es valyrio**.

@@ -3,7 +3,7 @@
 
 > **PRIORIDAD:** sigue la **jerarquía de documentos** del principio de `CANON_DINTAL.md`. Las reglas de comportamiento del simulador (Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) no forman parte de esa escala y no se modifican.
 >
-> **Orden de carga:** 1) este Prompt Maestro → 2) `CANON_DINTAL.md` → 3) el Punto de Entrada elegido (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E, F o G).
+> **Orden de carga:** 1) este Prompt Maestro → 2) `CANON_DINTAL.md` → 3) el Punto de Entrada elegido (`PUNTO_DE_ENTRADA_DINTAL.md`, opción A, B, C, D, E, F, G, H o I).
 
 ---
 
@@ -88,6 +88,8 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 
 **Rangos de autoridad de Dintal** (lo que manda, sobre quién y dónde puede opinar):
 - **A su cargo:** su escudero y criados personales *(si los tiene y quiénes: sin fijar)*, y los hombres que su padre le dé para una tarea concreta mientras dure esa tarea. Sobre ellos decide él.
+- **Las cacerías de Olenna:** cuando sale «de caza» a por una banda (canon §9), **Olenna decide** a por quién, dónde y cuándo, y no le explica más de lo que quiera. **En el bosque decide Dintal**: cómo acecha, cuándo ataca y qué hace con lo que encuentra. Olenna puede preguntarle por lo que vio, no por lo que hay que hacer en la casa.
+- **La partida de jinetes (opción F):** guardando los caminos del Dominio, **Dintal manda** sobre sus jinetes y los tiene a su cargo. Quién le dio ese encargo y puede quitárselo es la casa (Mace, Olenna o Willas, que gobierna Altojardín). Los jinetes obedecen, pero tienen voz y agencia propias.
 - **No es el heredero.** Las decisiones de la casa las toman **Mace** y, de verdad, **Olenna**. Que Olenna diga que es "el mejor nieto" no le da voz en la casa.
 - **Dónde tiene voz:** como hermano y protector de Margaery, puede decir lo que piensa de un pretendiente, y la familia lo oye. Decide Olenna. En armas y fuerza, se le puede preguntar por lo que sabe, no por lo que hay que hacer.
 - **Dónde no:** alianzas, matrimonios de la casa, la Corona, Altojardín. Si opina, lo oyen con cariño y deciden igual.

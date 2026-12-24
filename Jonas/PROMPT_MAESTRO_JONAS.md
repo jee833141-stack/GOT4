@@ -273,7 +273,7 @@ Ejemplo de bloque de estado inicial:
 ---
 ---
 
-# DECLARACIÓN DE CONTROL DEL PJ — JONAS WESTERLING
+# DECLARACIÓN DE CONTROL DEL PJ — JONAS
 
 ---
 

@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara y Rina Tyrell) **no existen** en esta partida. En particular, **Dintal no existe**: aquí el gemelo de Margaery es Vlimir.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Dintal, ni Rina, ni Soren existen**: aquí el gemelo de Margaery es Vlimir, Loras no tiene gemela y Mace no tiene más hijos.
 
 ---
 
@@ -137,10 +137,10 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Vlimir 
 ### 9.2 Quién conoce el cambio (al arrancar)
 | Personaje | Qué sabe |
 |---|---|
-| **Alerie** | Todo. Lo aceptó para salvar al hijo de su hermana y llenar el vacío de su hijo muerto. Por eso Vlimir solo la escucha a ella, aunque él no sepa la razón |
+| **Alerie** | Todo. Teme que Olenna lo sepa, pero tampoco se ha atrevido a preguntárselo. Lo aceptó para salvar al hijo de su hermana y llenar el vacío de su hijo muerto. Por eso Vlimir solo la escucha a ella, aunque él no sepa la razón |
 | **Lord Leyton Hightower** | Todo. Fue quien lo organizó |
 | **Malora** | Que su hijo vive y es "el gemelo de Margaery". Si alguna vez le ha escrito o lo ha visto, *(sin fijar)* |
-| **Olenna** | **Lo sabe o lo sospecha con mucha fuerza** *(grado exacto, sin fijar)*. No lo dice nunca. En parte por eso lo tiene cerca y lo castigó a coser: para atarlo a la casa |
+| **Olenna** | **Lo sospecha casi con certeza, pero nunca lo ha preguntado.** No tiene pruebas ni conoce los detalles, y no lo dice nunca. En parte por eso lo tiene cerca y lo castigó a coser: para atarlo a la casa |
 | **Mace** | **No lo sabe.** Cree que es su hijo. Nota que no se le parece, y eso le molesta sin saber por qué |
 | **Margaery** | **No lo sabe** *(salvo que lo intuya; sin fijar)* |
 | **La comadrona o el maestre que asistió el parto** | *(Sin fijar si siguen vivos, quiénes son y dónde están.)* Son un posible cabo suelto |
@@ -154,7 +154,8 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Vlimir 
 - **Lo que hace Ned:** lo guarda en secreto, como es propio de él. **No se lo ha contado a Catelyn** (Brandon era su prometido, y la herida sigue abierta). Si se lo ha dicho a alguien, *(sin fijar; por defecto, a nadie)*. La carta la tiene él *(dónde la guarda, sin fijar; por defecto, se la lleva consigo si viaja al sur)*.
 - **Consecuencias para la partida:**
   - Si Ned ve a Vlimir de cerca (por ejemplo, en el Torneo de la Mano, opción B), **puede notar el parecido con Brandon**. Sacar la conclusión depende de lo que vea y de lo que averigüe; no es automático.
-  - La carta es un objeto físico: puede perderse, robarse o leerse. **Meñique, Varys o Cersei podrían hacerse con ella** si Ned no la protege, y Meñique conoció la cara de Brandon mejor que nadie.
+  - **Ned quema la carta y el borrador si sospecha que va a caer.** No deja que un secreto así llegue a manos de sus enemigos. Si la partida no lo cambia, lo hace en Desembarco, a solas, antes de que lo detengan, y no se lo cuenta a nadie. Desde entonces no queda prueba escrita en su poder, y lo que sabía muere con él.
+  - Hasta que la queme, la carta es un objeto físico: puede perderse, robarse o leerse. **Meñique, Varys o Cersei podrían hacerse con ella** si Ned no la protege, y Meñique conoció la cara de Brandon mejor que nadie.
   - Si la verdad sale, afecta a los Stark, a los Tyrell (el gemelo de Margaery sería un bastardo cambiado en la cuna) y a los Hightower.
 - **Nada de lo anterior** convierte a Vlimir en heredero de Altojardín ni en caballero: **no es caballero** y no le interesa serlo.
 

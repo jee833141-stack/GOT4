@@ -262,7 +262,7 @@ Ejemplo de bloque de estado inicial:
 ---
 ---
 
-# DECLARACIÓN DE CONTROL DEL PJ — JIAN
+# DECLARACIÓN DE CONTROL DEL PJ — REN SAKATA
 
 ---
 

@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara y Rina Tyrell) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Lanly, ni Lucios, ni Argella existen**: el primogénito de Cersei es Joffrey, unos minutos mayor que su gemelo Steffon, y los hermanos de Robert son Stannis y Renly.
 
 ---
 
@@ -40,7 +40,7 @@ Se usan **edades de la serie**: **Joffrey y Steffon ~16 en 298 DC**. Las fechas 
 | ~296 | **Tywin le manda un maestre de Roca Casterly**, el maestre Arlan, para que le enseñe. Steffon no sabe por qué (ver §9.2) |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
-**Edades en 298:** **Steffon ~16** · Joffrey ~16 (unos minutos mayor) · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Tywin, Barristan, Renly, Stannis: los de la serie.
+**Edades en 298:** **Steffon ~16** · Joffrey ~16 (unos minutos mayor) · Myrcella ~11 · Tommen ~9 · Robert, Cersei, Jaime, Tyrion, Tywin, Barristan, Renly, Stannis: los de la serie.
 
 ---
 

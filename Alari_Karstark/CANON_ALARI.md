@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Lina Frey, Jonas, Gerald, Irya Stark y Renel Flores) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida.
 >
 > **Nota sobre la serie:** la serie apenas muestra a la familia Karstark más allá de lord Rickard. Los hijos (Harrion, Eddard, Torrhen y Alys) siguen los libros cuando la serie no dice nada, y no contradicen nada de lo que sí sale.
 
@@ -42,7 +42,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 | ~294 en adelante | Empieza a pelear con **armadura ligera** y a vendarse todo el cuerpo bajo ella (§6.2) |
 | **298** | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
-**Edades en 298:** **Alari ~16** *(por defecto)* · Harrion ~adulto · Eddard, Torrhen ~veintipico · Alys ~15-17 *(sin fijar)* · lord Rickard ~cincuenta y tantos · Robb ~17 · los demás, los de la serie.
+**Edades en 298:** **Alari ~16** *(por defecto)* · Harrion ~adulto · Eddard, Torrhen ~veintipico · Alys ~18 · lord Rickard ~cincuenta y tantos · Robb ~17 · los demás, los de la serie.
 
 ---
 
@@ -52,6 +52,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Casa:** Karstark de Bastión Kar, vasallos de los Stark, rama antigua de la propia Casa Stark (Karlon Stark, hace mil años). Emblema: **un sol blanco radiante sobre campo negro**. Los Karstark son, de todas las casas del Norte, de las que más se precian de sangre Stark.
 - **Posición:** hijo legítimo de lord Rickard Karstark, **el menor de cinco**. No es el heredero (el heredero es **Harrion**). No tiene tierras ni cargo.
 - **Edad:** ~16 años en 298 DC *(por defecto)*.
+- **Mayoría de edad:** en Poniente se es adulto a los 16. El mundo lo trata como a un hombre hecho: puede ir a la guerra, jurar, heredar y ser juzgado, y su padre puede prometerlo o casarlo por alianza. **Esto no alcanza al contenido sexual**, que exige 18 años cumplidos (Bloque de Contenido Adulto, §V).
 - **Residencia en 298:** Bastión Kar, en el este del Norte.
 - **Apodo:** **"el Sol del Invierno"** en su casa. Fuera, quien lo ve sin espada lo llama cosas peores *(los que se ganen en la partida, los decide la partida)*.
 - **Caballero:** no. En el Norte se jura a los antiguos dioses y la caballería es cosa del sur.
@@ -118,7 +119,7 @@ Las fechas son aproximadas; lo que manda es el orden.
 - **Lo que no paran:** un tajo dado de lleno, una estocada, una maza, una flecha. Las vendas son un remedio, no una armadura.
 
 ### 6.3 Sus dos hojas
-- **Pelea con dos hojas a la vez, una más corta que la otra.** En la imagen de referencia no se aprecia la segunda.
+- **Pelea con dos hojas a la vez, una más corta que la otra.** En la imagen de referencia se ven las dos, cruzadas; para la forma de la corta manda `arma_hoja_corta.png`.
 - **La larga:** sin nombre. Espada de hoja recta y estrecha, guarda en cruz con **anillos de protección para el dedo**.
 - **La corta** (`arma_hoja_corta.png`): **sin nombre**. Espada corta de hoja recta, estrecha y de doble filo que se afila hasta una punta fina. Guarda en cruz de acero oscuro con los brazos rematados en puntas facetadas y una más pequeña hacia la hoja; empuñadura negra envuelta en cuero en espiral, con virola de acero; pomo de acero en forma de punta de diamante.
 - Dos hojas ligeras le van mejor que una pesada: no necesita fuerza para moverlas, y con su lectura del combate una para y la otra hiere.

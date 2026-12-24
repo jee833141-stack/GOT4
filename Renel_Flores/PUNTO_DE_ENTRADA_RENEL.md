@@ -38,7 +38,7 @@
 
 ## OPCIÓN C — "OTRA VEZ BASTIÓN DE TORMENTAS" (299)
 
-**Premisa:** Robert ha muerto. Renly se corona y Mace le da la hueste del Dominio. **El ejército acampa ante Bastión de Tormentas**, donde Stannis llega desde Rocadragón. **Renel vuelve al sitio donde se ganó el nombre**, diecisiete años después, y los mismos señores de la Tormenta que lo conocen están ahora en su bando. Si nada lo cambia, Renly muere a manos de la sombra de Melisandre, como en la serie.
+**Premisa:** Robert ha muerto. Renly se corona y Mace le da la hueste del Dominio. **El ejército acampa ante Bastión de Tormentas**, donde Stannis llega desde Rocadragón. **Renel vuelve al sitio donde se ganó el nombre**, dieciséis años después, y los mismos señores de la Tormenta que lo conocen están ahora en su bando. Si nada lo cambia, Renly muere a manos de la sombra de Melisandre, como en la serie.
 
 | Personaje | Sabe al arrancar |
 |---|---|

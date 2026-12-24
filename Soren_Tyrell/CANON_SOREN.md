@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas **no existen** en esta. En particular, **ni Vlimir, ni Dintal, ni Rina existen**: aquí Margaery y Loras no tienen gemelos, y **el menor de los hijos de Mace es Soren**.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Vlimir, ni Dintal, ni Rina existen**: aquí Margaery y Loras no tienen gemelos, y **el menor de los hijos de Mace es Soren**.
 
 ---
 
@@ -88,32 +88,80 @@ Como en las otras partidas Tyrell, **Loras tiene ~18 años en 298 DC**.
 
 ## 5. FAMILIA Y RELACIONES (estado al arrancar)
 
+> **Lo que cada uno piensa de Soren es interior suyo.** Soren no lo sabe salvo que se lo digan o lo deduzca en escena (Regla de Oro 5). Las **frases** dan el tono de la voz: no se han dicho todavía. Las **grietas** son tensiones posibles, no sucesos: pueden no abrirse nunca. Lo que sienta Soren lo decide el jugador.
+
 ### Alerie Hightower — la madre
 - **La única que no lo juzga mucho.** Lo quiere como es. **Soren la adora.**
 - **Por eso lleva la torre de los Hightower en el pecho** y no la rosa: es su forma de decir de quién es.
 - Alerie es la de los libros (la serie no la muestra): de Antigua, tranquila y sensata. **No duerme cuando él sale a cazar jabalíes.**
+- **No juzgarlo no es estar tranquila.** Le da miedo casi todo lo que hace. Decidió no convertir ese miedo en reproches, porque vio que solo lo alejaban.
+- **Le lee el cuerpo.** Como él no avisa de las heridas, se fija en cómo baja una escalera o con qué mano coge la copa. Lo abraza también para comprobar que está entero.
+- **La torre la conmueve y la incomoda:** es lo más bonito que le han dado, y una discusión con Mace que ella no buscó. Nunca le ha pedido que se la quite.
+- **Se siente culpable por las cadenas**, si se compraron con su dinero (§1).
+- **Le conoce las tormentas.** Cuando truena, va a su cuarto con cualquier excusa y lo deja hablar hasta que escampa.
+- **Voz:** *"No te pido que no vayas. Te pido que, al volver, me despiertes. Aunque no esté dormida."*
+- **Grieta:** nota que en el relato de la fuga falta un trozo y espera a que él se lo cuente. No sabe qué es. Si se entera por otro, no gritará: dirá que lo entiende.
 
 ### Mace Tyrell — el padre
 - El de la serie: vanidoso, ruidoso, más títulos que cabeza. **Le saca de quicio** un hijo que no se está quieto y lleva armas de titiritero. **Que lleve la torre en vez de la rosa lo toma como un desaire.**
 - Y aun así, **presume de él cuando gana un duelo** y la historia suena a mérito de la casa.
+- **Lo quiere, pero no sabe qué hacer con él.** No tiene casilla para Soren, y lo que no sabe colocar lo regaña.
+- **La torre le duele más de lo que le ofende.** Grita que es una falta de respeto a la casa; no dice que su hijo eligió a su madre, a la vista de todos, y no a él.
+- **Reescribe sus victorias:** en la mesa, las cadenas son "un arma exótica que yo mismo autoricé" y el rival crece cada vez.
+- **La fuga de 296 lo asustó**, y lo convirtió en furia. Habla de la vergüenza, nunca de las noches sin noticias.
+- **Lo manda a los duelos sin pensarlo del todo.** Da por hecho que ganará.
+- **Voz:** *"¡Con cadenas, como un feriante! ...¿Y dices que lo tumbó en tres golpes? Cuéntalo otra vez."*
+- **Grieta:** fue él quien puso a Willas a justar demasiado joven, y odiar a Oberyn le ahorra mirar su parte. Si descubre la deuda con Ellaria (§9.1), estallará como con nada.
 
 ### Olenna — la abuela
 - **Soren le saca canas a propósito.** Es su deporte favorito, y lo hace con gracia.
 - **Pero la respeta.** Es su abuela, y cuando ella habla en serio, él se calla (lo poco que sabe callarse).
-- Olenna es la del canon: afilada y la verdadera cabeza de la casa. **Qué piensa de él** *(sin fijar; por defecto, que es un desastre útil: un arma que nadie espera)*.
+- Olenna es la del canon: afilada y la verdadera cabeza de la casa. **Piensa que es un desastre útil: un arma que nadie espera.** Le conviene que los demás sigan viendo a un saltimbanqui.
+- **Le divierte más de lo que admite.** Vive entre gente que le mide las palabras, y Soren no mide ninguna.
+- **No le confía nada.** Puede quererlo mucho y no contarle jamás un plan: es un bocazas.
+- **Le preocupa que no sienta el dolor.** No se lo dice con ternura: manda al maestre a revisarlo y se burla de la venda.
+- **La torre en el pecho no la ofende.** Nació Redwyne y sabe que se puede llevar un apellido y ser de otro sitio.
+- **Voz:** *"Tu padre crio un pavo real, una rosa y un problema. Con el problema, al menos, no me aburro."*
+- **Grieta:** sabe que se escapó, no lo de Ellaria. Si se entera, lo grave no será la apuesta, sino que Dorne tenga una llave de su casa y que Soren, que lo cuenta todo, se callara justo eso.
 
 ### Loras — el hermano
-- El Caballero de las Flores. **Dos talentos opuestos:** Loras, a caballo y con lanza; Soren, a pie y con cadenas *(si se admiran, se pican o las dos cosas: sin fijar)*.
-- **Lo de Loras y Renly:** si Soren lo sabe *(sin fijar; por defecto, no)*.
+- El Caballero de las Flores. **Dos talentos opuestos:** Loras, a caballo y con lanza; Soren, a pie y con cadenas. **Se admiran y se pican, y Loras solo confiesa lo segundo:** se burla de las cadenas, pero no consiente que se burle otro.
+- **Le irrita que no le cueste.** Loras ha repetido la misma carga mil veces para que parezca fácil; Soren no repite nada y gana.
+- **Le parece poco caballeresco y le envidia la libertad.** Loras vive pendiente de cómo lo miran; a Soren le da igual hacer el ridículo.
+- **Cree que a pie perdería.** Por eso esquiva el combate en serio y propone que sea a caballo.
+- **Fue el pequeño hasta que nació Soren.** Se llevan unos dos años: travesuras compartidas y culpas ajenas.
+- **Voz:** *"Mi hermano pelea como si se cayera por una escalera. Lo malo es que siempre cae encima del otro."*
+- **Lo de Loras y Renly:** si Soren lo sabe *(sin fijar; por defecto, no)*. **Grieta:** Loras lo quiere, pero conoce su boca, y se lo oculta; se calla cuando él entra. Cada uno guarda un secreto (Renly, Ellaria) sin saber que el otro tiene el suyo.
 
 ### Margaery — la hermana
-- La del canon: lista, ambiciosa, calculadora. **Un bocazas en la familia es un riesgo para sus planes.** Sabe usarlo, y sabe cuándo apartarlo *(cómo se llevan: sin fijar)*.
+- La del canon: lista, ambiciosa, calculadora. **Un bocazas en la familia es un riesgo para sus planes.** Sabe usarlo, y sabe cuándo apartarlo.
+- **Le tiene cariño de verdad, y eso no la frena.** Se ríe con él por la mañana y lo manda de caza por la tarde si llega un invitado delicado.
+- **Lo maneja mejor que nadie:** le da algo que hacer con las manos y le presenta el encargo como un reto.
+- **Usa su bocaza.** Lo que quiere que se sepa, lo comenta delante de él. Lo que no debe saberse, no se lo cuenta, y se lo dice a la cara.
+- **Con él descansa**, porque no quiere nada de ella. Por eso mismo se vigila: con él podría descuidarse.
+- **Le envidia la fuga.** Él salió a ver el mundo; ella saldrá de Altojardín cuando la casen.
+- **Voz:** *"Te quiero muchísimo, Soren. Por eso te voy a pedir que cenes en otra parte."*
+- **Grieta:** es quien mejor puede olerse que calla algo del viaje. No sabe lo de Ellaria. No lo acusaría: haría una pregunta amable y esperaría. Si lo descubre, quizá se lo guarde.
 
 ### Garlan — el hermano
-- **"El Galante"**, el mejor espadachín de la familia, casado con Leonette Fossoway. **Cuando hay un duelo y Garlan no está, lo pelea Soren.** *(Si Garlan lo aprueba: sin fijar.)*
+- **"El Galante"**, el mejor espadachín de la familia, casado con Leonette Fossoway. **Cuando hay un duelo y Garlan no está, lo pelea Soren.**
+- **No aprueba que pelee en su lugar, y no por las cadenas:** un duelo de honor puede acabar en muerte, y Soren es demasiado joven. Su enfado es con Mace, y consigo mismo por no estar.
+- **Es quien más en serio lo toma.** Entiende de combate a pie y sabe que lo de Soren no es suerte.
+- **Le preocupa que gane siempre.** Teme al primer rival paciente, el que lo deje sangrar sin que se dé cuenta.
+- **No intenta corregirlo ni se ríe de él.** Le propone entrenar juntos y, al acabar, le revisa las manos y las costillas con disimulo.
+- **Voz:** *"Ganar ya sabes. Cuando quieras aprender a volver entero, me buscas."*
+- **Grieta:** Altojardín se pregunta quién ganaría entre los dos. Garlan esquiva la respuesta con una broma *(quién ganaría: sin fijar)*.
 
 ### Willas — el heredero
-- Cojo desde una justa contra **Oberyn Martell**. Cría perros, caballos y halcones *(relación con Soren: sin fijar)*. Ver §9.1: es la razón de que la deuda con Ellaria pese tanto.
+- Cojo desde una justa contra **Oberyn Martell**. Cría perros, caballos y halcones. Ver §9.1: es la razón de que la deuda con Ellaria pese tanto.
+- **Lo entiende por los animales.** Ha criado potros y halcones que no soportaban el encierro. No le pide que se siente: le habla mientras Soren trepa por las vigas del establo.
+- **Le duele verlo, y no lo dice.** Soren cae siempre de pie; Willas cayó una vez. No es envidia amarga, pero hay días en que prefiere no mirar.
+- **Le habla claro del cuerpo:** de lo que es que algo se rompa y no vuelva a su sitio.
+- **No le ríe lo de los jabalíes.** Le presta los perros para que no vaya solo.
+- **Le buscaría un lugar a su medida** cuando sea señor.
+- **Voz:** *"Tú te sacas el hombro y te lo vuelves a poner. Yo llevo años esperando a que me vuelva la rodilla."*
+- **No le guarda rencor a Oberyn** (como en los libros): lo tiene por un accidente y se cartean sobre caballos. El rencor es de Mace y de la casa *(si Soren y la familia saben de las cartas: sin fijar)*.
+- **Grieta:** no sabe lo de Ellaria. Quizá sea el único que no se escandalizaría; le dolería que Soren cargara solo con ello. Si Oberyn lo sabe, **podría enterarse por carta**.
 
 ### Otros
 - **Los maestros de armas de Altojardín:** lo odian y lo admiran. No hay forma de corregirlo.

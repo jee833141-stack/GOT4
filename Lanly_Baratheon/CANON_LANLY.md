@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara y Rina Tyrell) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Steffon, ni Lucios, ni Argella existen**: Joffrey no tiene gemelo y los hermanos de Robert son Stannis y Renly.
 
 ---
 
@@ -32,17 +32,17 @@ La serie adelanta las edades respecto a los libros y no da fechas exactas. Aquí
 | Momento | Evento |
 |---|---|
 | Fin de la Rebelión | **Boda de Robert y Cersei.** Ella intenta quererlo; él aún llora a Lyanna |
-| ~1 año después (~281) | **Nace Lanly**, primogénito. Moreno como su padre. Robb Stark, nacido durante la guerra, es unos meses mayor |
+| Poco después de la boda | **Nace Lanly**, primogénito. Moreno como su padre. Robb Stark, nacido durante la guerra, es unos meses mayor *(con las edades de la serie las fechas se comprimen: el año exacto no importa, solo el orden)* |
 | Primeros meses | **La fiebre.** El bebé enferma y todos lo dan por muerto. Cersei no se separa de él *(cuánto tiempo y quién lo atendió, sin fijar)*. **Sobrevive.** Robert lo celebra como una victoria |
 | Después | El matrimonio se rompe: Robert llama a Cersei por el nombre de Lyanna; Cersei vuelve a Jaime |
-| ~282 | Nace **Joffrey** (hijo de Jaime; ver §9) |
+| ~1 año después | Nace **Joffrey** (hijo de Jaime; ver §9) |
 | Más tarde | Nacen **Myrcella** y **Tommen** (también de Jaime) |
 | Infancia | Robert caza con Lanly desde que el niño se sostiene en un caballo. Lanly aprende el martillo con los maestros de armas y con su padre |
 | Desde pequeño | Lanly se convierte en **el único freno de Joffrey**. Robert lo ignora; Cersei lo consiente; Lanly le para los pies |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 | D−40 (víspera del viaje al Norte) | **Robert le regala el martillo y la armadura del Tridente** (ver §6.1). En la opción B todavía no ha ocurrido |
 
-**Edades en 298:** **Lanly ~17** · Joffrey ~16 · Myrcella ~13 · Tommen ~10 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17-18 (unos meses mayor que Lanly: nació durante la Rebelión; Lanly, después de la boda).
+**Edades en 298:** **Lanly ~17** · Joffrey ~16 · Myrcella ~11 · Tommen ~9 · Robert, Cersei, Jaime, Tyrion, Renly, Stannis: los de la serie · Robb Stark ~17-18 (unos meses mayor que Lanly: nació durante la Rebelión; Lanly, después de la boda).
 
 ---
 

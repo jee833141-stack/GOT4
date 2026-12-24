@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas **no existen** en esta. En particular, **ni Wiken ni Irya existen**: aquí Robb y Arya no tienen gemelos, y **entre Robb y Sansa está Calder**.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Wiken, ni Irya, ni Cassia existen**: aquí Robb y Arya no tienen gemelos, Jon no tiene gemela y **entre Robb y Sansa está Calder**.
 
 ---
 
@@ -126,7 +126,7 @@ En la serie, después de Robb viene Sansa. **En esta partida hay uno en medio: C
 ## 9. VERDADES OCULTAS (manda sobre §2–8)
 
 ### 9.1 Las fugas
-- Calder **ha intentado escaparse de casa **diez veces** para explorar el mundo.
+- Calder **ha intentado escaparse de casa diez veces** para explorar el mundo.
 - **Todas han fallado**: lo encontraron, lo trajeron de vuelta o tuvo que volver solo.
 - **La primera fuga fue en 296**, a **Puerto Blanco**. Allí **robó los garfios de un barco**. **Él jura que los pagó**, y lo sigue jurando. *(Quién se lo cree, y si alguien del barco lo recuerda: sin fijar.)*
 - **Por cada intento ha grabado una marca en las hojas de los garfios**: diez en total.
