@@ -2,7 +2,7 @@
 
 Partida propia de **Nora Lannister**, único personaje jugador.
 
-**Nora Lannister**, ~25 años en 298 DC, **la gemela de Tyrion**, nacida primero y **muda de nacimiento**. Tiene un cuerpo perfecto: agilidad, velocidad, potencia en carrera, flexibilidad y resistencia, y encima un talento que muchos envidian. **Tyrion habla por los dos**; ella escribe o habla con él por señas. Desde los catorce años es **el músculo de los dos** en cada aventura. Un ojo verde y otro naranja, armadura ligera y un yelmo con cara de león.
+**Nora Lannister**, ~25 años en 298 DC, **la gemela de Tyrion**, nacida primero y **muda de nacimiento**. Tiene un cuerpo perfecto: agilidad, velocidad, potencia en carrera, flexibilidad y resistencia, y encima un talento que muchos envidian. **Tyrion habla por los dos**; ella escribe o habla con él por señas. Desde los catorce años es **el músculo de los dos** en cada aventura. Nadie le enseñó a pelear: aprendió mirando y practicó el resto sola. Un ojo verde y otro naranja, armadura ligera y un yelmo con cara de león.
 
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_NORA.md`: las reglas del simulador, la Declaración de Control del PJ y cómo se juega la voz de Nora.

@@ -1,5 +1,5 @@
 # CANON — NORA LANNISTER
-**Versión 1.0 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
+**Versión 1.1 · Canon base para iniciar la partida desde cero · Canon de la SERIE (HBO) · Partida independiente**
 
 > **JERARQUÍA DE DOCUMENTOS (vale para todos los archivos de esta carpeta).** Cuando dos fuentes se contradicen, gana la de arriba:
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
@@ -34,10 +34,12 @@ Las fechas son aproximadas; lo que manda es el orden.
 | 273 | En Roca Casterly nacen **Nora** (primero) y **Tyrion** (justo después). **Joanna muere en el parto.** |
 | Infancia | Nora no balbucea ni habla: **es muda de nacimiento**. Aprende a leer y a escribir. Con Tyrion habla **por señas** |
 | Infancia | Se ve pronto lo otro: corre, salta, trepa y aguanta como ningún otro niño de la Roca |
-| *(sin fijar)* | **Aprende a pelear** *(quién le enseñó y con permiso de quién: sin fijar)* |
+| Infancia en adelante | **Aprende a pelear sin maestro.** Mira a los que saben y **practica el resto sola** (§6) |
 | 287 | **Catorce años. Primera aventura de los dos.** Desde ese día, Nora es **el músculo** *(qué aventura fue: sin fijar; se puede jugar en la opción E)* |
 | 287–298 | **Once años de aventuras juntos** *(cuáles: sin fijar)* |
-| ~289 | Tyrion, con dieciséis años, se casa con **Tysha**, y Tywin deshace el matrimonio, como en la serie. **Dónde estaba Nora: ver §10.2** |
+| ~289 | Dieciséis años. Tyrion se casa con **Tysha** y Tywin deshace el matrimonio, como en la serie. **A Nora la obligan a verlo** (§10.2) |
+| Después *(cuánto tardó: sin fijar)* | **Nora busca a los soldados, uno por uno, y les rompe los dientes a todos** (§10.2) |
+| ~293 | Veinte años. **Lo que solo saben Nora y Tyrion** (§10.6) |
 | 298 | Muere Jon Arryn. Robert viaja al Norte con la corte. **Empieza la simulación** (según el Punto de Entrada) |
 
 **Edades en 298:** **Nora ~25** · Tyrion ~25 (unos minutos menor) · Cersei y Jaime ~32 · Tywin, Kevan, Robert: los de la serie.
@@ -117,6 +119,9 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 
 - **La espada:** hoja ancha y recta, de una mano, con la **guarda en media luna** y el pomo ovalado de acero. *(Nombre, quién la forjó y si es especial: sin fijar; por defecto, buen acero de Lannisport, no valyrio.)*
 - **La segunda hoja:** más corta, en una vaina marrón a la cadera derecha, con la guarda ancha y clara.
+- **Aprendió mirando.** Nunca tuvo maestro de armas. Se fijaba en los que sabían *(en quiénes: sin fijar; por defecto, los hombres de la Roca en el patio, y Jaime cuando estaba)* y luego, **sola**, repetía lo que había visto y se inventaba lo que faltaba.
+- **Lo que le da:** pelea como nadie. No hay escuela que reconocer ni golpe que se vea venir, y quien ha entrenado toda la vida contra caballeros no sabe qué hacer con ella.
+- **Lo que le falta** *(por defecto)*: lo que no se aprende sola. Pelear en formación, justar y cubrir a alguien que no sea Tyrion.
 - **Cómo pelea:** ligera, rápida y sin pausa. **En silencio**: ni un grito, ni un jadeo, ni un aviso. A sus rivales los descoloca.
 - **Experiencia real:** once años sacando a los dos de los líos en que los mete la lengua de Tyrion: tabernas, caminos, deudas de juego, bandidos. *(Si ha matado: sin fijar; por defecto, sí.)* **Nunca ha estado en una batalla campal** *(por defecto)*.
 - **Letras:** lee y escribe bien. *(Si le gustan los libros tanto como a Tyrion: sin fijar.)*
@@ -127,10 +132,12 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - **Es la relación central de su vida.** Él es la voz; ella, el músculo. Se entienden con una mirada.
 - **Desde los catorce, cada aventura ha sido de los dos.** Él los mete y los saca hablando; cuando hablar no basta, los saca ella.
 - **Tyrion es el de la serie:** ingenioso, cínico, bebedor, generoso con quien sufre y herido por su padre. Quiere a Nora y también **la mete en líos sin pedirle permiso**.
+- **Se guardan el uno al otro lo peor que les ha pasado.** Lo de Tysha lo vivieron juntos. Lo de Nora a los veinte solo lo sabe él (§10.6).
 - *(Quién cuida de quién, y qué se echan en cara: sin fijar.)*
 
 ### Tywin Lannister — el padre
 - *(Qué siente por ella: sin fijar.)* **Por defecto:** la trata con la misma frialdad que a Tyrion, **sin el mismo odio**. A él le culpa de la muerte de Joanna; a ella le reprocha que no sirva para una boda.
+- **Es el hombre que la obligó a mirar** (§10.2). *(Si alguna vez han vuelto a hablar de ello: sin fijar.)*
 - **No la esconde**, y tampoco presume de ella. Le molesta que una hija suya vaya armada, y sabe que mientras esté con Tyrion no tiene que pagar otra escolta.
 
 ### Cersei Lannister — la hermana mayor
@@ -163,6 +170,10 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 | Lo que significan sus señas | **Tyrion.** Los demás ven moverse unas manos |
 | Que pelea | La gente de la Roca y de Lannisport. En la corte se toma medio a broma |
 | **Lo buena que es** | Tyrion. *(Jaime: sin fijar.)* Y los que la han tenido enfrente |
+| Que nadie le enseñó a pelear | Tyrion. En la Roca, quien la haya visto practicar sola |
+| **Lo de Tysha, y que Nora lo vio** | Tywin, Tyrion, Jaime *(que Nora estaba: por defecto, sí)* y los soldados que estuvieron |
+| **Quién les rompió los dientes** | Cada uno de ellos. *(Tyrion y Tywin: sin fijar.)* |
+| **Lo que pasó cuando tenía veinte años** | **Solo Nora y Tyrion** (§10.6) |
 | Lo que han hecho los dos en once años | Ellos dos. Tywin, lo que haya tenido que pagar |
 
 ## 10. VERDADES OCULTAS (manda sobre §2–9)
@@ -173,8 +184,14 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - **Ni Nora ni Tyrion saben que los acusan** hasta que Catelyn lo dice en voz alta (opciones B y C).
 
 ### 10.2 Tysha
-- Tyrion tenía dieciséis años, y desde los catorce Nora estaba en todas. **¿Dónde estaba esa vez?** *(Sin fijar.)*
-- **Es el mayor hueco de la historia de los dos.** El simulador **no lo rellena ni lo saca a relucir** hasta que el jugador lo decida: si estuvo, si llegó tarde, si se la llevaron lejos o si nunca lo han hablado.
+- **Lo que pasó (~289), como en la serie:** Tyrion, con dieciséis años, se casó con una muchacha llamada Tysha. Tywin deshizo el matrimonio y **se la entregó a sus soldados**. A Tyrion lo obligó a verlo.
+- **A Nora también.** Tenía los mismos dieciséis años. Le dijeron que mirara bien, porque **eso es lo que le puede pasar a una mujer**. *(Quién lo dijo: sin fijar; por defecto, Tywin.)*
+- **Después, Nora buscó a los soldados.** A todos, uno por uno. **Y a cada uno le rompió los dientes.** No falta ninguno.
+- *(Cuántos eran, cuánto tardó, cómo los encontró y si lo hizo a cara descubierta: sin fijar.)*
+- **Los que siguen vivos la recuerdan.** Son hombres de los Lannister: puede haber alguno en la guardia de la Roca, en una escolta o en una taberna, con la boca hundida. *(Por defecto, ninguno ha dicho quién fue: tendría que contar por qué.)*
+- *(Si Tyrion sabe lo que hizo ella después, y si Tywin ató cabos: sin fijar.)*
+- **Quién era Tysha:** los dos creen lo que le contaron a Tyrion, que era una prostituta pagada por Jaime. *(En los libros eso es mentira. La serie no lo desmiente nunca. Aquí, sin fijar.)*
+- **Cómo se trata:** es un hecho del pasado, con peso y con consecuencias. **Se nombra; no se narra.** El simulador no lo describe ni en recuerdos ni en sueños. Tampoco le dice al jugador qué siente Nora al recordarlo.
 
 ### 10.3 Los hijos de Cersei
 - **Joffrey, Myrcella y Tommen son hijos de Jaime**, como en la serie. Tyrion lo sospecha. *(Nora: sin fijar; por defecto, lo mismo que Tyrion.)*
@@ -187,7 +204,12 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - *(Sin fijar.)* **Por defecto, nació así** y no significa nada. Hay criadas que hacen la señal de los Siete al verla, y alguna septa que ha dicho algo. **No le da ningún poder.**
 
 ### 10.6 El secreto de Nora
-- *(Sin fijar, si lo tiene.)* **El simulador no inventa uno.**
+- **A los veinte años (~293), Nora se quedó embarazada y abortó. La ayudó Tyrion.**
+- **Solo lo saben ellos dos.** Ni Tywin, ni Cersei, ni Jaime, ni ningún maestre *(si alguien les consiguió el remedio, y quién: sin fijar; por defecto, lo buscó Tyrion lejos de la Roca y sin dar nombres)*.
+- *(Quién era el padre, si llegó a saberlo, por qué lo decidió y qué significa hoy para ella: sin fijar. Lo decide el jugador.)*
+- **Lo que está en juego si se supiera:** para una hija de Tywin Lannister, su boda, su nombre y el poco sitio que tiene. Para Tyrion, haber ayudado. En manos de Cersei, Meñique o Varys es un arma contra los dos.
+- **Tyrion no lo usa ni lo cuenta.** Ni borracho, ni en broma, ni enfadado. Es de las pocas cosas con las que no hace chistes.
+- **El simulador no lo saca** si no lo saca el jugador o si nadie ha dado con ello por un camino creíble (Regla de Oro 9). No lo juzga, y no inventa al padre.
 
 ### 10.7 Lo que viene si nada lo cambia (serie)
 - **298:** Tyrion viaja al Muro. A la vuelta, Catelyn lo prende en una posada y lo lleva al Nido de Águilas. Sale libre por un **juicio por combate**. Tywin lo pone en vanguardia en la batalla del Forca Verde.

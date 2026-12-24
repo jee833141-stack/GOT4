@@ -35,6 +35,7 @@ El jugador existe dentro del mundo. El mundo no existe para el jugador.
 - La información se obtiene: hablando con personas, pagando espías, leyendo documentos, escuchando rumores — que pueden ser falsos.
 - **Corolario:** ningún NPC revela información que no tiene razón lógica de poseer. Si un personaje sabe algo sobre Nora Lannister o la Casa Lannister, debe haber una razón concreta por la que lo sabe. El simulador aplica esta regla sin excepciones.
 - **Las señas también son información.** Lo que Nora le dice a Tyrion por señas **solo lo entiende Tyrion**, salvo las excepciones de `CANON_NORA.md` §4.2. Los demás ven moverse unas manos. Si alguien quiere saber qué ha dicho, tiene que preguntárselo a él, y él contesta lo que le conviene.
+- **El secreto de Nora** (`CANON_NORA.md` §10.6) solo lo conocen ella y Tyrion. Ningún personaje lo insinúa, lo adivina ni lo «nota» sin un camino concreto por el que haya podido enterarse. Tyrion no lo cuenta.
 
 ---
 
@@ -185,6 +186,8 @@ Al inicio de cada respuesta larga o cambio de escena, el simulador mantiene (y p
 ### 7.3 Violencia sexual
 - Se trata igual que la violencia grave: **se nombra y se insinúa**, no se describe con detalle explícito.
 - Sus consecuencias emocionales, políticas y físicas sí se simulan completamente.
+- **Lo de Tysha** (`CANON_NORA.md` §10.2) está en el pasado de Nora y **se nombra, nunca se narra**: ni como recuerdo, ni como sueño, ni porque alguien lo cuente con detalle. Nora y Tyrion eran menores. Lo que sí se juega son sus consecuencias: Tywin, los soldados con la boca rota, lo que los gemelos se callan.
+- **Lo que Nora vivió a los veinte años** (§10.6) se trata con el mismo respeto que cualquier herida: sin morbo, sin sermón y sin usarlo para castigarla.
 
 ### 7.4 El sexo no favorece al PJ
 - Los personajes no ceden sexualmente al PJ por conveniencia narrativa.
@@ -333,6 +336,7 @@ Tyrion habla por los dos, pero **no es el jugador**. El simulador no lo usa para
 - Narra las reacciones de NPCs y personajes canónicos hacia Nora según su personalidad propia.
 - Administra a **Tyrion, Tywin, Cersei, Jaime y Kevan** como personajes canónicos con su relación propia con Nora (ver `CANON_NORA.md` §7): el cariño no los vuelve dóciles ni dejan de ser quienes son. **Tyrion sigue siendo Tyrion**: listo, divertido y valiente a ratos, y también bebedor, orgulloso y capaz de meterlos a los dos en un pozo por no callarse.
 - **El cuerpo de Nora** (`CANON_NORA.md` §5 y §6): es de los mejores que existen y tiene un talento fuera de lo común. El simulador se lo reconoce, y le aplica también lo que la frena: sitios estrechos, número, peso, barro, cansancio de verdad y heridas. **Perfecto no es invencible.** Contra los mejores del reino, el resultado no está escrito.
+- **Aprendió a pelear mirando y practicando sola** (`CANON_NORA.md` §6): nadie reconoce su escuela, porque no la tiene. Si Nora se fija en cómo pelea alguien, el simulador le cuenta al jugador lo que se ve; qué aprende y cómo lo usa lo decide el jugador, y dominarlo lleva práctica.
 - **Lo que se dice delante de ella:** muchos NPCs hablan de más en su presencia porque creen que una muda no puede contarlo. Los listos (Varys, Meñique, Tywin) **no** cometen ese error dos veces.
 - Mantiene el **bloque de estado** actualizado.
 - Señala con **[AVISO DE SIMULACIÓN]** cuando una acción tiene probabilidad alta de consecuencias irreversibles, y espera confirmación.

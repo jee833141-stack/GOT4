@@ -1,5 +1,5 @@
 # PUNTOS DE ENTRADA — NORA LANNISTER
-**Compatible con `CANON_NORA.md` v1.0 y `PROMPT_MAESTRO_NORA.md`**
+**Compatible con `CANON_NORA.md` v1.1 y `PROMPT_MAESTRO_NORA.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
 
@@ -91,7 +91,7 @@
 | **Jaime** | Está en la capital: es de la Guardia Real |
 | **Tywin** | Nada. Todavía |
 
-**Notas:** la armadura, la espada y el yelmo de las imágenes **vienen después**. *(Qué lleva Nora encima ese día y qué ha aprendido ya: lo decide el jugador antes de empezar.)*
+**Notas:** la armadura, la espada y el yelmo de las imágenes **vienen después**. Lo que sabe de pelear lo ha aprendido **mirando y practicando sola**. *(Qué lleva encima ese día: lo decide el jugador antes de empezar.)* Lo de Tysha y lo de sus veinte años **no ha pasado todavía**.
 
 **Escena de apertura sugerida:** el callejón de detrás de la feria, con olor a pescado y a miel quemada. Tres hombres cierran la salida. Tyrion sigue hablando, cada vez más deprisa, y Nora ve que esta vez no va a bastar.
 
@@ -103,7 +103,8 @@
 - **Lo que Tyrion dice por los dos es cosa de Tyrion.** Nunca fija lo que Nora piensa o quiere (canon §4.3).
 - En las opciones B, C y D, los sucesos de la serie hasta la apertura **ya han ocurrido**, salvo lo que el jugador fije antes de empezar.
 - En la opción E, los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
-- **Tysha (canon §10.2) no aparece** hasta que el jugador decida qué pasó.
+- **En A, B, C y D, lo de Tysha y el secreto de Nora ya han pasado** (canon §10.2 y §10.6). Son parte de quién es, no escenas: el simulador no los saca por su cuenta y nunca narra lo de Tysha.
+- **En la opción E, si la partida llega hasta Tysha (~289)** y nada lo ha cambiado, lo que hicieron los soldados **queda fuera de escena**: se sabe que ha ocurrido y la partida sigue con lo que viene después. Nora y Tyrion son menores.
 - Los viajes duran lo que duran (Regla de Oro 9): de Desembarco a Invernalia, un mes largo con la comitiva real.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).
 
