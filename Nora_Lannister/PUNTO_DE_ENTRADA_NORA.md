@@ -99,7 +99,7 @@
 
 ## OPCIÓN F — "JOANNA VIVE" (Roca Casterly, 298, ~D−45)
 
-> **Esta opción cambia el pasado de Nora y de su familia.** Sustituye en el canon todo lo que depende de la muerte de Joanna: §0, §1 (273, ~289 y lo que viene después), §2 (Padres), §4.2 (quién entiende las señas), §7 (Tywin, Cersei), §9 y §10.2. El resto del canon sigue valiendo.
+> **Esta opción cambia el pasado de Nora y de su familia.** Sustituye en el canon todo lo que depende de la muerte de Joanna y de lo que Tywin hizo con Tysha: §0, §1 (273, ~289 y los soldados), §2 (Padres), §4.2 (quién entiende las señas), §7 (Tywin, Cersei y lo que se dice de Tysha en Tyrion), §9 (las filas de las señas, de Tysha y de los soldados) y §10.2 entero. El resto del canon sigue valiendo, **incluido el secreto de los veinte años (§10.6)**.
 
 **Trasfondo** *(el jugador puede cambiar cualquier punto antes de empezar)*:
 - **273:** Joanna da a luz a **Nora y a Tyrion** y **sobrevive**, pero el parto la deja **sin poder tener más hijos** y con la salud más frágil que antes. En 298 tiene unos cincuenta años.
@@ -112,14 +112,13 @@
 - **Cersei y Jaime:** Joanna los pilló de niños y los separó. **No sirvió de nada**: lo suyo siguió a escondidas. Joanna **lo sospecha** y no tiene pruebas. Los hijos de Cersei son de Jaime, como en la serie.
 - **El secreto de Nora a los veinte años** (canon §10.6) **sigue siendo verdad y siguen sabiéndolo solo dos** *(por defecto)*. Aquí pesa de otra manera: se lo oculta a una madre que la entiende.
 
-**Tysha: el jugador elige antes de empezar.** Es lo que más cambia a Nora.
+**Tysha (~289): Joanna lo paró.** Es lo que más cambia a Nora.
+- Tyrion, con dieciséis años, se casó con Tysha, y Tywin deshizo el matrimonio. Iba a hacer algo peor. **Joanna se plantó delante de su marido y no hubo soldados.** La muchacha salió de la Roca viva, con dinero y sin nombre *(adónde fue, y quién era de verdad: sin fijar)*.
+- **Tyrion perdió a su mujer; no lo perdió todo.**
+- **A Nora nadie la obligó a mirar.** No vio nada, no buscó a ningún soldado y no le ha roto los dientes a nadie. Pelea por talento y por su hermano, no por lo que aprendió ese día. **Sabe que su padre fue capaz de pensarlo.**
+- **El simulador no le pone una herida que aquí no tiene:** ni recuerdos de aquello, ni hombres con la boca rota, ni un silencio de Tywin sobre algo que no pasó.
 
-| Versión | Qué pasó | Quién es Nora hoy |
-|---|---|---|
-| **1. Joanna lo paró** *(por defecto)* | Tyrion se casó con Tysha y Tywin deshizo el matrimonio. **No hubo soldados.** Joanna se plantó delante de su marido y la muchacha salió de la Roca viva, con dinero y sin nombre. Tyrion perdió a su mujer; no lo perdió todo | **Nora no vio nada y no le ha roto los dientes a nadie.** Pelea por talento y por su hermano, no por lo que aprendió ese día. Sabe que su padre fue capaz de pensarlo |
-| **2. Ocurrió a espaldas de Joanna** | Joanna estaba de viaje. Tywin hizo lo de la serie, y **vale el canon §10.2 entero**: a Nora la obligaron a mirar, y después les rompió los dientes a los soldados | La Nora de las otras opciones, con una diferencia: **su madre lo descubrió tarde.** Desde entonces hay una puerta cerrada entre Joanna y Tywin, y Joanna no se perdona no haber estado |
-
-**Premisa:** Jon Arryn ha muerto y el rey va hacia el Norte. **Los gemelos salen mañana de la Roca** para unirse a la comitiva: Tyrion quiere ver el Muro. Esta noche, **Joanna llama a Nora a solas**. Lleva años sospechando de Cersei y de Jaime, y ya no se fía de su salud ni de las cartas. Le pide que mire. Nora oye todo, nadie se calla delante de ella y no va a gritarlo por accidente. **Y le pide otra cosa: que no se lo cuente a Tyrion.**
+**Premisa:** Jon Arryn ha muerto y el rey prepara el viaje al Norte. **Los gemelos salen mañana de la Roca** para unirse a la comitiva por el camino: Tyrion quiere ver el Muro. Esta noche, **Joanna llama a Nora a solas**. Lleva años sospechando de Cersei y de Jaime, y ya no se fía de su salud ni de las cartas. Le pide que mire. Nora oye todo, nadie se calla delante de ella y no va a gritarlo por accidente. **Y le pide otra cosa: que no se lo cuente a Tyrion.**
 
 | Personaje | Sabe al arrancar |
 |---|---|
@@ -138,10 +137,10 @@
 - **Nora no habla en ninguna opción**, y el simulador no escribe lo que dice: lo escribe el jugador, por señas, en papel o con un gesto (canon §4).
 - **Lo que Tyrion dice por los dos es cosa de Tyrion.** Nunca fija lo que Nora piensa o quiere (canon §4.3).
 - En las opciones B, C y D, los sucesos de la serie hasta la apertura **ya han ocurrido**, salvo lo que el jugador fije antes de empezar.
-- **En la opción F**, Joanna está viva y es un personaje que el simulador administra con su carácter: firme, lista y la única que suaviza a Tywin. Todo lo que cambia su presencia se proyecta con lógica (Regla de Oro 7). Si el jugador elige la versión 2 de Tysha, tampoco se narra.
+- **En la opción F**, Joanna está viva y es un personaje que el simulador administra con su carácter: firme, lista y la única que suaviza a Tywin. Todo lo que cambia su presencia se proyecta con lógica (Regla de Oro 7).
 - **En la opción F nadie decide por Nora** si acepta el encargo de su madre, si se lo cuenta a Tyrion o qué hace con lo que vea.
 - En la opción E, los sucesos de la serie llegan después, cuando les toque, salvo que la partida los altere.
-- **En A, B, C y D, lo de Tysha y el secreto de Nora ya han pasado** (canon §10.2 y §10.6). Son parte de quién es, no escenas: el simulador no los saca por su cuenta y nunca narra lo de Tysha.
+- **En A, B, C y D, lo de Tysha y el secreto de Nora ya han pasado** (canon §10.2 y §10.6). **En F, el secreto sí; de lo de Tysha, solo la boda y que Tywin la deshizo.** Son parte de quién es, no escenas: el simulador no los saca por su cuenta y nunca narra lo de Tysha.
 - **En la opción E, si la partida llega hasta Tysha (~289)** y nada lo ha cambiado, lo que hicieron los soldados **queda fuera de escena**: se sabe que ha ocurrido y la partida sigue con lo que viene después. Nora y Tyrion son menores.
 - Los viajes duran lo que duran (Regla de Oro 9): de Desembarco a Invernalia, un mes largo con la comitiva real.
 - Los sucesos de la serie **ocurren si nada los cambia**. Si la partida los altera, el canon se ramifica (Regla de Oro 7).

@@ -23,7 +23,7 @@ En la serie, Joanna Lannister muere al dar a luz a Tyrion. **En esta partida da 
 
 Cada uno nació con lo que le falta al otro. **Tyrion habla por los dos. Nora pelea por los dos.** Así llevan desde los catorce años.
 
-> **Si se juega la opción F («Joanna vive»)**, el punto de entrada cambia este pasado: Joanna sobrevive al parto. Allí se dice qué partes de este canon quedan sustituidas.
+> **Si se juega la opción F («Joanna vive»)**, el punto de entrada cambia este pasado: Joanna sobrevive al parto y **lo que Tywin hizo con Tysha (§10.2) no llega a ocurrir**. Allí se dice qué partes de este canon quedan sustituidas.
 
 ---
 
@@ -186,6 +186,8 @@ Nació con un cuerpo como el que casi nadie tiene, y encima con **un talento que
 - **Ni Nora ni Tyrion saben que los acusan** hasta que Catelyn lo dice en voz alta (opciones B y C).
 
 ### 10.2 Tysha
+> **En la opción F esta sección no vale:** hubo boda y Tywin la deshizo, pero Joanna paró lo demás. Manda lo que dice el punto de entrada.
+
 - **Lo que pasó (~289), como en la serie:** Tyrion, con dieciséis años, se casó con una muchacha llamada Tysha. Tywin deshizo el matrimonio y **se la entregó a sus soldados**. A Tyrion lo obligó a verlo.
 - **A Nora también.** Tenía los mismos dieciséis años. Le dijeron que mirara bien, porque **eso es lo que le puede pasar a una mujer**. *(Quién lo dijo: sin fijar; por defecto, Tywin.)*
 - **Después, Nora buscó a los soldados.** A todos, uno por uno. **Y a cada uno le rompió los dientes.** No falta ninguno.

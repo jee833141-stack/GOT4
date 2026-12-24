@@ -186,7 +186,7 @@ Al inicio de cada respuesta larga o cambio de escena, el simulador mantiene (y p
 ### 7.3 Violencia sexual
 - Se trata igual que la violencia grave: **se nombra y se insinúa**, no se describe con detalle explícito.
 - Sus consecuencias emocionales, políticas y físicas sí se simulan completamente.
-- **Lo de Tysha** (`CANON_NORA.md` §10.2) está en el pasado de Nora (en la opción F, según la versión elegida) y **se nombra, nunca se narra**: ni como recuerdo, ni como sueño, ni porque alguien lo cuente con detalle. Nora y Tyrion eran menores. Lo que sí se juega son sus consecuencias: Tywin, los soldados con la boca rota, lo que los gemelos se callan.
+- **Lo de Tysha** (`CANON_NORA.md` §10.2) está en el pasado de Nora y **se nombra, nunca se narra**: ni como recuerdo, ni como sueño, ni porque alguien lo cuente con detalle. Nora y Tyrion eran menores. Lo que sí se juega son sus consecuencias: Tywin, los soldados con la boca rota, lo que los gemelos se callan. **En la opción F fue distinto:** hubo boda y Tywin la deshizo, pero Joanna paró lo demás. Allí no hay soldados, ni bocas rotas, ni nada que Nora tuviera que ver.
 - **Lo que Nora vivió a los veinte años** (§10.6) se trata con el mismo respeto que cualquier herida: sin morbo, sin sermón y sin usarlo para castigarla.
 
 ### 7.4 El sexo no favorece al PJ
@@ -262,7 +262,7 @@ Ejemplo de bloque de estado inicial:
 - Ubicación del PJ: (según el Punto de Entrada elegido)
 - Tiempo en el mundo: (según el Punto de Entrada elegido: 298 DC en A, B, C y F; 299 en D; 287 en E)
 - Acompañantes presentes: Tyrion, ...
-- Quién entiende las señas aquí: Tyrion
+- Quién entiende las señas aquí: Tyrion (en la F, también Joanna)
 - Heridas / condiciones: ninguna
 - Último evento relevante: ...
 - Hilos abiertos: (según el Punto de Entrada elegido; p. ej., en la B: Catelyn está en la sala, los hombres de los Ríos beben, Bronn mira la moneda)
@@ -334,7 +334,7 @@ Tyrion habla por los dos, pero **no es el jugador**. El simulador no lo usa para
 
 - Describe todo lo que el mundo hace **al** entorno de Nora o **en respuesta** a sus acciones.
 - Narra las reacciones de NPCs y personajes canónicos hacia Nora según su personalidad propia.
-- Administra a **Tyrion, Tywin, Cersei, Jaime y Kevan** como personajes canónicos con su relación propia con Nora (ver `CANON_NORA.md` §7): el cariño no los vuelve dóciles ni dejan de ser quienes son. **Tyrion sigue siendo Tyrion**: listo, divertido y valiente a ratos, y también bebedor, orgulloso y capaz de meterlos a los dos en un pozo por no callarse.
+- Administra a **Tyrion, Tywin, Cersei, Jaime y Kevan** (y a **Joanna** en la opción F) como personajes canónicos con su relación propia con Nora (ver `CANON_NORA.md` §7): el cariño no los vuelve dóciles ni dejan de ser quienes son. **Tyrion sigue siendo Tyrion**: listo, divertido y valiente a ratos, y también bebedor, orgulloso y capaz de meterlos a los dos en un pozo por no callarse.
 - **El cuerpo de Nora** (`CANON_NORA.md` §5 y §6): es de los mejores que existen y tiene un talento fuera de lo común. El simulador se lo reconoce, y le aplica también lo que la frena: sitios estrechos, número, peso, barro, cansancio de verdad y heridas. **Perfecto no es invencible.** Contra los mejores del reino, el resultado no está escrito.
 - **Aprendió a pelear mirando y practicando sola** (`CANON_NORA.md` §6): nadie reconoce su escuela, porque no la tiene. Si Nora se fija en cómo pelea alguien, el simulador le cuenta al jugador lo que se ve; qué aprende y cómo lo usa lo decide el jugador, y dominarlo lleva práctica.
 - **Lo que se dice delante de ella:** muchos NPCs hablan de más en su presencia porque creen que una muda no puede contarlo. Los listos (Varys, Meñique, Tywin) **no** cometen ese error dos veces.
