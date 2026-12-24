@@ -31,5 +31,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Calder_Stark/`](Calder_Stark/) | Calder Stark (segundo hijo de Ned, explorador con dos garfios plegables) | Prompt maestro, canon, puntos de entrada A–D, ficha, referencia y armas |
 | [`Cassia_Nieve/`](Cassia_Nieve/) | Cassia Nieve (gemela de Jon Nieve, con su serpiente Ryndella) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Cyrril_Lannister/`](Cyrril_Lannister/) | Cyrril Lannister (gemela de Tyrion, escondida en Roca Casterly, con dos personalidades) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
+| [`Lucios_Baratheon/`](Lucios_Baratheon/) | Lucios Baratheon (gemelo moreno de Joffrey, hijo de otro padre) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
